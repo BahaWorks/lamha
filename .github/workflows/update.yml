@@ -45,4 +45,4 @@ jobs:
           KEY=$(node -p "require('./config/site.json').indexNowKey")
           curl -s -o /dev/null -w "IndexNow: %{http_code}\n" -X POST https://api.indexnow.org/indexnow \
             -H "Content-Type: application/json; charset=utf-8" \
-            -d "{\"host\":\"lamha-sd.com\",\"key\":\"$KEY\",\"keyLocation\":\"https://lamha-sd.com/$KEY.txt\",\"urlList\":[\"https://lamha-sd.com/ar/\",\"https://lamha-sd.com/en/\",\"https://lamha-sd.com/ar/official/\",\"https://lamha-sd.com/en/official/\",\"https://lamha-sd.com/ar/sports/\",\"https://lamha-sd.com/en/sports/\"]}"
+            -d "{\"host\":\"lamha-sd.com\",\"key\":\"$KEY\",\"keyLocation\":\"https://lamha-sd.com/$KEY.txt\",\"urlList\":[\"https://lamha-sd.com/ar/\",\"https://lamha-sd.com/en/\",\"https://lamha-sd.com/ar/official/\",\"https://lamha-sd.com/en/official/\",\"https://lamha-sd.com/ar/sports/\",\"https://lamha-sd.com/en/sports/\",\"https://lamha-sd.com/ar/brief/\",\"https://lamha-sd.com/en/brief/\",\"https://lamha-sd.com/ar/brief/$(date -u +%F)/\",\"https://lamha-sd.com/en/brief/$(date -u +%F)/\"]}"
