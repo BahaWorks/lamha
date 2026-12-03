@@ -17,7 +17,7 @@ export const T = {
       about: "What Lamha is, and what it is not."
     },
     docTitle: {
-      news: "Lamha · Sudan news today from local and international sources",
+      news: "Lamha News | Sudan news today, summarised from every source",
       official: "Official statements on Sudan · Lamha",
       sports: "Al-Hilal, Al-Merrikh & Sudan national team news · Lamha",
       hotels: "Hotels in Khartoum & Port Sudan · Lamha",
@@ -25,7 +25,7 @@ export const T = {
       about: "About Lamha, an independent Sudan news aggregator"
     },
     metaDesc: {
-      news: "Latest Sudan news in English from Sudanese, regional and international outlets, grouped by story so you can compare coverage. Updated throughout the day.",
+      news: "Lamha News: today's Sudan news summarised from Sudanese, regional and international outlets in one place, with a neutral daily brief and stories grouped so you can compare coverage. Updated throughout the day.",
       official: "Official statements on Sudan from the US State Department, UK FCDO, France, the EU, African Union, IGAD and the Sudanese government, in English and Arabic.",
       sports: "Latest news and results for Al-Hilal Omdurman and Al-Merrikh in the Rwanda Premier League and CAF Champions League, and Sudan's national team, the Falcons of Jediane.",
       hotels: "Hotels in Khartoum and Port Sudan with addresses, contacts and links, plus official travel advisories for Sudan.",
@@ -64,7 +64,7 @@ export const T = {
     dir: "rtl", locale: "ar-SD-u-nu-latn", ogLocale: "ar_SD", other: "en", otherLabel: "EN",
     brandWm: 'لمحة <span>· Lamha</span>', tagline: "أخبار السودان في لمحة",
     nav: { news: "الأخبار", official: "بيانات رسمية", sports: "الرياضة", hotels: "الفنادق", sources: "المصادر", about: "عن لمحة" },
-    eyebrow: { news: "أخبار السودان في مكان واحد", official: "بيانات وتصريحات رسمية", sports: "الكرة السودانية", hotels: "فنادق السودان", sources: "الشفافية", about: "عن لمحة" },
+    eyebrow: { news: "لمحة نيوز · ملخص أخبار السودان في مكان واحد", official: "بيانات وتصريحات رسمية", sports: "الكرة السودانية", hotels: "فنادق السودان", sources: "الشفافية", about: "عن لمحة" },
     title: { news: "أخبار السودان في لمحة", official: "البيانات الرسمية بشأن السودان", sports: "الهلال والمريخ والمنتخب الوطني", hotels: "فنادق الخرطوم وبورتسودان", sources: "كل المصادر التي نتابعها", about: "مستقل. غير منحاز. مرتبط بالمصدر." },
     lede: {
       news: "عناوين من المنافذ السودانية والإقليمية والدولية في مكان واحد، وكل خبر مرتبط بالناشر الذي أورده.",
@@ -75,7 +75,7 @@ export const T = {
       about: "ما هي لمحة، وما ليست هي."
     },
     docTitle: {
-      news: "لمحة · أخبار السودان اليوم من مصادر محلية ودولية",
+      news: "لمحة نيوز | أخبار السودان اليوم ملخّصة من كل المصادر",
       official: "بيانات رسمية بشأن السودان · لمحة",
       sports: "أخبار الهلال والمريخ ومنتخب السودان · لمحة",
       hotels: "فنادق الخرطوم وبورتسودان · لمحة",
@@ -83,7 +83,7 @@ export const T = {
       about: "عن لمحة، أخبار السودان في مكان واحد"
     },
     metaDesc: {
-      news: "آخر أخبار السودان بالعربية من المنافذ السودانية والإقليمية والدولية، وتغطيات الخبر الواحد معروضة معاً للمقارنة. تُحدَّث على مدار اليوم.",
+      news: "لمحة (لمحة نيوز): ملخص أخبار السودان اليوم من المصادر السودانية والعربية والدولية في مكان واحد، مع موجز يومي محايد وتغطيات الخبر الواحد معروضة معاً. تُحدَّث على مدار اليوم.",
       official: "البيانات الرسمية بشأن السودان من الخارجية الأمريكية والبريطانية والفرنسية والاتحاد الأوروبي والاتحاد الأفريقي وإيقاد والحكومة السودانية.",
       sports: "آخر أخبار ونتائج الهلال أم درمان والمريخ في الدوري الرواندي الممتاز ودوري أبطال أفريقيا، ومنتخب السودان صقور الجديان.",
       hotels: "فنادق الخرطوم وبورتسودان مع العناوين وأرقام التواصل والروابط، وتحذيرات السفر الرسمية.",

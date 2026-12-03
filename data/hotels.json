@@ -291,6 +291,46 @@
   "confirm": false
  },
  {
+  "slug": "ewa-port-sudan",
+  "city": "port",
+  "en": "EWA Port Sudan Hotel & Apartments",
+  "ar": "فندق وشقق إيوا بورتسودان",
+  "sub": {
+   "en": "Hotel apartments, run by HMH",
+   "ar": "شقق فندقية تديرها مجموعة HMH"
+  },
+  "addr": {
+   "en": "Port area, Port Sudan",
+   "ar": "منطقة الميناء، بورتسودان"
+  },
+  "phone": null,
+  "site": "https://www.hmhhotelgroup.com",
+  "fb": null,
+  "confirm": true,
+  "facts": {
+   "en": [
+    "60 rooms & apartments",
+    "Short & long stays",
+    "Families & business",
+    "About 20–30 min from the airport"
+   ],
+   "ar": [
+    "60 غرفة وشقة",
+    "إقامات قصيرة وطويلة",
+    "للعائلات ورجال الأعمال",
+    "نحو 20–30 دقيقة من المطار"
+   ]
+  },
+  "desc": {
+   "en": "Hotel apartments in Port Sudan's port area, operated by the hospitality group HMH and owned by the Social Security Investment Authority. When it opened, HMH described it as having 60 rooms and apartments for families and business travellers on short and long stays, about 20 minutes from Port Sudan International Airport.",
+   "ar": "شقق فندقية في منطقة الميناء ببورتسودان، تديرها مجموعة الضيافة HMH ويملكها جهاز استثمار الضمان الاجتماعي. وعند افتتاحها وصفتها المجموعة بأنها تضم 60 غرفة وشقة للعائلات ورجال الأعمال في الإقامات القصيرة والطويلة، على بُعد نحو 20 دقيقة من مطار بورتسودان الدولي."
+  },
+  "tip": {
+   "en": "Details come from the group's opening announcement; confirm current rates and availability with the hotel before you travel.",
+   "ar": "المعلومات مأخوذة من إعلان الافتتاح الصادر عن المجموعة، فتأكّد من الأسعار والتوفر الحاليين مع الفندق قبل السفر."
+  }
+ },
+ {
   "slug": "belmar-residence",
   "city": "port",
   "en": "BelMar Residence",

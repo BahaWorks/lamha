@@ -29,7 +29,7 @@ export function layout(ctx, page, body, ld = [], sub = null) {
   const docT = sub?.title ?? t.docTitle[page], desc = sub?.desc ?? t.metaDesc[page];
   const nav = PAGES.map(p => `<a href="${pagePath(lang, p)}"${p === page ? ' aria-current="page"' : ""}>${esc(t.nav[p])}</a>`).join("");
   const bottom = ["news", "official", "sports", "hotels", "sources"].map(p => `<a href="${pagePath(lang, p)}"${p === page ? ' aria-current="page"' : ""}>${icon(p)}<span>${esc(t.nav[p])}</span></a>`).join("");
-  const ldAll = [{ "@context": "https://schema.org", "@type": "WebPage", name: docT, url, inLanguage: lang, isPartOf: { "@type": "WebSite", name: "Lamha", alternateName: "لمحة", url: cfg.siteUrl + "/" } }, ...ld];
+  const ldAll = [{ "@context": "https://schema.org", "@type": "WebPage", name: docT, url, inLanguage: lang, isPartOf: { "@type": "WebSite", name: "Lamha", alternateName: ["لمحة", "لمحة نيوز", "Lamha News"], url: cfg.siteUrl + "/" } }, ...ld];
   return `<!doctype html>
 <html lang="${lang}" dir="${t.dir}">
 <head>
@@ -154,7 +154,7 @@ export function newsPage(ctx) {
     <div class="list" id="feed">${rows || `<div class="empty">${esc(t.none)}</div>`}<div class="empty" id="noMatch" hidden>${esc(t.none)}</div></div>
   </section>`;
   const ld = [{ "@context": "https://schema.org", "@type": "ItemList", name: t.allHeadlines, itemListElement: cl.slice(0, 30).map((c, i) => ({ "@type": "ListItem", position: i + 1, url: c.lead.url, name: c.lead.title })) }];
-  if (L === "en") ld.push({ "@context": "https://schema.org", "@type": "Organization", name: "Lamha", alternateName: "لمحة", url: ctx.cfg.siteUrl + "/", logo: ctx.cfg.siteUrl + "/static/logo.png", description: T.en.aboutP[1] });
+  ld.push({ "@context": "https://schema.org", "@type": "Organization", name: L === "ar" ? "لمحة" : "Lamha", alternateName: ["لمحة", "لمحة نيوز", "Lamha News"], url: ctx.cfg.siteUrl + "/", logo: ctx.cfg.siteUrl + "/static/logo.png", description: T[L].aboutP[1] });
   return layout(ctx, "news", body, ld);
 }
 
@@ -219,15 +219,33 @@ const GUIDES = {
       desc: "Where to stay in Port Sudan: Marina (former Hilton), Baasher Palace, Basiri Plaza, Flora, BelMar Residence and more, with phone numbers, areas and booking tips.",
       intro: ["Port Sudan, on the Red Sea, has hosted the government, ministries and many international organisations since the war began in April 2023. Rooms are in heavy demand, so plan well ahead.",
         "Most hotels are around the harbour and the Corniche, in the city centre, or near the airport. Online booking sites often show outdated listings, so confirm by phone or through the hotel's own page."],
-      groups: [["By the sea and the harbour", ["marina-hotel-port-sudan", "grand-sahil-hotel"]], ["City centre", ["baasher-palace-hotel", "basiri-plaza-hotel", "solitaire-hotel", "al-rabwa-tourism-complex"]], ["Near the airport", ["flora-hotel", "belmar-residence"]]],
+      groups: [["By the sea and the harbour", ["marina-hotel-port-sudan", "grand-sahil-hotel", "ewa-port-sudan"]], ["City centre", ["baasher-palace-hotel", "basiri-plaza-hotel", "solitaire-hotel", "al-rabwa-tourism-complex"]], ["Near the airport", ["flora-hotel", "belmar-residence"]]],
       tipsH: "Before you book", tips: ["Book early and confirm again the day before you arrive.", "Ask whether the hotel has a backup generator and its own water supply.", "Carry cash: many hotels do not accept cards.", "Check your government's latest travel advice before you go."] },
     ar: { title: "فنادق بورتسودان: أين تقيم في 2026 · لمحة", h1: "فنادق بورتسودان", eyebrow: "دليل الفنادق",
       lede: "دليل محايد للفنادق والشقق الفندقية في بورتسودان، مع وسائل التواصل ونصائح الحجز.",
       desc: "أين تقيم في بورتسودان: فندق مارينا (هيلتون سابقاً)، باشر بالاس، البصيري بلازا، فلورا، بلمار ريزيدنس وغيرها، مع أرقام الهواتف والمناطق ونصائح الحجز.",
       intro: ["تستضيف بورتسودان على ساحل البحر الأحمر الحكومة والوزارات وكثيراً من المنظمات الدولية منذ اندلاع الحرب في أبريل 2023، لذلك يكثر الطلب على الغرف، ومن الأفضل التخطيط مبكراً.",
         "تتركز معظم الفنادق حول الميناء والكورنيش، وفي وسط المدينة، وقرب المطار. وكثيراً ما تكون بيانات مواقع الحجز العالمية قديمة، فتأكّد بالهاتف أو عبر صفحة الفندق نفسه."],
-      groups: [["على البحر وقرب الميناء", ["marina-hotel-port-sudan", "grand-sahil-hotel"]], ["وسط المدينة", ["baasher-palace-hotel", "basiri-plaza-hotel", "solitaire-hotel", "al-rabwa-tourism-complex"]], ["قرب المطار", ["flora-hotel", "belmar-residence"]]],
+      groups: [["على البحر وقرب الميناء", ["marina-hotel-port-sudan", "grand-sahil-hotel", "ewa-port-sudan"]], ["وسط المدينة", ["baasher-palace-hotel", "basiri-plaza-hotel", "solitaire-hotel", "al-rabwa-tourism-complex"]], ["قرب المطار", ["flora-hotel", "belmar-residence"]]],
       tipsH: "قبل الحجز", tips: ["احجز مبكراً وأكّد الحجز مرة أخرى قبل وصولك بيوم.", "اسأل إن كان لدى الفندق مولد كهرباء احتياطي ومصدر مياه خاص.", "احمل نقوداً: كثير من الفنادق لا تقبل البطاقات.", "راجع آخر تحذيرات السفر الصادرة عن حكومتك قبل السفر."] }
+  },
+  airport: {
+    city: "port",
+    path: l => `/${l}/hotels/port-sudan-airport/`,
+    en: { title: "Hotels near Port Sudan Airport: where to stay (2026) · Lamha", h1: "Hotels near Port Sudan Airport", eyebrow: "Hotels guide",
+      lede: "How far the airport is from the city, and which hotels make the trip easiest.",
+      desc: "Hotels near Port Sudan New International Airport (PZU): the airport is about 26 km from the city centre. Closest options, city-centre hotels, airport transfers and booking tips.",
+      intro: ["Port Sudan New International Airport (PZU) lies about 26 km from the city centre, roughly a 30-minute drive. There are no hotels inside the airport itself, so every option means a drive.",
+        "Flora Hotel describes itself as close to the airport, and BelMar Residence is in Hai Al Matar (the airport district). Most other hotels are in the city centre or by the harbour, around 30 minutes away. Many hotels can arrange an airport pickup: ask when you book, especially for early or late flights."],
+      groups: [["Closest to the airport", ["flora-hotel", "belmar-residence"]], ["City centre and harbour (about 30 minutes)", ["ewa-port-sudan", "baasher-palace-hotel", "basiri-plaza-hotel", "marina-hotel-port-sudan"]]],
+      tipsH: "Before you book", tips: ["Ask the hotel to arrange an airport pickup and agree the price in advance.", "Taxis serve the airport; confirm the fare before you get in.", "For an early flight, allow at least 30 minutes for the drive plus time at the airport.", "Book early and confirm by phone: rooms in Port Sudan are in heavy demand."] },
+    ar: { title: "فنادق قريبة من مطار بورتسودان: أين تقيم (2026) · لمحة", h1: "فنادق قريبة من مطار بورتسودان", eyebrow: "دليل الفنادق",
+      lede: "كم يبعد المطار عن المدينة، وأي الفنادق تجعل الوصول أسهل.",
+      desc: "فنادق بورتسودان بالقرب من المطار: يبعد مطار بورتسودان الدولي الجديد نحو 26 كم عن وسط المدينة. أقرب الخيارات، وفنادق وسط المدينة، والتوصيل من المطار ونصائح الحجز.",
+      intro: ["يقع مطار بورتسودان الدولي الجديد على بُعد نحو 26 كيلومتراً من وسط المدينة، أي قرابة 30 دقيقة بالسيارة. ولا توجد فنادق داخل المطار نفسه، لذلك يتطلب كل خيار مشواراً بالسيارة.",
+        "يصف فندق فلورا نفسه بأنه قريب من المطار، وتقع بلمار ريزيدنس في حي المطار. أما معظم الفنادق الأخرى ففي وسط المدينة أو قرب الميناء، على بُعد نحو 30 دقيقة. وكثير من الفنادق يرتّب الاستقبال من المطار، فاسأل عند الحجز، خاصة للرحلات المبكرة أو المتأخرة."],
+      groups: [["الأقرب إلى المطار", ["flora-hotel", "belmar-residence"]], ["وسط المدينة والميناء (نحو 30 دقيقة)", ["ewa-port-sudan", "baasher-palace-hotel", "basiri-plaza-hotel", "marina-hotel-port-sudan"]]],
+      tipsH: "قبل الحجز", tips: ["اطلب من الفندق ترتيب الاستقبال من المطار واتفق على السعر مسبقاً.", "تتوفر سيارات الأجرة في المطار، فاتفق على الأجرة قبل الركوب.", "للرحلات المبكرة، احسب 30 دقيقة على الأقل للطريق إضافة إلى وقت الإجراءات في المطار.", "احجز مبكراً وتأكّد بالهاتف، فالطلب على الغرف في بورتسودان كبير."] }
   },
   khartoum: {
     path: l => `/${l}/hotels/khartoum/`,
@@ -275,7 +293,8 @@ export function hotelsPage(ctx) {
   const t = T[ctx.lang]; const L = ctx.lang;
   const city = key => {
     const [label, note] = t.cities[key];
-    return `<h2 class="city-h">${esc(label)} <small>${esc(note)}</small> <a class="guide-link" href="${guidePath(L, key)}">${esc(HS[L].guide)} ${FWD(L)}</a></h2><div class="hotels">${ctx.hotels.filter(h => h.city === key).map(h => hotelCard(ctx, h)).join("")}</div>`;
+    const airport = key === "port" ? ` <a class="guide-link" href="${guidePath(L, "airport")}">${esc(L === "ar" ? "قرب المطار" : "Near the airport")} ${FWD(L)}</a>` : "";
+    return `<h2 class="city-h">${esc(label)} <small>${esc(note)}</small> <a class="guide-link" href="${guidePath(L, key)}">${esc(HS[L].guide)} ${FWD(L)}</a>${airport}</h2><div class="hotels">${ctx.hotels.filter(h => h.city === key).map(h => hotelCard(ctx, h)).join("")}</div>`;
   };
   return layout(ctx, "hotels", `<section><div class="notice">${t.stayNotice}</div>${city("port")}${city("khartoum")}</section>`, ctx.hotels.map(h => hotelLd(ctx, h)));
 }
@@ -306,6 +325,7 @@ export function guidePage(ctx, key) {
     ${g.groups.map(([h, slugs]) => `<h2 class="city-h">${esc(h)}</h2><div class="hotels">${slugs.filter(x => by[x]).map(x => hotelCard(ctx, by[x])).join("")}</div>`).join("")}
     ${g.more ? `<h2 class="city-h">${esc(g.more.h)}</h2><dl class="kv">${g.more.items.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>` : ""}
     <div class="tipbox"><b>${esc(g.tipsH)}</b><ul>${g.tips.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>
+    ${key === "port" ? `<p><a href="${guidePath(L, "airport")}">${esc(L === "ar" ? "فنادق قريبة من مطار بورتسودان" : "Hotels near Port Sudan Airport")} ${FWD(L)}</a></p>` : key === "airport" ? `<p><a href="${guidePath(L, "port")}">${esc(L === "ar" ? "كل فنادق بورتسودان" : "All hotels in Port Sudan")} ${FWD(L)}</a></p>` : ""}
     <p class="muted small">${esc(HS[L].note)}</p><p><a href="${pagePath(L, "hotels")}">${BACK(L)} ${esc(HS[L].all)}</a></p></section>`;
   const list = g.groups.flatMap(([, s]) => s).filter(x => by[x]);
   return layout(ctx, "hotels", body, [{ "@context": "https://schema.org", "@type": "ItemList", name: g.h1, itemListElement: list.map((x, i) => ({ "@type": "ListItem", position: i + 1, url: ctx.cfg.siteUrl + hotelPath(L, by[x]), name: by[x][L] })) }],

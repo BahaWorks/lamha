@@ -163,12 +163,12 @@ for (const lang of ["ar", "en"]) {
   // Hotel pages, city guides and club pages.
   const sub = async (p, html) => { const d = path.join(DIST, p); await fs.mkdir(d, { recursive: true }); await fs.writeFile(path.join(d, "index.html"), html); };
   for (const h of hotels) await sub(R.hotelPath(lang, h), R.hotelPage(ctx, h));
-  for (const c of ["port", "khartoum"]) await sub(R.guidePath(lang, c), R.guidePage(ctx, c));
+  for (const c of ["port", "airport", "khartoum"]) await sub(R.guidePath(lang, c), R.guidePage(ctx, c));
   for (const k of R.CLUB_KEYS) await sub(R.clubPath(lang, k), R.clubPage(ctx, k));
   await fs.writeFile(path.join(DIST, lang, "feed.xml"), R.rss(ctx));
 }
 const extraUrls = [
-  ...["port", "khartoum"].map(c => ({ ar: R.guidePath("ar", c), en: R.guidePath("en", c) })),
+  ...["port", "airport", "khartoum"].map(c => ({ ar: R.guidePath("ar", c), en: R.guidePath("en", c) })),
   ...hotels.map(h => ({ ar: R.hotelPath("ar", h), en: R.hotelPath("en", h) })),
   ...R.CLUB_KEYS.map(k => ({ ar: R.clubPath("ar", k), en: R.clubPath("en", k), freq: "daily" }))];
 await fs.writeFile(path.join(DIST, "index.html"), R.rootPage(cfg));
