@@ -121,7 +121,7 @@ export function newsPage(ctx) {
   const lead = [...cl].filter(c => c.sources >= 2 && ctx.lastUpdate - c.ts < 48 * 3600e3).sort((a, b) => b.sources - a.sources || b.members.length - a.members.length)[0];
   const brief = ctx.brief?.[L]?.length ? `<section class="brief" aria-labelledby="bh"><h2 id="bh">${esc(t.briefH)}</h2><ol>${ctx.brief[L].map(b => {
     const c = b.i >= 0 ? cl[b.i] : null; return `<li>${esc(b.text)}${c ? ` <a ${ext(c.lead.url)}>↗ ${esc(sn(ctx, c.lead.src))}${c.members.length > 1 ? ` +${c.members.length - 1}` : ""}</a>` : ""}</li>`;
-  }).join("")}</ol><small>${esc(t.briefNote)} · ${esc(t.lastUp)}: <time datetime="${new Date(ctx.brief.ts).toISOString()}">${esc(fmtStamp(L, ctx.brief.ts))}</time> ${esc(t.gmt)}</small><a class="wa-share" target="_blank" rel="noopener" href="${wa(`${t.briefH}\n${ctx.brief[L].map((b, i) => `${i + 1}. ${b.text}`).join("\n")}`, ctx.cfg.siteUrl + pagePath(L, "news"))}">${WA}<span>${esc(SH[L].brief)}</span></a></section>` : "";
+  }).join("")}</ol><small>${esc(t.briefNote)} · ${esc(t.lastUp)}: <time datetime="${new Date(ctx.brief.ts).toISOString()}">${esc(fmtStamp(L, ctx.brief.ts))}</time> ${esc(t.gmt)}</small>${ctx.briefDays?.length ? `<a class="brief-archive" href="${briefPath(L)}">${esc(L === "ar" ? "أرشيف الموجز اليومي" : "Daily brief archive")} ${FWD(L)}</a>` : ""}<a class="wa-share" target="_blank" rel="noopener" href="${wa(`${t.briefH}\n${ctx.brief[L].map((b, i) => `${i + 1}. ${b.text}`).join("\n")}`, ctx.cfg.siteUrl + pagePath(L, "news"))}">${WA}<span>${esc(SH[L].brief)}</span></a></section>` : "";
   const leadHtml = lead ? `<div class="sec-h"><h2>${esc(t.topStory)}</h2><span>${esc(t.topStoryNote)}</span></div>
   <article class="lead"><div class="band"></div><div class="in">
     <div class="meta"><span class="pill gold">${esc(t.sourcesN(lead.sources))}</span><span>${esc(fmtDate(L, lead.ts))}</span><span class="pill ghost">${esc(t.topics[lead.topic])}</span>${share(ctx, lead.lead.title, lead.lead.url)}</div>
@@ -330,6 +330,44 @@ export function guidePage(ctx, key) {
   const list = g.groups.flatMap(([, s]) => s).filter(x => by[x]);
   return layout(ctx, "hotels", body, [{ "@context": "https://schema.org", "@type": "ItemList", name: g.h1, itemListElement: list.map((x, i) => ({ "@type": "ListItem", position: i + 1, url: ctx.cfg.siteUrl + hotelPath(L, by[x]), name: by[x][L] })) }],
     { path: { ar: guidePath("ar", key), en: guidePath("en", key) }, title: g.title, desc: g.desc, eyebrow: g.eyebrow, h1: g.h1, lede: g.lede });
+}
+
+/* ---------- Daily brief archive ---------- */
+export const briefPath = (l, d) => d ? `/${l}/brief/${d}/` : `/${l}/brief/`;
+const dayName = (L, d) => new Intl.DateTimeFormat(T[L].locale, { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(d + "T12:00:00Z"));
+const BA = {
+  ar: { idxH1: "أرشيف موجز أخبار السودان اليومي", idxLede: "ملخص محايد لأهم أخبار السودان، يكتبه فريق لمحة كل يوم من تغطيات المصادر السودانية والعربية والدولية.",
+    idxTitle: "موجز أخبار السودان اليومي: الأرشيف الكامل · لمحة", idxDesc: "أرشيف ملخص أخبار السودان اليومي من لمحة: أهم الأخبار في نقاط محايدة لكل يوم، مع روابط المصادر.",
+    dayH1: d => `موجز أخبار السودان اليوم – ${d}`, dayTitle: d => `أخبار السودان اليوم ${d}: الموجز اليومي · لمحة`, dayDesc: (d, first) => `ملخص أخبار السودان ليوم ${d}: ${first}`.slice(0, 158),
+    eyebrow: "الموجز اليومي", note: "ملخص محايد من إعداد لمحة اعتماداً على عناوين المصادر المنشورة. اضغط أي نقطة لقراءة الخبر في مصدره.",
+    prev: "اليوم السابق", next: "اليوم التالي", all: "كل الأيام", today: "آخر الأخبار الآن", source: "المصدر" },
+  en: { idxH1: "Daily Sudan news brief: archive", idxLede: "A neutral summary of the day's main Sudan news, written by Lamha every day from Sudanese, regional and international coverage.",
+    idxTitle: "Sudan news daily brief: full archive · Lamha", idxDesc: "Archive of Lamha's daily Sudan news brief: the day's main stories in neutral bullet points, with links to the sources.",
+    dayH1: d => `Sudan news today – ${d}`, dayTitle: d => `Sudan news ${d}: daily brief · Lamha`, dayDesc: (d, first) => `Sudan news summary for ${d}: ${first}`.slice(0, 158),
+    eyebrow: "Daily brief", note: "A neutral summary written by Lamha from published source headlines. Tap any point to read the story at its source.",
+    prev: "Previous day", next: "Next day", all: "All days", today: "Latest news now", source: "Source" }
+};
+const host = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
+export function briefIndexPage(ctx) {
+  const L = ctx.lang, b = BA[L];
+  const items = ctx.briefDays.map(d => `<li><a href="${briefPath(L, d)}"><b>${esc(dayName(L, d))}</b></a><span class="muted"> — ${esc((ctx.archive[d][L][0]?.text || "").slice(0, 120))}…</span></li>`).join("");
+  const body = `<section><div class="prose"><p>${esc(b.idxLede)}</p></div><ul class="link-list brief-days">${items}</ul>
+    <p><a href="${pagePath(L, "news")}">${esc(b.today)} ${FWD(L)}</a></p></section>`;
+  return layout(ctx, "news", body, [{ "@context": "https://schema.org", "@type": "CollectionPage", name: b.idxH1, inLanguage: L }],
+    { path: { ar: briefPath("ar"), en: briefPath("en") }, title: b.idxTitle, desc: b.idxDesc, eyebrow: b.eyebrow, h1: b.idxH1, lede: b.idxLede });
+}
+export function briefDayPage(ctx, d) {
+  const L = ctx.lang, b = BA[L], day = ctx.archive[d], name = dayName(L, d), days = ctx.briefDays, i = days.indexOf(d);
+  const pts = (day[L] || []).map(p => `<li>${p.url ? `<a ${ext(p.url)}>${esc(p.text)}</a> <span class="muted small">(${esc(b.source)}: ${esc(host(p.url))})</span>` : esc(p.text)}</li>`).join("");
+  const prev = days[i + 1], next = days[i - 1];
+  const body = `<section><div class="brief brief-day"><ol>${pts}</ol><small>${esc(b.note)}</small>
+    <a class="wa-share" target="_blank" rel="noopener" href="${wa(`${b.dayH1(name)}\n${(day[L] || []).map((p, k) => `${k + 1}. ${p.text}`).join("\n")}`, ctx.cfg.siteUrl + briefPath(L, d))}">${WA}<span>${esc(SH[L].brief)}</span></a></div>
+    <p class="brief-nav">${prev ? `<a href="${briefPath(L, prev)}">${BACK(L)} ${esc(b.prev)}</a>` : ""} <a href="${briefPath(L)}">${esc(b.all)}</a> ${next ? `<a href="${briefPath(L, next)}">${esc(b.next)} ${FWD(L)}</a>` : ""}</p>
+    <p><a href="${pagePath(L, "news")}">${esc(b.today)} ${FWD(L)}</a></p></section>`;
+  return layout(ctx, "news", body, [{ "@context": "https://schema.org", "@type": "Article", headline: b.dayH1(name), inLanguage: L, datePublished: day.ts, dateModified: day.ts,
+      author: { "@type": "Organization", name: L === "ar" ? "لمحة" : "Lamha", url: ctx.cfg.siteUrl + "/" }, publisher: { "@type": "Organization", name: L === "ar" ? "لمحة" : "Lamha", logo: { "@type": "ImageObject", url: ctx.cfg.siteUrl + "/static/logo.png" } },
+      mainEntityOfPage: ctx.cfg.siteUrl + briefPath(L, d) }],
+    { path: { ar: briefPath("ar", d), en: briefPath("en", d) }, title: b.dayTitle(name), desc: b.dayDesc(name, (day[L] || [])[0]?.text || ""), eyebrow: b.eyebrow, h1: b.dayH1(name), lede: b.idxLede });
 }
 
 /* ---------- Club pages ---------- */

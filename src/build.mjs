@@ -129,6 +129,18 @@ if (OFFLINE) {
 for (const L of ["en", "ar"]) for (const b of brief?.[L] || []) if (b.url) b.i = clusters[L].findIndex(c => c.members.some(m => m.url === b.url));
 const briefTs = brief ? (typeof brief.ts === "string" ? Date.parse(brief.ts) : brief.ts) : 0;
 if (brief) brief.ts = Number.isFinite(briefTs) && briefTs > 0 ? briefTs : lastUpdate;
+// Daily brief archive: keep the last brief of each day as its own permanent page (data/briefs/YYYY-MM-DD.json).
+const archive = {};
+if (!OFFLINE) {
+  await fs.mkdir(P("data/briefs"), { recursive: true });
+  for (const f of await fs.readdir(P("data/briefs"))) if (/^\d{4}-\d{2}-\d{2}\.json$/.test(f)) archive[f.slice(0, 10)] = await readJson(`data/briefs/${f}`, null);
+  if (brief?.en && brief?.ar) {
+    const day = new Date(brief.ts).toISOString().slice(0, 10);
+    const keep = { ts: new Date(brief.ts).toISOString(), en: brief.en.map(({ text, url }) => ({ text, url })), ar: brief.ar.map(({ text, url }) => ({ text, url })) };
+    if (!archive[day] || Date.parse(archive[day].ts) <= brief.ts) { archive[day] = keep; await writeJson(`data/briefs/${day}.json`, keep); }
+  }
+}
+const briefDays = Object.keys(archive).filter(d => archive[d]).sort().reverse();
 if (brief && !OFFLINE && Date.now() - brief.ts > 30 * 3600e3) brief = null; // never show a stale brief
 
 /* ---------- 6. counts ---------- */
@@ -154,7 +166,7 @@ const assetHash = (await import("node:crypto")).createHash("sha1").update(await 
 const version = `${lastUpdate.toString(36)}-${assetHash}`;
 const renderers = { news: R.newsPage, official: R.officialPage, sports: R.sportsPage, hotels: R.hotelsPage, sources: R.sourcesPage, about: R.aboutPage };
 for (const lang of ["ar", "en"]) {
-  const ctx = { cfg, lang, src: SRC, sourceList: sources, clusters, official, sports, hotels, brief, lastUpdate, counts, srcCount, version };
+  const ctx = { cfg, lang, src: SRC, sourceList: sources, clusters, official, sports, hotels, brief, archive, briefDays, lastUpdate, counts, srcCount, version };
   for (const page of PAGES) {
     const dir = path.join(DIST, pagePath(lang, page));
     await fs.mkdir(dir, { recursive: true });
@@ -165,12 +177,15 @@ for (const lang of ["ar", "en"]) {
   for (const h of hotels) await sub(R.hotelPath(lang, h), R.hotelPage(ctx, h));
   for (const c of ["port", "airport", "khartoum"]) await sub(R.guidePath(lang, c), R.guidePage(ctx, c));
   for (const k of R.CLUB_KEYS) await sub(R.clubPath(lang, k), R.clubPage(ctx, k));
+  if (briefDays.length) { await sub(R.briefPath(lang), R.briefIndexPage(ctx)); for (const d of briefDays) await sub(R.briefPath(lang, d), R.briefDayPage(ctx, d)); }
   await fs.writeFile(path.join(DIST, lang, "feed.xml"), R.rss(ctx));
 }
 const extraUrls = [
   ...["port", "airport", "khartoum"].map(c => ({ ar: R.guidePath("ar", c), en: R.guidePath("en", c) })),
   ...hotels.map(h => ({ ar: R.hotelPath("ar", h), en: R.hotelPath("en", h) })),
-  ...R.CLUB_KEYS.map(k => ({ ar: R.clubPath("ar", k), en: R.clubPath("en", k), freq: "daily" }))];
+  ...R.CLUB_KEYS.map(k => ({ ar: R.clubPath("ar", k), en: R.clubPath("en", k), freq: "daily" })),
+  ...(briefDays.length ? [{ ar: R.briefPath("ar"), en: R.briefPath("en"), freq: "daily" }] : []),
+  ...briefDays.map(d => ({ ar: R.briefPath("ar", d), en: R.briefPath("en", d), freq: "never" }))];
 await fs.writeFile(path.join(DIST, "index.html"), R.rootPage(cfg));
 await fs.writeFile(path.join(DIST, "404.html"), R.notFound());
 await fs.writeFile(path.join(DIST, "sitemap.xml"), R.sitemap(cfg, lastUpdate, extraUrls));
