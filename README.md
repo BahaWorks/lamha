@@ -95,3 +95,6 @@ npm run preview         # serve dist/ at http://localhost:8080
 ```
 
 Pipeline: `src/feeds.mjs` (fetch + RSS/Atom parse, Google News fallback) → `src/classify.mjs` (Sudan/teams relevance, topics, title-similarity clustering) → optional `src/ai.mjs` (translations, neutral daily brief; needs `ANTHROPIC_API_KEY`) → `src/render.mjs` (bilingual HTML, sitemap, RSS) → `dist/`. Headline history is kept in `data/items.json` (7 days) and committed back by the workflow.
+
+## License
+Code is MIT-licensed. News headlines belong to their publishers; the Lamha name and brand files are all rights reserved. See [LICENSE](LICENSE).
