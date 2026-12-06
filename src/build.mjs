@@ -169,6 +169,7 @@ for (const o of official) for (const L of ["en", "ar"]) if (o.lang === L || o.tr
 
 /* ---------- 7. render ---------- */
 const hotels = await readJson("data/hotels.json", []);
+const scholarships = await readJson("data/scholarships.json", { items: [] });
 const DIST = P("dist");
 await fs.rm(DIST, { recursive: true, force: true });
 await fs.mkdir(DIST, { recursive: true });
@@ -179,7 +180,7 @@ const version = `${lastUpdate.toString(36)}-${assetHash}`;
 const srcLast = {}; for (const i of all) if (!srcLast[i.src] || i.ts > srcLast[i.src]) srcLast[i.src] = i.ts;
 const renderers = { news: R.newsPage, official: R.officialPage, sports: R.sportsPage, hotels: R.hotelsPage, sources: R.sourcesPage, about: R.aboutPage };
 for (const lang of ["ar", "en"]) {
-  const ctx = { hotelsChecked: "2026-12-01", cfg, lang, src: SRC, sourceList: sources, clusters, official, sports, hotels, brief, archive, briefDays, lastUpdate, counts, srcCount, srcLast, version };
+  const ctx = { scholarships, hotelsChecked: "2026-12-01", cfg, lang, src: SRC, sourceList: sources, clusters, official, sports, hotels, brief, archive, briefDays, lastUpdate, counts, srcCount, srcLast, version };
   for (const page of PAGES) {
     const dir = path.join(DIST, pagePath(lang, page));
     await fs.mkdir(dir, { recursive: true });
@@ -190,6 +191,7 @@ for (const lang of ["ar", "en"]) {
   for (const h of hotels) await sub(R.hotelPath(lang, h), R.hotelPage(ctx, h));
   for (const c of ["port", "airport", "khartoum"]) await sub(R.guidePath(lang, c), R.guidePage(ctx, c));
   await sub(R.editorialPath(lang), R.editorialPage(ctx));
+  await sub(R.scholarshipsPath(lang), R.scholarshipsPage(ctx));
   for (const k of R.REGION_KEYS) await sub(R.regionPath(lang, k), R.regionPage(ctx, k));
   for (const k of R.CLUB_KEYS) await sub(R.clubPath(lang, k), R.clubPage(ctx, k));
   if (briefDays.length) { await sub(R.briefPath(lang), R.briefIndexPage(ctx)); for (const d of briefDays) await sub(R.briefPath(lang, d), R.briefDayPage(ctx, d)); }
@@ -199,6 +201,7 @@ const extraUrls = [
   ...["port", "airport", "khartoum"].map(c => ({ ar: R.guidePath("ar", c), en: R.guidePath("en", c) })),
   ...hotels.map(h => ({ ar: R.hotelPath("ar", h), en: R.hotelPath("en", h) })),
   { ar: R.editorialPath("ar"), en: R.editorialPath("en"), freq: "monthly" },
+  { ar: R.scholarshipsPath("ar"), en: R.scholarshipsPath("en"), freq: "weekly" },
   ...R.REGION_KEYS.map(k => ({ ar: R.regionPath("ar", k), en: R.regionPath("en", k), freq: "daily" })),
   ...R.CLUB_KEYS.map(k => ({ ar: R.clubPath("ar", k), en: R.clubPath("en", k), freq: "daily" })),
   ...(briefDays.length ? [{ ar: R.briefPath("ar"), en: R.briefPath("en"), freq: "daily" }] : []),

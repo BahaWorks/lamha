@@ -1,0 +1,306 @@
+{
+ "checked": "2026-12-06",
+ "items": [
+  {
+   "id": "eiffel",
+   "host": "fr",
+   "levels": [
+    "ma",
+    "phd"
+   ],
+   "fund": "full",
+   "opens": "2026-10-01",
+   "deadline": "2027-01-06",
+   "confirmed": true,
+   "url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-implementation",
+   "en": {
+    "name": "France Excellence Eiffel Scholarship",
+    "by": "French Ministry for Europe and Foreign Affairs · Campus France",
+    "covers": "Monthly allowance (about €1,200 for master's, €2,000 for PhD), return airfare, and exemption from tuition at public universities for national master's and PhD degrees. Other programme costs are not covered.",
+    "who": "International students nominated by a French university. You apply to the university, which submits your file to Campus France.",
+    "window": "Universities send nominations by 6 January 2027. Each university sets an earlier internal deadline, often in November or December."
+   },
+   "ar": {
+    "name": "منحة إيفل للتميز (فرنسا)",
+    "by": "وزارة أوروبا والشؤون الخارجية الفرنسية · كامبوس فرانس",
+    "covers": "مخصص شهري (حوالي 1200 يورو للماجستير و2000 يورو للدكتوراه)، وتذكرة سفر، وإعفاء من الرسوم الدراسية في الجامعات الحكومية لدرجات الماجستير والدكتوراه الوطنية. لا تغطي تكاليف البرامج الأخرى.",
+    "who": "طلاب دوليون ترشّحهم جامعة فرنسية. تقدّم للجامعة، وهي ترفع ملفك إلى كامبوس فرانس.",
+    "window": "آخر موعد لترشيحات الجامعات 6 يناير 2027، ولكل جامعة موعد داخلي أبكر غالباً في نوفمبر أو ديسمبر."
+   }
+  },
+  {
+   "id": "hungaricum",
+   "host": "hu",
+   "levels": [
+    "ba",
+    "ma",
+    "phd"
+   ],
+   "fund": "full",
+   "opens": null,
+   "deadline": "2027-01-15",
+   "confirmed": false,
+   "url": "https://stipendiumhungaricum.hu/",
+   "en": {
+    "name": "Stipendium Hungaricum",
+    "by": "Government of Hungary · Tempus Public Foundation",
+    "covers": "Tuition waiver, monthly stipend, accommodation or housing contribution, and health insurance. Airfare is not covered.",
+    "who": "Sudan is a Sending Partner. Applicants must hold Sudanese nationality and are nominated by the Sudanese partner after applying online.",
+    "window": "Last round closed on 15 January 2026. The 2027/28 round is expected to close around mid-January 2027; check the official site for the confirmed date."
+   },
+   "ar": {
+    "name": "منحة ستيبنديوم هنغاريكوم (المجر)",
+    "by": "الحكومة المجرية · مؤسسة تمبوس",
+    "covers": "إعفاء من الرسوم الدراسية، وراتب شهري، ومساهمة في السكن، وتأمين صحي. لا تشمل تذاكر السفر.",
+    "who": "السودان من الدول الشريكة في البرنامج. يُشترط حمل الجنسية السودانية، ويتم الترشيح عبر الجهة السودانية الشريكة بعد التقديم الإلكتروني.",
+    "window": "أُغلقت الدورة السابقة في 15 يناير 2026. يُتوقع أن تُغلق دورة 2027/2028 في منتصف يناير 2027 تقريباً؛ تأكد من الموعد على الموقع الرسمي."
+   }
+  },
+  {
+   "id": "turkiye",
+   "host": "tr",
+   "levels": [
+    "ba",
+    "ma",
+    "phd"
+   ],
+   "fund": "full",
+   "opens": "2027-01-10",
+   "deadline": "2027-02-20",
+   "confirmed": false,
+   "url": "https://www.turkiyeburslari.gov.tr/",
+   "en": {
+    "name": "Türkiye Scholarships (Türkiye Bursları)",
+    "by": "Government of Türkiye · YTB",
+    "covers": "Tuition, monthly stipend, accommodation, health insurance and a one-year Turkish language course.",
+    "who": "Open to all nationalities. Age limits apply (bachelor's under 21, master's under 30, PhD under 35).",
+    "window": "The main round usually runs 10 January – 20 February. The 2026 round used these dates; 2027 dates are announced by YTB, usually in late December."
+   },
+   "ar": {
+    "name": "منح تركيا (Türkiye Bursları)",
+    "by": "الحكومة التركية · رئاسة أتراك المهجر",
+    "covers": "الرسوم الدراسية، وراتب شهري، وسكن، وتأمين صحي، وسنة لتعلّم اللغة التركية.",
+    "who": "مفتوحة لكل الجنسيات، مع حدود للعمر (البكالوريوس أقل من 21، والماجستير أقل من 30، والدكتوراه أقل من 35).",
+    "window": "تُفتح الدورة الرئيسية عادة من 10 يناير إلى 20 فبراير، وهي مواعيد دورة 2026؛ وتُعلن مواعيد 2027 رسمياً عادة في أواخر ديسمبر."
+   }
+  },
+  {
+   "id": "erasmus",
+   "host": "eu",
+   "levels": [
+    "ma"
+   ],
+   "fund": "full",
+   "opens": null,
+   "deadline": null,
+   "confirmed": true,
+   "url": "https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters",
+   "en": {
+    "name": "Erasmus Mundus Joint Masters",
+    "by": "European Union · Erasmus+",
+    "covers": "Programme participation costs, a monthly living allowance and travel and visa support, depending on the programme.",
+    "who": "Graduates from any country. You apply directly to one of the joint master's programmes run by groups of European universities.",
+    "window": "Each programme sets its own deadline; most close between October and January."
+   },
+   "ar": {
+    "name": "منح إيراسموس موندوس للماجستير المشترك",
+    "by": "الاتحاد الأوروبي · برنامج إيراسموس+",
+    "covers": "تكاليف المشاركة في البرنامج، وراتب معيشي شهري، ودعم للسفر والتأشيرة، حسب كل برنامج.",
+    "who": "خريجون من أي دولة. يتم التقديم مباشرة إلى أحد برامج الماجستير المشتركة التي تديرها مجموعات من الجامعات الأوروبية.",
+    "window": "لكل برنامج موعده الخاص، ومعظمها تُغلق بين أكتوبر ويناير."
+   }
+  },
+  {
+   "id": "epos",
+   "host": "de",
+   "levels": [
+    "ma",
+    "phd"
+   ],
+   "fund": "full",
+   "opens": null,
+   "deadline": "2026-10-31",
+   "confirmed": true,
+   "url": "https://www.daad.de/go/en/stipa50076777",
+   "en": {
+    "name": "DAAD EPOS – Development-Related Postgraduate Courses",
+    "by": "DAAD (German Academic Exchange Service)",
+    "covers": "Full DAAD scholarship for selected development-related master's and PhD courses in Germany.",
+    "who": "Graduates from developing countries on the DAC list, including Sudan, with at least two years of professional experience.",
+    "window": "Deadlines are set by each course, mostly August–October, about a year before studies start."
+   },
+   "ar": {
+    "name": "منح DAAD EPOS للدراسات العليا التنموية (ألمانيا)",
+    "by": "الهيئة الألمانية للتبادل الأكاديمي DAAD",
+    "covers": "منحة DAAD كاملة لبرامج ماجستير ودكتوراه مختارة في مجالات التنمية في ألمانيا.",
+    "who": "خريجون من الدول النامية المدرجة في قائمة DAC، ومنها السودان، لديهم خبرة عمل لا تقل عن سنتين.",
+    "window": "لكل برنامج موعده، ومعظمها بين أغسطس وأكتوبر، قبل بدء الدراسة بسنة تقريباً."
+   }
+  },
+  {
+   "id": "mext",
+   "host": "jp",
+   "levels": [
+    "ba",
+    "ma",
+    "phd"
+   ],
+   "fund": "full",
+   "opens": null,
+   "deadline": "2026-05-08",
+   "confirmed": true,
+   "url": "https://www.sdn.emb-japan.go.jp/itpr_en/culture_education.html",
+   "en": {
+    "name": "Japanese Government (MEXT) Scholarship",
+    "by": "Japan's Ministry of Education · Embassy of Japan in Sudan",
+    "covers": "Tuition, monthly stipend and return airfare.",
+    "who": "Sudanese applicants apply through the Embassy of Japan in Sudan, which currently operates temporarily from Cairo. Applicants living outside Sudan must show their legal residence status.",
+    "window": "The embassy round runs in spring; the 2026 deadline for documents was 8 May. Watch the embassy page for the next round."
+   },
+   "ar": {
+    "name": "منحة الحكومة اليابانية (MEXT)",
+    "by": "وزارة التعليم اليابانية · سفارة اليابان في السودان",
+    "covers": "الرسوم الدراسية، وراتب شهري، وتذكرة سفر ذهاباً وإياباً.",
+    "who": "يتقدم السودانيون عبر سفارة اليابان في السودان، التي تعمل مؤقتاً من القاهرة. وعلى المقيمين خارج السودان إثبات وضع إقامتهم القانونية.",
+    "window": "تُفتح دورة السفارة في الربيع، وكان آخر موعد لتسليم الوثائق في 2026 هو 8 مايو. تابع صفحة السفارة للدورة القادمة."
+   }
+  },
+  {
+   "id": "isdb",
+   "host": "multi",
+   "levels": [
+    "ba",
+    "ma",
+    "phd"
+   ],
+   "fund": "full",
+   "opens": null,
+   "deadline": "2026-01-31",
+   "confirmed": true,
+   "url": "https://www.isdb.org/scholarships",
+   "en": {
+    "name": "Islamic Development Bank (IsDB) Scholarships",
+    "by": "Islamic Development Bank",
+    "covers": "Tuition, monthly stipend and medical insurance.",
+    "who": "Sudan is an IsDB member country. Programmes include master's in science and technology for least developed member countries and PhD/postdoctoral research in high technology.",
+    "window": "The 2026–27 round closed on 31 January 2026. The 2027–28 programme page is live; check it for the new call and deadline."
+   },
+   "ar": {
+    "name": "منح البنك الإسلامي للتنمية",
+    "by": "البنك الإسلامي للتنمية",
+    "covers": "الرسوم الدراسية، وراتب شهري، وتأمين صحي.",
+    "who": "السودان دولة عضو في البنك. تشمل البرامج الماجستير في العلوم والتقنية للدول الأعضاء الأقل نمواً، والدكتوراه وما بعد الدكتوراه في التقنية المتقدمة.",
+    "window": "أُغلقت دورة 2026–2027 في 31 يناير 2026. صفحة برامج 2027–2028 منشورة؛ راجعها لمعرفة الإعلان الجديد وموعده."
+   }
+  },
+  {
+   "id": "csc",
+   "host": "cn",
+   "levels": [
+    "ba",
+    "ma",
+    "phd"
+   ],
+   "fund": "full",
+   "opens": null,
+   "deadline": null,
+   "confirmed": true,
+   "url": "https://www.campuschina.org/",
+   "en": {
+    "name": "Chinese Government Scholarship (CSC)",
+    "by": "China Scholarship Council",
+    "covers": "Full scholarship: tuition, on-campus accommodation, monthly allowance and medical insurance.",
+    "who": "International students apply through a Chinese university (Type B) or through the Chinese embassy in their country (Type A).",
+    "window": "University deadlines usually fall between December and April; embassy rounds vary by country."
+   },
+   "ar": {
+    "name": "منحة الحكومة الصينية (CSC)",
+    "by": "مجلس المنح الصيني",
+    "covers": "منحة كاملة: الرسوم الدراسية، وسكن جامعي، ومخصص شهري، وتأمين صحي.",
+    "who": "يتقدم الطلاب الدوليون عبر جامعة صينية (النوع B) أو عبر السفارة الصينية في بلدهم (النوع A).",
+    "window": "مواعيد الجامعات عادة بين ديسمبر وأبريل، ومواعيد السفارات تختلف من بلد لآخر."
+   }
+  },
+  {
+   "id": "saudi",
+   "host": "sa",
+   "levels": [
+    "ba",
+    "ma",
+    "phd"
+   ],
+   "fund": "full",
+   "opens": null,
+   "deadline": null,
+   "confirmed": true,
+   "url": "https://studyinsaudi.moe.gov.sa/",
+   "en": {
+    "name": "Study in Saudi Arabia scholarships",
+    "by": "Saudi Ministry of Education",
+    "covers": "Funded places at Saudi public universities with no tuition fees; benefits such as housing and a monthly allowance vary by university.",
+    "who": "International students living outside Saudi Arabia who do not hold Saudi residency. One application on the official portal covers several universities.",
+    "window": "Application windows are announced on the portal and differ for undergraduate and postgraduate study."
+   },
+   "ar": {
+    "name": "منح الدراسة في السعودية",
+    "by": "وزارة التعليم السعودية",
+    "covers": "مقاعد ممولة في الجامعات السعودية الحكومية بدون رسوم دراسية، ومزايا مثل السكن والمكافأة الشهرية تختلف حسب الجامعة.",
+    "who": "طلاب دوليون مقيمون خارج السعودية ولا يحملون إقامة سعودية. طلب واحد على المنصة الرسمية يشمل عدة جامعات.",
+    "window": "تُعلن فترات التقديم على المنصة، وتختلف بين البكالوريوس والدراسات العليا."
+   }
+  },
+  {
+   "id": "mastercard",
+   "host": "multi",
+   "levels": [
+    "ba",
+    "ma"
+   ],
+   "fund": "full",
+   "opens": null,
+   "deadline": null,
+   "confirmed": true,
+   "url": "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/",
+   "en": {
+    "name": "Mastercard Foundation Scholars Program",
+    "by": "Mastercard Foundation and partner universities",
+    "covers": "Tuition, accommodation, monthly allowance and travel, plus mentoring and leadership training; details vary by university.",
+    "who": "Citizens of African countries with financial need. Each partner university (in Africa, North America, Europe and the Middle East) runs its own selection.",
+    "window": "Each university sets its own deadline. Note: the UK partners are not an option for Sudanese passport holders at present (see the UK note above)."
+   },
+   "ar": {
+    "name": "برنامج منح مؤسسة ماستركارد",
+    "by": "مؤسسة ماستركارد والجامعات الشريكة",
+    "covers": "الرسوم الدراسية، والسكن، ومخصص شهري، والسفر، مع إرشاد وتدريب على القيادة؛ والتفاصيل تختلف حسب الجامعة.",
+    "who": "مواطنو الدول الأفريقية ذوو الحاجة المالية. لكل جامعة شريكة (في أفريقيا وأمريكا الشمالية وأوروبا والشرق الأوسط) اختيارها الخاص.",
+    "window": "لكل جامعة موعدها الخاص. ملاحظة: الجامعات البريطانية الشريكة غير متاحة حالياً لحاملي الجواز السوداني (راجع ملاحظة بريطانيا أعلاه)."
+   }
+  },
+  {
+   "id": "dafi",
+   "host": "multi",
+   "levels": [
+    "ba"
+   ],
+   "fund": "full",
+   "opens": null,
+   "deadline": null,
+   "confirmed": true,
+   "url": "https://www.unhcr.org/what-we-do/build-better-futures/education/higher-education-and-skills/dafi-tertiary-scholarship",
+   "en": {
+    "name": "DAFI Scholarship for refugees",
+    "by": "UNHCR · German Government · Mastercard Foundation",
+    "covers": "University or technical studies in the host country: tuition, monthly stipend and support such as transport and housing, depending on the country.",
+    "who": "Registered refugees, such as Sudanese refugees in host countries, and refugees living in Sudan. Applications go through UNHCR and its partner in each country.",
+    "window": "Each country office announces its own call, usually between April and September."
+   },
+   "ar": {
+    "name": "منحة DAFI للاجئين",
+    "by": "المفوضية السامية لشؤون اللاجئين · الحكومة الألمانية · مؤسسة ماستركارد",
+    "covers": "الدراسة الجامعية أو التقنية في بلد اللجوء: الرسوم الدراسية، وراتب شهري، ودعم مثل المواصلات والسكن حسب البلد.",
+    "who": "اللاجئون المسجلون، ومنهم اللاجئون السودانيون في بلدان اللجوء، واللاجئون المقيمون في السودان. يتم التقديم عبر المفوضية وشريكها في كل بلد.",
+    "window": "يعلن كل مكتب قُطري عن دورته الخاصة، وغالباً بين أبريل وسبتمبر."
+   }
+  }
+ ]
+}

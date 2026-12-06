@@ -52,6 +52,21 @@
   var sel = $("#srcSel"); if (sel) sel.addEventListener("change", function () { state.src = sel.value; apply(); });
   var q = $("#q"); if (q) q.addEventListener("input", function () { state.q = q.value.trim().toLowerCase(); apply(); });
 
+  // Scholarship filters.
+  var sl = $("#schList");
+  if (sl) {
+    var cards = $$(".sch", sl), fs = $$("[data-sf]");
+    var run = function () {
+      var n = 0;
+      cards.forEach(function (c) {
+        var ok = fs.every(function (f) { var v = f.value, k = f.getAttribute("data-sf"); return !v || (" " + c.getAttribute("data-" + k) + " ").indexOf(" " + v + " ") > -1; });
+        c.hidden = !ok; if (ok) n++;
+      });
+      $("#schCount").textContent = n; $("#schNone").hidden = n > 0;
+    };
+    fs.forEach(function (f) { f.addEventListener("change", run); });
+  }
+
   // Copy phone numbers.
   var toast = $("#toast"), tt;
   function say(m) { if (!toast) return; toast.textContent = m; toast.hidden = false; clearTimeout(tt); tt = setTimeout(function () { toast.hidden = true; }, 1800); }

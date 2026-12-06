@@ -67,7 +67,7 @@ export function layout(ctx, page, body, ld = [], sub = null) {
     <a class="brand" href="${pagePath(lang, "news")}">${LOGO}<span><span class="wm">${t.brandWm}</span><small>${esc(t.tagline)}</small></span></a>
     <a class="lang-switch" href="${P(o)}" hreflang="${o}" lang="${o}" data-setlang="${o}">${esc(t.otherLabel)}</a>
   </div>
-  <nav class="top" aria-label="${lang === "ar" ? "الأقسام" : "Sections"}">${nav}</nav>
+  <nav class="top" aria-label="${lang === "ar" ? "الأقسام" : "Sections"}">${nav}<a href="/${lang}/scholarships/"${page === "scholarships" ? ' aria-current="page"' : ""}>${lang === "ar" ? "منح دراسية" : "Scholarships"}</a></nav>
 </header>
 <main id="main" class="wrap">
   <section class="hero">
@@ -82,7 +82,7 @@ ${body}
     <span class="credit">© ${new Date(ctx.lastUpdate).getUTCFullYear()} ${esc(t.copyName)}</span>
     <span class="credit">${esc(t.builtBy)} <bdi>BahaWorks</bdi></span>
     <span>${esc(t.contact)}: <!--email_off--><a href="mailto:${esc(cfg.contactEmail)}"><bdi>${esc(cfg.contactEmail)}</bdi></a><!--/email_off--></span>
-    <span><a href="${pagePath(lang, "about")}">${esc(t.nav.about)}</a> · <a href="/${lang}/about/editorial/">${esc(lang === "ar" ? "المعايير والتصحيحات" : "Standards & corrections")}</a> · <a href="${pagePath(lang, "sources")}">${esc(t.nav.sources)}</a> · <a href="${P(o)}" hreflang="${o}" data-setlang="${o}">${esc(T[o].nav[page])}</a></span>
+    <span><a href="${pagePath(lang, "about")}">${esc(t.nav.about)}</a> · <a href="/${lang}/about/editorial/">${esc(lang === "ar" ? "المعايير والتصحيحات" : "Standards & corrections")}</a> · <a href="${pagePath(lang, "sources")}">${esc(t.nav.sources)}</a> · <a href="/${lang}/scholarships/">${lang === "ar" ? "منح دراسية للسودانيين" : "Scholarships for Sudanese"}</a> · <a href="${P(o)}" hreflang="${o}" data-setlang="${o}">${esc(T[o].nav[page])}</a></span>
     <span><a href="${wa(lang === "ar" ? "لمحة: أخبار السودان في مكان واحد" : "Lamha: Sudan news in one place", cfg.siteUrl + pagePath(lang, "news"))}" target="_blank" rel="noopener" class="wa-link">${WA} ${esc(lang === "ar" ? "شارك لمحة على واتساب" : "Share Lamha on WhatsApp")}</a></span>
   </footer>
 </main>
@@ -532,7 +532,7 @@ export const REGIONS = {
 };
 export const REGION_KEYS = ["darfur", "el-fasher", "khartoum", "kordofan"];
 export const regionPath = (L, k) => `/${L}/region/${k}/`;
-export const regionLinks = L => `<p class="club-links region-links">${REGION_KEYS.map(k => `<a class="btn" href="${regionPath(L, k)}">${esc(REGIONS[k][L].name)}</a>`).join("")}</p>`;
+export const regionLinks = L => `<p class="club-links region-links">${REGION_KEYS.map(k => `<a class="btn" href="${regionPath(L, k)}">${esc(REGIONS[k][L].name)}</a>`).join("")}<a class="btn" href="/${L}/scholarships/">🎓 ${L === "ar" ? "منح دراسية" : "Scholarships"}</a></p>`;
 export function regionPage(ctx, k) {
   const L = ctx.lang, t = T[L], R = REGIONS[k], r = R[L];
   const cl = ctx.clusters[L].filter(c => c.members.some(m => R.re.test(m.title)));
@@ -553,4 +553,59 @@ export function regionPage(ctx, k) {
     path: { ar: regionPath("ar", k), en: regionPath("en", k) },
     title: L === "ar" ? `أخبار ${r.name} اليوم من كل المصادر | لمحة` : `${r.name} news today from every source | Lamha`,
     desc: r.intro[0].slice(0, 155), eyebrow: L === "ar" ? "أخبار المناطق" : "Regional news", h1, lede: r.intro[1] });
+}
+
+/* ---------- Scholarships for Sudanese ---------- */
+const SC = {
+  ar: { h1: "منح دراسية للسودانيين", eyebrow: "الدراسة في الخارج", title: "منح دراسية للسودانيين 2027 | ممولة بالكامل وجزئياً | لمحة",
+    desc: "دليل محدّث لمنح دراسية مفتوحة للطلاب السودانيين: ألمانيا وتركيا والمجر وفرنسا واليابان والصين والسعودية وغيرها، مع المواعيد والروابط الرسمية.",
+    lede: "منح حكومية ودولية يمكن للسودانيين التقدم لها، مع ما تغطيه كل منحة وشروطها ومواعيدها ورابطها الرسمي. راجعنا كل منحة من موقعها الرسمي.",
+    uk: "تنبيه: منذ 26 مارس 2026 أوقفت بريطانيا منح تأشيرات الدراسة لحاملي الجواز السوداني، لذلك لا تشمل هذه الصفحة المنح البريطانية مثل تشيفنينج.",
+    note: "لمحة دليل معلوماتي فقط، ولا علاقة لها بأي جهة مانحة ولا تقدّم خدمات تقديم. التقديم دائماً مجاني عبر الروابط الرسمية؛ احذر من أي جهة تطلب مالاً مقابل «ضمان» منحة.",
+    all: "الكل", f: { host: "الدولة", level: "الدرجة", fund: "التمويل", status: "الحالة" },
+    lv: { ba: "بكالوريوس", ma: "ماجستير", phd: "دكتوراه" }, fd: { full: "ممولة بالكامل", partial: "تمويل جزئي" },
+    st: { open: "التقديم مفتوح", soon: "قريباً", closed: "مغلقة · الدورة القادمة", varies: "المواعيد تختلف" },
+    host: { fr: "فرنسا", hu: "المجر", tr: "تركيا", eu: "أوروبا", de: "ألمانيا", jp: "اليابان", cn: "الصين", sa: "السعودية", multi: "عدة دول" },
+    covers: "ما تغطيه", who: "من يمكنه التقديم", when: "المواعيد", dl: "آخر موعد", exp: "متوقع", apply: "الموقع الرسمي", checked: "آخر مراجعة", none: "لا توجد منح تطابق هذا الاختيار.", report: "أبلغ عن معلومة غير صحيحة", n: "منحة" },
+  en: { h1: "Scholarships for Sudanese students", eyebrow: "Study abroad", title: "Scholarships for Sudanese students 2027 | Fully and partly funded | Lamha",
+    desc: "An up-to-date guide to scholarships open to Sudanese students in Germany, Türkiye, Hungary, France, Japan, China, Saudi Arabia and more, with deadlines and official links.",
+    lede: "Government and international scholarships that Sudanese applicants can apply for, with what each covers, who can apply, key dates and the official link. Every entry was checked against its official site.",
+    uk: "Note: since 26 March 2026 the UK no longer issues study visas to Sudanese passport holders, so UK scholarships such as Chevening are not listed here.",
+    note: "Lamha is an information guide only. It is not linked to any scholarship provider and does not offer application services. Applying is always free through the official links; beware of anyone charging money to \"guarantee\" a scholarship.",
+    all: "All", f: { host: "Country", level: "Level", fund: "Funding", status: "Status" },
+    lv: { ba: "Bachelor's", ma: "Master's", phd: "PhD" }, fd: { full: "Fully funded", partial: "Partly funded" },
+    st: { open: "Open now", soon: "Coming soon", closed: "Closed · next round", varies: "Dates vary" },
+    host: { fr: "France", hu: "Hungary", tr: "Türkiye", eu: "Europe", de: "Germany", jp: "Japan", cn: "China", sa: "Saudi Arabia", multi: "Several countries" },
+    covers: "What it covers", who: "Who can apply", when: "Dates", dl: "Deadline", exp: "expected", apply: "Official website", checked: "Last checked", none: "No scholarships match this selection.", report: "Report incorrect information", n: "scholarships" }
+};
+export const scholarshipsPath = L => `/${L}/scholarships/`;
+const schStatus = (x, now) => {
+  const d = x.deadline && Date.parse(x.deadline + "T23:59:59Z"), o = x.opens && Date.parse(x.opens + "T00:00:00Z");
+  if (!d) return "varies";
+  if (now > d) return "closed";
+  if ((o && now < o) || !x.confirmed) return "soon";
+  return "open";
+};
+export function scholarshipsPage(ctx) {
+  const L = ctx.lang, s = SC[L], data = ctx.scholarships, now = ctx.lastUpdate;
+  const order = { open: 0, soon: 1, varies: 2, closed: 3 };
+  const items = data.items.map(x => ({ ...x, st: schStatus(x, now) })).sort((a, b) => order[a.st] - order[b.st] || (a.deadline || "9").localeCompare(b.deadline || "9"));
+  const fmt = d => new Intl.DateTimeFormat(T[L].locale, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(d + "T12:00:00Z"));
+  const sel = (k, opts) => `<label class="sch-f"><span>${esc(s.f[k])}</span><select data-sf="${k}"><option value="">${esc(s.all)}</option>${opts.map(([v, t]) => `<option value="${v}">${esc(t)}</option>`).join("")}</select></label>`;
+  const hosts = [...new Set(items.map(x => x.host))];
+  const filters = `<div class="sch-filters">${sel("host", hosts.map(h => [h, s.host[h]]))}${sel("level", Object.entries(s.lv))}${sel("fund", Object.entries(s.fd))}${sel("status", Object.entries(s.st))}</div>`;
+  const cls = { open: "", soon: "gold", closed: "ghost", varies: "ghost" };
+  const cards = items.map(x => { const t = x[L];
+    return `<article class="sch" id="${x.id}" data-host="${x.host}" data-level="${x.levels.join(" ")}" data-fund="${x.fund}" data-status="${x.st}">
+      <div class="sch-top"><span class="pill ${cls[x.st]}">${esc(s.st[x.st])}</span><span class="pill ghost">${esc(s.host[x.host])}</span><span class="pill ghost">${esc(s.fd[x.fund])}</span></div>
+      <h2>${esc(t.name)}</h2><p class="muted small">${esc(t.by)} · ${x.levels.map(l => esc(s.lv[l])).join(L === "ar" ? "، " : ", ")}</p>
+      <dl class="kv"><div><dt>${esc(s.covers)}</dt><dd>${esc(t.covers)}</dd></div><div><dt>${esc(s.who)}</dt><dd>${esc(t.who)}</dd></div><div><dt>${esc(s.when)}</dt><dd>${x.deadline && x.st !== "closed" ? `<strong>${esc(s.dl)}: ${esc(fmt(x.deadline))}${x.confirmed ? "" : ` (${esc(s.exp)})`}</strong> · ` : ""}${esc(t.window)}</dd></div></dl>
+      <p class="sch-foot"><a class="btn" ${ext(x.url)}>${esc(s.apply)} ${FWD(L)}</a> <span class="muted small">${esc(s.checked)}: <time datetime="${data.checked}">${esc(fmt(data.checked))}</time></span> ${share(ctx, t.name, ctx.cfg.siteUrl + scholarshipsPath(L) + "#" + x.id)}</p></article>`; }).join("");
+  const body = `<section><p class="tipbox">${esc(s.uk)}</p>${filters}
+    <div class="sec-h"><h2>${esc(s.h1)}</h2><span id="schCount">${items.length}</span></div>
+    <div class="sch-list" id="schList">${cards}</div><p class="muted" id="schNone" hidden>${esc(s.none)}</p>
+    <p class="muted small">${esc(s.note)} · <!--email_off--><a href="mailto:${esc(ctx.cfg.contactEmail)}?subject=${encodeURIComponent(L === "ar" ? "تصحيح: المنح" : "Correction: scholarships")}">${esc(s.report)}</a><!--/email_off--></p></section>`;
+  const ld = [{ "@context": "https://schema.org", "@type": "ItemList", name: s.h1, numberOfItems: items.length,
+    itemListElement: items.map((x, i) => ({ "@type": "ListItem", position: i + 1, name: x[L].name, url: x.url })) }];
+  return layout(ctx, "scholarships", body, ld, { path: { ar: scholarshipsPath("ar"), en: scholarshipsPath("en") }, title: s.title, desc: s.desc, eyebrow: s.eyebrow, h1: s.h1, lede: s.lede });
 }

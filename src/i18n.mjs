@@ -5,7 +5,7 @@ export const T = {
   en: {
     dir: "ltr", locale: "en-GB", ogLocale: "en_US", other: "ar", otherLabel: "عربي",
     brandWm: 'Lamha <span>· لمحة</span>', tagline: "Sudan news at a glance",
-    nav: { news: "News", official: "Official", sports: "Sports", hotels: "Hotels", sources: "Sources", about: "About" },
+    nav: { scholarships: "Scholarships", news: "News", official: "Official", sports: "Sports", hotels: "Hotels", sources: "Sources", about: "About" },
     eyebrow: { news: "Sudan news aggregator", official: "Statements & communiqués", sports: "Sudanese football", hotels: "Where to stay", sources: "Transparency", about: "About Lamha" },
     title: { news: "Sudan news at a glance", official: "Official statements on Sudan", sports: "Al-Hilal, Al-Merrikh & the national team", hotels: "Hotels in Khartoum and Port Sudan", sources: "Every source we read", about: "Independent. Unaffiliated. Linked to the source." },
     lede: {
@@ -63,7 +63,7 @@ export const T = {
   ar: {
     dir: "rtl", locale: "ar-SD-u-nu-latn", ogLocale: "ar_SD", other: "en", otherLabel: "EN",
     brandWm: 'لمحة <span>· Lamha</span>', tagline: "أخبار السودان في لمحة",
-    nav: { news: "الأخبار", official: "بيانات رسمية", sports: "الرياضة", hotels: "الفنادق", sources: "المصادر", about: "عن لمحة" },
+    nav: { scholarships: "منح دراسية", news: "الأخبار", official: "بيانات رسمية", sports: "الرياضة", hotels: "الفنادق", sources: "المصادر", about: "عن لمحة" },
     eyebrow: { news: "لمحة نيوز · ملخص أخبار السودان في مكان واحد", official: "بيانات وتصريحات رسمية", sports: "الكرة السودانية", hotels: "فنادق السودان", sources: "الشفافية", about: "عن لمحة" },
     title: { news: "أخبار السودان في لمحة", official: "البيانات الرسمية بشأن السودان", sports: "الهلال والمريخ والمنتخب الوطني", hotels: "فنادق الخرطوم وبورتسودان", sources: "كل المصادر التي نتابعها", about: "مستقل. غير منحاز. مرتبط بالمصدر." },
     lede: {
