@@ -29,7 +29,9 @@ export function teamsOf(text, opts = {}) {
   return t;
 }
 
+const SPORT = /الهلال|المريخ|صقور الجديان|المنتخب الوطني|منتخب السودان|الدوري (?:السوداني|الرواندي|الممتاز)|دوري أبطال|كرة القدم|al[- ]?hilal|al[- ]?merrikh|falcons of jediane|football|premier league|champions league|\bcaf\b|afcon/i;
 const TOPICS = [
+  ["spt", SPORT],
   ["hum", /aid|famine|hunger|displac|refugee|humanitarian|cholera|malaria|shelter|unicef|wfp|إغاث|مجاع|نازح|لاجئ|إنساني|انساني|المعونات|الكوليرا|الملاريا|مأوى|مشرد/i],
   ["war", /drone|attack|fighting|clash|strike|killed|offensive|army|militia|rsf|مسير|هجوم|معارك|قتال|اشتباك|قصف|مقتل|الجيش|الدعم السريع|ميليشي/i],
   ["eco", /econom|inflation|currency|pound|gold|fuel|price|factory|trade|bank|اقتصاد|التضخم|الجنيه|الذهب|الوقود|أسعار|الأسعار|مصانع|تجار|البنك/i],

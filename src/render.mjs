@@ -2,6 +2,7 @@ import { T, PAGES, pagePath } from "./i18n.mjs";
 
 export const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const ext = u => `href="${esc(u)}" target="_blank" rel="noopener"`;
+const fmtMonth = (lang, d) => new Intl.DateTimeFormat(T[lang].locale, { month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(d));
 const fmtDate = (lang, ts, approx) => new Intl.DateTimeFormat(T[lang].locale, approx
   ? { month: "long", year: "numeric", timeZone: "UTC" }
   : { day: "numeric", month: "short", timeZone: "UTC" }).format(new Date(ts));
@@ -81,7 +82,7 @@ ${body}
     <span class="credit">© ${new Date(ctx.lastUpdate).getUTCFullYear()} ${esc(t.copyName)}</span>
     <span class="credit">${esc(t.builtBy)} <bdi>BahaWorks</bdi></span>
     <span>${esc(t.contact)}: <!--email_off--><a href="mailto:${esc(cfg.contactEmail)}"><bdi>${esc(cfg.contactEmail)}</bdi></a><!--/email_off--></span>
-    <span><a href="${pagePath(lang, "about")}">${esc(t.nav.about)}</a> · <a href="${pagePath(lang, "sources")}">${esc(t.nav.sources)}</a> · <a href="${P(o)}" hreflang="${o}" data-setlang="${o}">${esc(T[o].nav[page])}</a></span>
+    <span><a href="${pagePath(lang, "about")}">${esc(t.nav.about)}</a> · <a href="/${lang}/about/editorial/">${esc(lang === "ar" ? "المعايير والتصحيحات" : "Standards & corrections")}</a> · <a href="${pagePath(lang, "sources")}">${esc(t.nav.sources)}</a> · <a href="${P(o)}" hreflang="${o}" data-setlang="${o}">${esc(T[o].nav[page])}</a></span>
     <span><a href="${wa(lang === "ar" ? "لمحة: أخبار السودان في مكان واحد" : "Lamha: Sudan news in one place", cfg.siteUrl + pagePath(lang, "news"))}" target="_blank" rel="noopener" class="wa-link">${WA} ${esc(lang === "ar" ? "شارك لمحة على واتساب" : "Share Lamha on WhatsApp")}</a></span>
   </footer>
 </main>
@@ -121,7 +122,7 @@ export function newsPage(ctx) {
   const lead = [...cl].filter(c => c.sources >= 2 && ctx.lastUpdate - c.ts < 48 * 3600e3).sort((a, b) => b.sources - a.sources || b.members.length - a.members.length)[0];
   const brief = ctx.brief?.[L]?.length ? `<section class="brief" aria-labelledby="bh"><h2 id="bh">${esc(t.briefH)}</h2><ol>${ctx.brief[L].map(b => {
     const c = b.i >= 0 ? cl[b.i] : null; return `<li>${esc(b.text)}${c ? ` <a ${ext(c.lead.url)}>↗ ${esc(sn(ctx, c.lead.src))}${c.members.length > 1 ? ` +${c.members.length - 1}` : ""}</a>` : ""}</li>`;
-  }).join("")}</ol><small>${esc(t.briefNote)} · ${esc(t.lastUp)}: <time datetime="${new Date(ctx.brief.ts).toISOString()}">${esc(fmtStamp(L, ctx.brief.ts))}</time> ${esc(t.gmt)}</small>${ctx.briefDays?.length ? `<a class="brief-archive" href="${briefPath(L)}">${esc(L === "ar" ? "أرشيف الموجز اليومي" : "Daily brief archive")} ${FWD(L)}</a>` : ""}<a class="wa-share" target="_blank" rel="noopener" href="${wa(`${t.briefH}\n${ctx.brief[L].map((b, i) => `${i + 1}. ${b.text}`).join("\n")}`, ctx.cfg.siteUrl + pagePath(L, "news"))}">${WA}<span>${esc(SH[L].brief)}</span></a></section>` : "";
+  }).join("")}</ol><small>${esc(t.briefNote)} · ${esc(L === "ar" ? "صدر الموجز" : "Brief published")}: <time datetime="${new Date(ctx.brief.ts).toISOString()}">${esc(fmtStamp(L, ctx.brief.ts))}</time> ${esc(t.gmt)}</small>${ctx.briefDays?.length ? `<a class="brief-archive" href="${briefPath(L)}">${esc(L === "ar" ? "أرشيف الموجز اليومي" : "Daily brief archive")} ${FWD(L)}</a>` : ""}<a class="wa-share" target="_blank" rel="noopener" href="${wa(`${t.briefH}\n${ctx.brief[L].map((b, i) => `${i + 1}. ${b.text}`).join("\n")}`, ctx.cfg.siteUrl + pagePath(L, "news"))}">${WA}<span>${esc(SH[L].brief)}</span></a></section>` : "";
   const leadHtml = lead ? `<div class="sec-h"><h2>${esc(t.topStory)}</h2><span>${esc(t.topStoryNote)}</span></div>
   <article class="lead"><div class="band"></div><div class="in">
     <div class="meta"><span class="pill gold">${esc(t.sourcesN(lead.sources))}</span><span>${esc(fmtDate(L, lead.ts))}</span><span class="pill ghost">${esc(t.topics[lead.topic])}</span>${share(ctx, lead.lead.title, lead.lead.url)}</div>
@@ -311,6 +312,7 @@ export function hotelPage(ctx, h) {
     <div class="sec-h"><h2>${esc(L === "ar" ? `الإقامة في ${hs.city[h.city]}` : `Staying in ${hs.city[h.city]}`)}</h2></div>
     <div class="prose"><p>${esc(GUIDES[h.city][L].intro[0])}</p><ul>${GUIDES[h.city][L].tips.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>
     <p class="muted small">${esc(hs.note)}</p>
+    <p class="muted small checked">${esc(L === "ar" ? `آخر مراجعة للمعلومات: ${fmtMonth(L, ctx.hotelsChecked)}` : `Information last checked: ${fmtMonth(L, ctx.hotelsChecked)}`)} · <!--email_off--><a href="mailto:${esc(ctx.cfg.contactEmail)}?subject=${encodeURIComponent((L === "ar" ? "تصحيح معلومات: " : "Correction: ") + h.en)}">${esc(L === "ar" ? "أبلغ عن معلومة غير صحيحة" : "Report incorrect information")}</a><!--/email_off--></p>
     <div class="sec-h"><h2>${esc(hs.others)} ${esc(hs.city[h.city])}</h2><a href="${guidePath(L, h.city)}">${esc(HS[L].guide)}</a></div>
     <ul class="link-list">${others.map(x => `<li><a href="${hotelPath(L, x)}">${esc(x[L])}</a> <span class="muted">— ${esc(x.sub[L])}</span></li>`).join("")}</ul>
     <p><a href="${pagePath(L, "hotels")}">${BACK(L)} ${esc(hs.all)}</a></p></section>`;
@@ -433,11 +435,12 @@ export function sourcesPage(ctx) {
     const ids = ctx.sourceList.filter(s => news
       ? ((s.cat === "en" || s.cat === "ar") && (s.cat === L || has(s)))
       : (s.cat === cat && ((s.pageLangs || ["en", "ar"]).includes(L) || has(s))));
+    ids.sort((a, b) => (ctx.srcLast[b.id] || 0) - (ctx.srcLast[a.id] || 0));
     const rows = ids.map(s => {
       const n = ctx.srcCount[L][s.id] || 0;
-      return `<tr><td><a ${ext(s.site)}>${esc(s.name[ctx.lang])}</a></td><td>${typePill(ctx, s.id)}${s.pay ? ` <span class="pill ghost">${esc(t.paywall)}</span>` : ""}</td>${cat === "off" ? `<td>${esc(s.langs || "")}</td>` : ""}<td>${n ? `<span class="dot on"></span>${n}` : `<span class="dot"></span>${esc(t.live)}`}</td></tr>`;
+      return `<tr><td><a ${ext(s.site)}>${esc(s.name[ctx.lang])}</a></td><td>${typePill(ctx, s.id)}${s.pay ? ` <span class="pill ghost">${esc(t.paywall)}</span>` : ""}</td>${cat === "off" ? `<td>${esc(s.langs || "")}</td>` : ""}<td>${n ? `<span class="dot on"></span>${n}` : `<span class="dot"></span>${esc(t.live)}`}</td><td class="muted small">${ctx.srcLast[s.id] ? `<time datetime="${new Date(ctx.srcLast[s.id]).toISOString()}">${esc(fmtDate(L, ctx.srcLast[s.id]))}</time>` : esc(t.noRecent)}</td></tr>`;
     }).join("");
-    return `<div class="sec-h"><h2>${esc(t.tbl[cat])}</h2><span>${ids.length}</span></div><div class="tbl"><table><thead><tr><th>${esc(t.colName)}</th><th>${esc(t.colType)}</th>${cat === "off" ? `<th>${esc(t.colLang)}</th>` : ""}<th>${esc(t.colStatus)}</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+    return `<div class="sec-h"><h2>${esc(t.tbl[cat])}</h2><span>${ids.length}</span></div><div class="tbl"><table><thead><tr><th>${esc(t.colName)}</th><th>${esc(t.colType)}</th>${cat === "off" ? `<th>${esc(t.colLang)}</th>` : ""}<th>${esc(t.colStatus)}</th><th>${esc(t.colLast)}</th></tr></thead><tbody>${rows}</tbody></table></div>`;
   };
   return layout(ctx, "sources", `<section>${tbl(ctx.lang)}${tbl("off")}${tbl("sport")}</section>`);
 }
@@ -445,7 +448,8 @@ export function sourcesPage(ctx) {
 /* ---------- About ---------- */
 export function aboutPage(ctx) {
   const t = T[ctx.lang];
-  return layout(ctx, "about", `<section><div class="prose">${t.aboutP.map(p => `<p>${esc(p)}</p>`).join("")}</div>
+  return layout(ctx, "about", `<section><div class="prose">${t.aboutP.map(p => `<p>${esc(p)}</p>`).join("")}
+    <p><a href="${editorialPath(ctx.lang)}">${esc(ED[ctx.lang].h1)} ${FWD(ctx.lang)}</a></p></div>
     <div class="princ">${t.princ.map(([a, b]) => `<div><h2>${esc(a)}</h2><p>${esc(b)}</p></div>`).join("")}</div></section>`,
     [{ "@context": "https://schema.org", "@type": "AboutPage", name: t.docTitle.about }]);
 }
@@ -476,3 +480,36 @@ export function rss(ctx) {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>${esc(t.docTitle.news)}</title><link>${ctx.cfg.siteUrl}/${L}/</link><description>${esc(t.metaDesc.news)}</description><language>${L}</language><lastBuildDate>${new Date(ctx.lastUpdate).toUTCString()}</lastBuildDate>\n${items}\n</channel></rss>\n`;
 }
 export const notFound = () => `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>404 · لمحة</title><meta name="robots" content="noindex"><link rel="stylesheet" href="/static/style.css"></head><body><main class="chooser"><h1>404</h1><p>الصفحة غير موجودة · Page not found</p><p><a class="btn primary" href="/ar/">الرئيسية</a> <a class="btn" href="/en/">Home</a></p></main></body></html>`;
+
+const ED = {
+  en: { h1: "Editorial standards & corrections", eyebrow: "How Lamha works", lede: "How we choose sources, present conflicting claims, translate, and fix mistakes.",
+    secs: [
+      ["What Lamha does", ["Lamha does not report news. It collects headlines published by other outlets about Sudan, groups headlines about the same event together, and links every one of them to its original publisher. The full story is always on the publisher's own site."]],
+      ["How sources are chosen", ["We include Sudanese, regional and international outlets, UN agencies and official bodies that publish regularly about Sudan, across different political leanings and both languages. A source is listed whether or not we agree with it. Every source we read is listed on the Sources page, with the date of its latest story."]],
+      ["Neutrality and attribution", ["Headlines are shown as the publisher wrote them. We do not rewrite them to change their meaning, add labels, or choose sides. When a story is covered by several outlets, we show how many and which ones, so readers can compare.", "Statements by the Sudanese government, the Rapid Support Forces, armed movements, political parties and foreign governments appear under Official statements and are attributed to whoever issued them. Publishing a statement is not an endorsement of it."]],
+      ["Unconfirmed and conflicting claims", ["During a war, early reports are often incomplete or contradicted. Lamha shows claims as reported by named outlets; it does not confirm them. When outlets disagree, their headlines appear side by side in the same story group. Check the original sources before sharing."]],
+      ["The daily brief", ["The daily brief is a short machine-assisted summary of the most-covered stories, written only from headlines already on the page and linked back to them. It summarises what outlets reported; it adds no new facts or opinions."]],
+      ["Translations", ["Each edition shows headlines in its own language. Official statements and sports items in the other language may be shown with a machine translation, marked as translated, with a link to the original."]],
+      ["Corrections", ["If a headline is linked to the wrong source, grouped with an unrelated story, mistranslated, or a hotel detail is out of date, email us. We review every report and correct errors as quickly as we can. Errors in a publisher's own article must be raised with that publisher."]]
+    ] },
+  ar: { h1: "المعايير التحريرية والتصحيحات", eyebrow: "كيف تعمل لمحة", lede: "كيف نختار المصادر، ونعرض الروايات المتعارضة، ونترجم، ونصحّح الأخطاء.",
+    secs: [
+      ["ماذا تفعل لمحة", ["لمحة لا تنتج الأخبار. هي تجمع العناوين التي تنشرها المؤسسات الإعلامية عن السودان، وتضع العناوين المتعلقة بالحدث نفسه معاً، وتربط كل عنوان بناشره الأصلي. الخبر الكامل موجود دائماً على موقع الناشر."]],
+      ["كيف نختار المصادر", ["نتابع مؤسسات سودانية وإقليمية ودولية، ووكالات الأمم المتحدة، وجهات رسمية تنشر بانتظام عن السودان، من توجهات مختلفة وباللغتين. يُدرج المصدر سواء اتفقنا معه أم لا. كل المصادر التي نتابعها مذكورة في صفحة المصادر مع تاريخ آخر خبر لكل منها."]],
+      ["الحياد ونسبة الأخبار لمصادرها", ["تُعرض العناوين كما كتبها الناشر، ولا نعيد صياغتها لتغيير معناها أو نضيف إليها أوصافاً أو ننحاز لطرف. وعندما يغطي أكثر من مصدر الخبر نفسه، نُظهر عددها وأسماءها ليقارن القارئ بنفسه.", "تظهر بيانات الحكومة السودانية وقوات الدعم السريع والحركات المسلحة والأحزاب والحكومات الأجنبية في قسم البيانات الرسمية منسوبةً إلى الجهة التي أصدرتها. نشر البيان لا يعني تأييده."]],
+      ["الادعاءات غير المؤكدة والمتعارضة", ["في أوقات الحرب تكون الأخبار الأولى ناقصة أو متناقضة في أحيان كثيرة. تعرض لمحة الادعاءات كما نقلتها مصادر مسمّاة، ولا تؤكدها. وعندما تختلف المصادر تظهر عناوينها جنباً إلى جنب في مجموعة الخبر نفسها. تحقّق من المصادر الأصلية قبل المشاركة."]],
+      ["الموجز اليومي", ["الموجز اليومي ملخص قصير يُعَدّ بمساعدة آلية لأكثر الأخبار تغطية، من العناوين المنشورة في الصفحة فقط، ومرتبط بها. هو يلخّص ما نشرته المصادر ولا يضيف وقائع أو آراء جديدة."]],
+      ["الترجمة", ["تعرض كل نسخة العناوين بلغتها. وقد تظهر البيانات الرسمية والأخبار الرياضية المنشورة باللغة الأخرى بترجمة آلية مع الإشارة إلى أنها مترجمة ورابط إلى الأصل."]],
+      ["التصحيحات", ["إذا رُبط عنوان بمصدر خاطئ، أو وُضع مع خبر لا علاقة له به، أو كانت ترجمته غير دقيقة، أو كانت معلومة عن فندق قديمة، راسلنا بالبريد الإلكتروني. نراجع كل بلاغ ونصحّح الأخطاء في أسرع وقت ممكن. أما الأخطاء في مقال الناشر نفسه فتُرفع إلى الناشر."]]
+    ] }
+};
+export const editorialPath = L => `/${L}/about/editorial/`;
+export function editorialPage(ctx) {
+  const L = ctx.lang, e = ED[L];
+  const body = `<section><div class="prose">${e.secs.map(([h, ps]) => `<h2>${esc(h)}</h2>${ps.map(p => `<p>${esc(p)}</p>`).join("")}`).join("")}
+    <p><!--email_off--><a href="mailto:${esc(ctx.cfg.contactEmail)}?subject=${encodeURIComponent(L === "ar" ? "تصحيح" : "Correction")}"><bdi>${esc(ctx.cfg.contactEmail)}</bdi></a><!--/email_off--></p>
+    <p><a href="${pagePath(L, "sources")}">${esc(T[L].nav.sources)} ${FWD(L)}</a> · <a href="${pagePath(L, "about")}">${esc(T[L].nav.about)}</a></p></div></section>`;
+  return layout(ctx, "about", body, [{ "@context": "https://schema.org", "@type": "WebPage", name: e.h1 }], {
+    path: { ar: editorialPath("ar"), en: editorialPath("en") }, title: `${e.h1} · ${L === "ar" ? "لمحة" : "Lamha"}`,
+    desc: e.lede, eyebrow: e.eyebrow, h1: e.h1, lede: e.lede });
+}

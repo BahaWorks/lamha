@@ -83,6 +83,18 @@ const minTs = lastUpdate - cfg.keepDays * 864e5;
 // Re-check stored items against the current rules, so rule changes also clean older headlines.
 let all = [...byId.values()].filter(i => (i.ts >= minTs || OFFLINE) && SRC[i.src] && (OFFLINE || keep(SRC[i.src], i)));
 
+/* ---------- 2b. publisher links instead of Google News redirects ---------- */
+const gmap = await readJson("data/gnews-map.json", {});
+if (!OFFLINE && !RENDER) {
+  const { resolveGnews } = await import("./gdecode.mjs");
+  const r = await resolveGnews(all.map(i => i.url).filter(u => u.includes("news.google.com")), gmap, { limit: 400 });
+  console.log(`[gnews] resolved ${r.ok}, failed ${r.fail}`);
+  const live = new Set(all.map(i => i.url));
+  for (const k of Object.keys(gmap)) if (!live.has(k)) delete gmap[k];
+  await writeJson("data/gnews-map.json", gmap);
+}
+for (const i of all) if (gmap[i.url]) { i.gurl = i.url; i.url = gmap[i.url]; }
+
 /* ---------- 3. optional AI translations ---------- */
 const useAI = aiEnabled(cfg) && !OFFLINE && !RENDER;
 const trCache = await readJson("data/translations.json", {});
@@ -164,9 +176,10 @@ await fs.cp(P("static"), path.join(DIST, "static"), { recursive: true });
 // Asset version: changes with each update and whenever the script or styles change.
 const assetHash = (await import("node:crypto")).createHash("sha1").update(await fs.readFile(P("static/app.js"))).update(await fs.readFile(P("static/style.css"))).digest("hex").slice(0, 8);
 const version = `${lastUpdate.toString(36)}-${assetHash}`;
+const srcLast = {}; for (const i of all) if (!srcLast[i.src] || i.ts > srcLast[i.src]) srcLast[i.src] = i.ts;
 const renderers = { news: R.newsPage, official: R.officialPage, sports: R.sportsPage, hotels: R.hotelsPage, sources: R.sourcesPage, about: R.aboutPage };
 for (const lang of ["ar", "en"]) {
-  const ctx = { cfg, lang, src: SRC, sourceList: sources, clusters, official, sports, hotels, brief, archive, briefDays, lastUpdate, counts, srcCount, version };
+  const ctx = { hotelsChecked: "2026-12-01", cfg, lang, src: SRC, sourceList: sources, clusters, official, sports, hotels, brief, archive, briefDays, lastUpdate, counts, srcCount, srcLast, version };
   for (const page of PAGES) {
     const dir = path.join(DIST, pagePath(lang, page));
     await fs.mkdir(dir, { recursive: true });
@@ -176,6 +189,7 @@ for (const lang of ["ar", "en"]) {
   const sub = async (p, html) => { const d = path.join(DIST, p); await fs.mkdir(d, { recursive: true }); await fs.writeFile(path.join(d, "index.html"), html); };
   for (const h of hotels) await sub(R.hotelPath(lang, h), R.hotelPage(ctx, h));
   for (const c of ["port", "airport", "khartoum"]) await sub(R.guidePath(lang, c), R.guidePage(ctx, c));
+  await sub(R.editorialPath(lang), R.editorialPage(ctx));
   for (const k of R.CLUB_KEYS) await sub(R.clubPath(lang, k), R.clubPage(ctx, k));
   if (briefDays.length) { await sub(R.briefPath(lang), R.briefIndexPage(ctx)); for (const d of briefDays) await sub(R.briefPath(lang, d), R.briefDayPage(ctx, d)); }
   await fs.writeFile(path.join(DIST, lang, "feed.xml"), R.rss(ctx));
@@ -183,6 +197,7 @@ for (const lang of ["ar", "en"]) {
 const extraUrls = [
   ...["port", "airport", "khartoum"].map(c => ({ ar: R.guidePath("ar", c), en: R.guidePath("en", c) })),
   ...hotels.map(h => ({ ar: R.hotelPath("ar", h), en: R.hotelPath("en", h) })),
+  { ar: R.editorialPath("ar"), en: R.editorialPath("en"), freq: "monthly" },
   ...R.CLUB_KEYS.map(k => ({ ar: R.clubPath("ar", k), en: R.clubPath("en", k), freq: "daily" })),
   ...(briefDays.length ? [{ ar: R.briefPath("ar"), en: R.briefPath("en"), freq: "daily" }] : []),
   ...briefDays.map(d => ({ ar: R.briefPath("ar", d), en: R.briefPath("en", d), freq: "never" }))];
