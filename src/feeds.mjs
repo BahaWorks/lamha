@@ -71,8 +71,10 @@ export async function fetchSource(src, keep = () => true) {
         // Google News titles end with " - Publisher"; strip it.
         items = items.map(i => ({ ...i, title: i.sourceName ? i.title.replace(new RegExp(`\\s+-\\s+${i.sourceName.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}$`), "") : i.title.replace(/\s+-\s+[^-]+$/, ""), via: "gnews" }));
         // Only accept items actually published on the source's own domains.
-        if (src.domains) items = items.filter(i => src.domains.some(d => hostOf(i.sourceUrl).endsWith(d)));
+        // (f.anyDomain: news reports of the issuer's statements, kept only if the headline names the issuer and a statement verb.)
+        if (src.domains && !f.anyDomain) items = items.filter(i => src.domains.some(d => hostOf(i.sourceUrl).endsWith(d)));
       }
+      if (f.must) items = items.filter(i => f.must.every(r => new RegExp(r, "i").test(i.title)));
       const kept = items.filter(keep);
       for (const i of kept) if (!out.has(i.url)) out.set(i.url, i);
       if (kept.length) used.push(f.url ? "feed" : "gnews");

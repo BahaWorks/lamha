@@ -877,7 +877,7 @@
    "id": "usenvoy",
    "name": {
     "en": "US Senior Advisor for Africa",
-    "ar": "كبير مستشاري الرئيس الأمريكي لأفريقيا"
+    "ar": "المستشار الأمريكي لأفريقيا"
    },
    "cat": "off",
    "type": "off",
@@ -1068,6 +1068,24 @@
     {
      "gnews": "site:suna-sd.net وزارة الخارجية",
      "lang": "ar"
+    },
+    {
+     "gnews": "\"الخارجية السودانية\"",
+     "lang": "ar",
+     "anyDomain": true,
+     "must": [
+      "الخارجية السودانية|وزارة الخارجية السودانية|وزير الخارجية السوداني|وزير الخارجية المكلف",
+      "بيان|تدين|يدين|ترحب|يرحب|تستنكر|تنفي|تؤكد|يؤكد|تعلن|تطالب|ترفض|يرفض|تستدعي|تشيد|تدعو|يدعو|تحذر"
+     ]
+    },
+    {
+     "gnews": "\"Sudan's foreign ministry\" OR \"Sudanese foreign ministry\" OR \"Sudan foreign ministry\"",
+     "lang": "en",
+     "anyDomain": true,
+     "must": [
+      "Sudan(?:'s|ese)? (?:foreign ministry|ministry of foreign affairs)|Sudan(?:'s|ese)? foreign minister",
+      "condemn|welcome|reject|den(?:y|ies)|statement|summon|warn|call|accus|says|urge"
+     ]
     }
    ],
    "domains": [

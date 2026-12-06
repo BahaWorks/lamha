@@ -261,3 +261,5 @@ main > section:not(.hero) > :first-child{margin-top:18px}
 .sch-top{display:flex;flex-wrap:wrap;gap:6px}
 .sch .kv{background:transparent;border:0;padding:0}
 .sch-foot{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0}
+
+.filters[role="group"]:has([data-issuer]){flex-wrap:wrap;overflow:visible}
