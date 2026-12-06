@@ -190,6 +190,7 @@ for (const lang of ["ar", "en"]) {
   for (const h of hotels) await sub(R.hotelPath(lang, h), R.hotelPage(ctx, h));
   for (const c of ["port", "airport", "khartoum"]) await sub(R.guidePath(lang, c), R.guidePage(ctx, c));
   await sub(R.editorialPath(lang), R.editorialPage(ctx));
+  for (const k of R.REGION_KEYS) await sub(R.regionPath(lang, k), R.regionPage(ctx, k));
   for (const k of R.CLUB_KEYS) await sub(R.clubPath(lang, k), R.clubPage(ctx, k));
   if (briefDays.length) { await sub(R.briefPath(lang), R.briefIndexPage(ctx)); for (const d of briefDays) await sub(R.briefPath(lang, d), R.briefDayPage(ctx, d)); }
   await fs.writeFile(path.join(DIST, lang, "feed.xml"), R.rss(ctx));
@@ -198,6 +199,7 @@ const extraUrls = [
   ...["port", "airport", "khartoum"].map(c => ({ ar: R.guidePath("ar", c), en: R.guidePath("en", c) })),
   ...hotels.map(h => ({ ar: R.hotelPath("ar", h), en: R.hotelPath("en", h) })),
   { ar: R.editorialPath("ar"), en: R.editorialPath("en"), freq: "monthly" },
+  ...R.REGION_KEYS.map(k => ({ ar: R.regionPath("ar", k), en: R.regionPath("en", k), freq: "daily" })),
   ...R.CLUB_KEYS.map(k => ({ ar: R.clubPath("ar", k), en: R.clubPath("en", k), freq: "daily" })),
   ...(briefDays.length ? [{ ar: R.briefPath("ar"), en: R.briefPath("en"), freq: "daily" }] : []),
   ...briefDays.map(d => ({ ar: R.briefPath("ar", d), en: R.briefPath("en", d), freq: "never" }))];

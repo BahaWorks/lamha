@@ -148,6 +148,7 @@ export function newsPage(ctx) {
     ${leadHtml}
     <div class="sec-h"><h2>${esc(t.allHeadlines)}</h2><span id="countNote" data-tpl="${esc(t.countNote("{n}"))}">${esc(t.countNote(cl.length))}</span></div>
     <div class="filters" role="group">${chips}</div>
+    ${regionLinks(L)}
     <div class="tools">
       <select id="srcSel" aria-label="${esc(t.allSrc)}"><option value="all">${esc(t.allSrc)}</option>${srcKeys.map(k => `<option value="${k}">${esc(sn(ctx, k))}</option>`).join("")}</select>
       <input id="q" type="search" placeholder="${esc(t.search)}" aria-label="${esc(t.search)}" autocomplete="off">
@@ -512,4 +513,44 @@ export function editorialPage(ctx) {
   return layout(ctx, "about", body, [{ "@context": "https://schema.org", "@type": "WebPage", name: e.h1 }], {
     path: { ar: editorialPath("ar"), en: editorialPath("en") }, title: `${e.h1} · ${L === "ar" ? "لمحة" : "Lamha"}`,
     desc: e.lede, eyebrow: e.eyebrow, h1: e.h1, lede: e.lede });
+}
+
+/* ---------- Region pages ---------- */
+export const REGIONS = {
+  darfur: { re: /دارفور|الفاشر|نيالا|الجنينة|زالنجي|الضعين|طويلة|كتم|كبكابية|مليط|زمزم|darfur|fasher|fashir|nyala|geneina|zalingei|ed ?daein|tawila|kutum|kabkabiya|zamzam/i,
+    en: { name: "Darfur", intro: ["Darfur is Sudan's western region, made up of five states: North, South, West, Central and East Darfur. Its main cities include El Fasher, Nyala, El Geneina, Zalingei and Ed Daein.", "This page gathers the latest headlines that mention Darfur or its main towns, from every source Lamha follows, each linked to its original publisher."] },
+    ar: { name: "دارفور", intro: ["دارفور إقليم غرب السودان، ويضم خمس ولايات: شمال وجنوب وغرب ووسط وشرق دارفور. من أبرز مدنه الفاشر ونيالا والجنينة وزالنجي والضعين.", "تجمع هذه الصفحة أحدث العناوين التي تذكر دارفور أو مدنها الرئيسية، من كل المصادر التي تتابعها لمحة، وكل عنوان مرتبط بناشره الأصلي."] } },
+  "el-fasher": { re: /الفاشر|زمزم|أبو ?شوك|ابو ?شوك|fasher|fashir|zamzam|abu ?shouk/i,
+    en: { name: "El Fasher", intro: ["El Fasher is the capital of North Darfur state and one of the largest cities in western Sudan. The nearby Zamzam and Abu Shouk camps host displaced people from across the region.", "This page gathers the latest headlines that mention El Fasher and its surroundings, from every source Lamha follows, each linked to its original publisher."] },
+    ar: { name: "الفاشر", intro: ["الفاشر عاصمة ولاية شمال دارفور وإحدى أكبر مدن غرب السودان. ويقع بالقرب منها معسكرا زمزم وأبو شوك اللذان يؤويان نازحين من أنحاء الإقليم.", "تجمع هذه الصفحة أحدث العناوين التي تذكر الفاشر وما حولها، من كل المصادر التي تتابعها لمحة، وكل عنوان مرتبط بناشره الأصلي."] } },
+  khartoum: { re: /الخرطوم|أم ?درمان|ام ?درمان|(?<![\u0600-\u06FF])بحري(?![\u0600-\u06FF])|جبل أولياء|شرق النيل|khartoum|omdurman|bahri|jebel aulia|east nile/i,
+    en: { name: "Khartoum", intro: ["Khartoum State includes the three cities of Khartoum, Omdurman and Khartoum North (Bahri), at the meeting of the Blue and White Nile. It is Sudan's capital and largest urban area.", "This page gathers the latest headlines that mention Khartoum, Omdurman or Bahri, from every source Lamha follows, each linked to its original publisher."] },
+    ar: { name: "الخرطوم", intro: ["تضم ولاية الخرطوم ثلاث مدن هي الخرطوم وأم درمان والخرطوم بحري، عند ملتقى النيلين الأزرق والأبيض، وهي عاصمة السودان وأكبر تجمع حضري فيه.", "تجمع هذه الصفحة أحدث العناوين التي تذكر الخرطوم أو أم درمان أو بحري، من كل المصادر التي تتابعها لمحة، وكل عنوان مرتبط بناشره الأصلي."] } },
+  kordofan: { re: /كردفان|(?<=(?:مدينة|محيط|حصار|مطار|قرب|نحو|إلى|الى|في|داخل|شرق|غرب|شمال|جنوب|مدخل|أطراف)\s)ال[أا]بيض|ال[أا]بيض(?=\s*[،,]?\s*(?:عاصمة|حاضرة|بشمال|شمال كردفان))|بال[أا]بيض(?!\s*(?:و|أو|المتوسط))|الدلنج|كادوقلي|بابنوسة|الفولة|هجليج|النهود|أم روابة|ام روابة|kordofan|el[- ]?obeid|al[- ]?ubayyid|kadugli|dilling|babanusa|heglig|en ?nahud|um ruwaba/i,
+    en: { name: "Kordofan", intro: ["Kordofan is the central region of Sudan, divided into North, South and West Kordofan states. Its main towns include El Obeid, Kadugli, Dilling, Babanusa and El Fula.", "This page gathers the latest headlines that mention Kordofan or its main towns, from every source Lamha follows, each linked to its original publisher."] },
+    ar: { name: "كردفان", intro: ["كردفان إقليم في وسط السودان، ويضم ولايات شمال وجنوب وغرب كردفان. من أبرز مدنه الأبيض وكادوقلي والدلنج وبابنوسة والفولة.", "تجمع هذه الصفحة أحدث العناوين التي تذكر كردفان أو مدنها الرئيسية، من كل المصادر التي تتابعها لمحة، وكل عنوان مرتبط بناشره الأصلي."] } }
+};
+export const REGION_KEYS = ["darfur", "el-fasher", "khartoum", "kordofan"];
+export const regionPath = (L, k) => `/${L}/region/${k}/`;
+export const regionLinks = L => `<p class="club-links region-links">${REGION_KEYS.map(k => `<a class="btn" href="${regionPath(L, k)}">${esc(REGIONS[k][L].name)}</a>`).join("")}</p>`;
+export function regionPage(ctx, k) {
+  const L = ctx.lang, t = T[L], R = REGIONS[k], r = R[L];
+  const cl = ctx.clusters[L].filter(c => c.members.some(m => R.re.test(m.title)));
+  const rows = cl.map(c => {
+    const more = c.members.slice(1);
+    return `<article class="row"><div class="meta"><span class="src">${esc(sn(ctx, c.lead.src))}</span>${typePill(ctx, c.lead.src)}<time datetime="${new Date(c.ts).toISOString()}">${esc(fmtDate(L, c.ts))}</time>${share(ctx, c.lead.title, c.lead.url)}</div>
+      <h3><a ${ext(c.lead.url)}>${esc(c.lead.title)}</a></h3>
+      ${more.length ? `<details class="more"><summary>${esc(t.also(more.length))}</summary><ul>${more.map(m => `<li><a ${ext(m.url)}>${esc(m.title)}</a> <span class="muted">— ${esc(sn(ctx, m.src))}</span></li>`).join("")}</ul></details>` : ""}</article>`;
+  }).join("");
+  const others = REGION_KEYS.filter(x => x !== k);
+  const h1 = L === "ar" ? `أخبار ${r.name}` : `${r.name} news`;
+  const body = `<section><div class="prose">${r.intro.map(p => `<p>${esc(p)}</p>`).join("")}</div>
+    <div class="sec-h"><h2>${esc(L === "ar" ? "أحدث العناوين" : "Latest headlines")}</h2><span>${cl.length}</span></div>
+    ${rows || `<p class="muted">${esc(L === "ar" ? "لا توجد عناوين حديثة عن هذه المنطقة في هذه النشرة." : "No recent headlines about this area in this edition.")}</p>`}
+    <p class="club-links">${others.map(x => `<a class="btn" href="${regionPath(L, x)}">${esc(REGIONS[x][L].name)}</a>`).join("")}</p>
+    <p><a href="${pagePath(L, "news")}">${BACK(L)} ${esc(L === "ar" ? "كل أخبار السودان" : "All Sudan news")}</a></p></section>`;
+  return layout(ctx, "news", body, [{ "@context": "https://schema.org", "@type": "CollectionPage", name: h1, inLanguage: L }], {
+    path: { ar: regionPath("ar", k), en: regionPath("en", k) },
+    title: L === "ar" ? `أخبار ${r.name} اليوم من كل المصادر | لمحة` : `${r.name} news today from every source | Lamha`,
+    desc: r.intro[0].slice(0, 155), eyebrow: L === "ar" ? "أخبار المناطق" : "Regional news", h1, lede: r.intro[1] });
 }

@@ -14,9 +14,15 @@ function fromBase64(id) { // older ids carry the URL inside the base64 payload
 
 async function decodeOne(id) {
   const quick = fromBase64(id); if (quick) return quick;
-  const page = await fetch(`https://news.google.com/rss/articles/${id}`, { headers: { "user-agent": UA }, signal: tm(12000) }).then(r => r.text());
-  const sg = page.match(/data-n-a-sg="([^"]+)"/)?.[1], ts = page.match(/data-n-a-ts="([^"]+)"/)?.[1];
-  if (!sg || !ts) throw new Error("no signature");
+  let sg, ts, info = "";
+  for (const u of [`https://news.google.com/articles/${id}?hl=en-US&gl=US&ceid=US:en`, `https://news.google.com/rss/articles/${id}?hl=en-US&gl=US&ceid=US:en`]) {
+    const r = await fetch(u, { headers: { "user-agent": UA, cookie: "CONSENT=YES+cb; SOCS=CAI", "accept-language": "en-US,en;q=0.9" }, signal: tm(12000) });
+    const page = await r.text();
+    sg = page.match(/data-n-a-sg="([^"]+)"/)?.[1]; ts = page.match(/data-n-a-ts="([^"]+)"/)?.[1];
+    if (sg && ts) break;
+    info = `${r.status} ${r.url.slice(0, 60)} ${(page.match(/<title>([^<]*)/) || [])[1] || page.slice(0, 80).replace(/\s+/g, " ")}`;
+  }
+  if (!sg || !ts) throw new Error("no signature: " + info);
   const inner = ["garturlreq", [["X", "X", ["X", "X"], null, null, 1, 1, "US:en", null, 1, null, null, null, null, null, 0, 1], "X", "X", 1, [1, 1, 1], 1, 1, null, 0, 0, null, 0], id, Number(ts), sg];
   const body = "f.req=" + encodeURIComponent(JSON.stringify([[["Fbv4je", JSON.stringify(inner), null, "generic"]]]));
   const txt = await fetch("https://news.google.com/_/DotsSplashUi/data/batchexecute", { method: "POST", headers: { "user-agent": UA, "content-type": "application/x-www-form-urlencoded;charset=UTF-8" }, body, signal: tm(12000) }).then(r => r.text());
