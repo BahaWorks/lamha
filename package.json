@@ -1,6 +1,7 @@
 {
   "name": "lamha",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "description": "Lamha (لمحة): independent bilingual Sudan news aggregator. Static site, zero dependencies.",
   "engines": { "node": ">=20" },
