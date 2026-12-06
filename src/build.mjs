@@ -63,7 +63,7 @@ if (OFFLINE) {
     const items = r.items.map(i => {
       const ts = Date.parse(i.date); return { ...i, ts: Number.isFinite(ts) ? Math.min(ts, lastUpdate) : lastUpdate };
     }).sort((a, b) => b.ts - a.ts).slice(0, cfg.maxItemsPerSource);
-    for (const i of items) fresh.push({ src: s.id, title: i.title, url: i.url, ts: i.ts, summary: i.summary });
+    for (const i of items) fresh.push({ src: s.id, title: i.title, url: i.url, ts: i.ts, summary: i.summary, ...(i.rep ? { rep: i.rep } : {}) });
     if (!r.used) console.warn(`[warn] ${s.id}: ${(r.errors || []).join(" | ")}`);
   }
 }
@@ -77,7 +77,7 @@ for (const f of fresh) {
   const lang = hasArabic(f.title) ? "ar" : "en";
   const id = idOf(f.url);
   const prev = byId.get(id);
-  byId.set(id, { id, src: f.src, cat: s.cat, lang, title: f.title, url: f.url, ts: prev?.ts ?? f.ts, tr: prev?.tr || f.tr, summary: f.summary });
+  byId.set(id, { id, src: f.src, cat: s.cat, lang, title: f.title, url: f.url, ts: prev?.ts ?? f.ts, tr: prev?.tr || f.tr, summary: f.summary, ...(f.rep || prev?.rep ? { rep: f.rep || prev.rep } : {}) });
 }
 const minTs = lastUpdate - cfg.keepDays * 864e5;
 // Re-check stored items against the current rules, so rule changes also clean older headlines.
@@ -114,7 +114,8 @@ const rank = makeRank(id => SRC[id]?.type);
 for (const L of ["en", "ar"]) clusters[L] = cluster(all.filter(i => (i.cat === "en" || i.cat === "ar") && i.lang === L && (i.ts >= showMin || OFFLINE)), 0.5, { rank });
 
 const pinned = await readJson("data/official-pinned.json", []);
-const offFeed = all.filter(i => i.cat === "off");
+// Statements picked up from news reports: one statement is often reported by several outlets; keep the earliest of each group.
+const offFeed = cluster(all.filter(i => i.cat === "off"), 0.5).flatMap(c => c.members); // members keep one item per issuer
 const seenUrl = new Set(offFeed.map(i => i.url));
 const official = [...offFeed, ...pinned.filter(p => !seenUrl.has(p.url)).map(p => ({ ...p, id: idOf(p.url), title: p.tr[p.lang], ts: Date.parse(p.date) }))]
   .sort((a, b) => b.ts - a.ts).slice(0, 40);

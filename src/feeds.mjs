@@ -74,6 +74,8 @@ export async function fetchSource(src, keep = () => true) {
         // (f.anyDomain: news reports of the issuer's statements, kept only if the headline names the issuer and a statement verb.)
         if (src.domains && !f.anyDomain) items = items.filter(i => src.domains.some(d => hostOf(i.sourceUrl).endsWith(d)));
       }
+      if (f.anyDomain) items = items.map(i => ({ ...i, rep: i.sourceName }));
+      if (f.not) items = items.filter(i => !new RegExp(f.not, "i").test(i.title));
       if (f.must) items = items.filter(i => f.must.every(r => new RegExp(r, "i").test(i.title)));
       const kept = items.filter(keep);
       for (const i of kept) if (!out.has(i.url)) out.set(i.url, i);

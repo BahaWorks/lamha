@@ -1076,7 +1076,8 @@
      "must": [
       "الخارجية السودانية|وزارة الخارجية السودانية|وزير الخارجية السوداني|وزير الخارجية المكلف",
       "بيان|تدين|يدين|ترحب|يرحب|تستنكر|تنفي|تؤكد|يؤكد|تعلن|تطالب|ترفض|يرفض|تستدعي|تشيد|تدعو|يدعو|تحذر"
-     ]
+     ],
+     "not": "مستقبل|مآلات|قراءة|تحليل|analysis|opinion"
     },
     {
      "gnews": "\"Sudan's foreign ministry\" OR \"Sudanese foreign ministry\" OR \"Sudan foreign ministry\"",
@@ -1085,7 +1086,8 @@
      "must": [
       "Sudan(?:'s|ese)? (?:foreign ministry|ministry of foreign affairs)|Sudan(?:'s|ese)? foreign minister",
       "condemn|welcome|reject|den(?:y|ies)|statement|summon|warn|call|accus|says|urge"
-     ]
+     ],
+     "not": "مستقبل|مآلات|قراءة|تحليل|analysis|opinion"
     }
    ],
    "domains": [
@@ -1096,7 +1098,8 @@
    "pageLangs": [
     "en",
     "ar"
-   ]
+   ],
+   "x": "MofaSudan"
   },
   {
    "id": "tsc",
