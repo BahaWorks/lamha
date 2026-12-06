@@ -1,36 +1,5 @@
 [
  {
-  "id": "302633de3428",
-  "src": "st-en",
-  "cat": "en",
-  "lang": "en",
-  "title": "Burhan accuses neighbouring countries of backing RSF attacks, vows retaliation",
-  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1OZFQwLW9BVHpVZWR0ZXdaalpDdXlGb3hkbzZGVS1lVUxsa0g5WVQ4R25kQlpNSFVzTGF3RUNkdVByNUtUbUlSZnpoaGFTZXFS?oc=5",
-  "ts": 1795893641000,
-  "summary": "Burhan accuses neighbouring countries of backing RSF attacks, vows retaliation &nbsp;&nbsp; Sudan Tribune"
- },
- {
-  "id": "a8a9f9466daa",
-  "src": "tamazuj-en",
-  "cat": "en",
-  "lang": "en",
-  "title": "Sudan accuses South Sudan, neighbours of backing RSF",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNVVqbnB6WDQ2Y05aYTk3anFGbVRiTmR1em9xZ3FRMFZwbF9sYktfZlFNY2ZiUHIxYmQxN1RHb0x2ajJyczVMU0xFaDhQUG9aelNuWFE1QU5KMlJiTEdfR2JRZkVOaG0wRWdycE9PVWhwbVdUdTd4M0hpalVjUUFPeERYNlAtNDRVd2MweVNCVnFwQU94TF9KdjF2cGs?oc=5",
-  "ts": 1795901233000,
-  "summary": "Sudan accuses South Sudan, neighbours of backing RSF &nbsp;&nbsp; Radio Tamazuj"
- },
- {
-  "id": "1c51e0a1f955",
-  "src": "tamazuj-en",
-  "cat": "en",
-  "lang": "en",
-  "title": "Sudan accuses South Sudan, neighbours of backing RSF",
-  "url": "https://www.radiotamazuj.org/en/news/article/sudan-accuses-south-sudan-neighbours-of-backing-rsf",
-  "ts": 1795899414000,
-  "summary": "Sudan’s army chief Abdel Fattah al-Burhan on Saturday accused South Sudan and other neighbouring countries The post Sudan accuses South Sudan, neighbours of backing RSF appeared first on Radio Tamazuj .",
-  "_tk": {}
- },
- {
   "id": "af4a221ee1c5",
   "src": "swm",
   "cat": "en",
@@ -39,16 +8,6 @@
   "url": "https://sudanwarmonitor.com/p/502",
   "ts": 1795939468000,
   "summary": "ضمان وصول الإغاثة إلى المناطق المتضررة دون عوائق"
- },
- {
-  "id": "ce4135ceb3c1",
-  "src": "mee",
-  "cat": "en",
-  "lang": "en",
-  "title": "Joint letter urges Macron to veto Lana Nusseibeh’s bid to lead UN",
-  "url": "https://www.middleeasteye.net/news/joint-letter-urges-macron-veto-un-bid-uaes-nusseibeh",
-  "ts": 1795908467000,
-  "summary": "Joint letter urges Macron to veto Lana Nusseibeh’s bid to lead UN Submitted by Bilge Kotan on Sat, 11/28/2026 - 21:51 Former HRW chief Kenneth Roth joined the signatories, citing Nusseibeh’s repeated rejection of UN findings on UAE support for Sudan’s 'genocidal' RSF In this file photo, Emirati official Lana Nusseibeh attends a meeting in Manama, Bahrain, on 25 June 2026 (Reuters) Off A&nbsp; UK -"
  },
  {
   "id": "1e207f760d34",
@@ -61,76 +20,6 @@
   "summary": "Sudan's planned Yemen deployment raises questions over Bashir-era networks - opinion &nbsp;&nbsp; The Jerusalem Post"
  },
  {
-  "id": "5c363fd9a116",
-  "src": "aja",
-  "cat": "ar",
-  "lang": "ar",
-  "title": "البرهان يتوعد مساندي الدعم السريع بثمن \"باهظ\" وقوى تدعو لهدنة لا تقسّم السودان",
-  "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPMkV3R0p0QVJaTG90eU1GckRwT3ZLOFlpaWtpdFlzVG9VQ2lwY2IwLWZoSFd2VUNjbS0yR09HUmw2NVZaQVFIVmpiMVY2ajYwbWpIUnBCVlhRMDJVT3VyRjVid1ZqckJRMXRJZG4xN0gwZ1ZaWmlTR2VHaE5wTFd4dXBJczF3dTF6MHN3MHU0bERGLVp2dE1oUUJfZDFPOXpibWFxa0pNcjhUSGhVb0hVbUQydGhHX0dNdDExVmdQWi1GWng1cGpwUG5Va3pCbmZzamhzNWl1a2hHVGlWelVUSTV5WW9mclRVaVVtWU82Q0lxaVZtRUpDUDFMWmJkUzJsTFY1OG5NUG4yUHVtb3BJZEtVSXd3aVhhdmVoRG5CMFRhNzNDbzIxWm9FeDR3Z28yaVBVR3RvMEMzazEwVUZ1WkxR?oc=5",
-  "ts": 1795901131000,
-  "summary": "البرهان يتوعد مساندي الدعم السريع بثمن \"باهظ\" وقوى تدعو لهدنة لا تقسّم السودان &nbsp;&nbsp; الجزيرة نت"
- },
- {
-  "id": "ec3cd6436f46",
-  "src": "aawsat",
-  "cat": "ar",
-  "lang": "ar",
-  "title": "البرهان يتوعد دول الجوار السوداني",
-  "url": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxPUlpZXy1tUTdJcVZWaXVFdTM2djJaTGVTNTZvU0RVUGhvTTFaSDJCd01uY0xVODkyZEY4V3VFU0U2b20tQWUwd3IxNXNhanR1bXJHWmEyTWFaZFlxTG1YUUpHUTcydnpDbXU1dFpmc3VpX2ZPUzlpLXZ2T3pBY1hHaktKM3lRVHZaUmk3QmhZbUVhbW90ZzBCZ1EzSzRqTGh2WkFhRUo3aUgycTdiS2liOU5PTTE0LThPV0dLdUhKZHRQckRDaEpCU1RLN0lMVWRpdmU5aXR0MFh3QU9OOVZMSmJqQ2VKS29OOGxqWEJlUTFoMnYxUW5Wb3F1enJmazBPaTJFSlhDTWJRS2VuUVRhUFhTYkhDNDFVamRYcnQ5RXREZ05ORDkybFRjaF9RcTk5dWdNSFZKOE4ybzYxTkR2VkktMzlGa0l3UTVfRVE0TWRIR0VpVExUZXBRZjZsZFpOckt3TnJIN2g1Zkt4WGVVZFFRSl9YUXNaTXBOSVNQQ09uYkJqSFJmS3JZeVN2QWYyeXpTY0dfYTZfS1ZDUVZIa29uYzZKN2ZkS21Rd0s4RjlEZ1JqOHFOWFE2YXhUNndIODVMV3JhX2lOM3QzamZrV1U5VUFDMnVwSXlURENJd09IS0NjSERXSjdYQQ?oc=5",
-  "ts": 1795911277000,
-  "summary": "البرهان يتوعد دول الجوار السوداني &nbsp;&nbsp; الشرق الأوسط"
- },
- {
-  "id": "e5bf93664906",
-  "src": "aawsat",
-  "cat": "ar",
-  "lang": "ar",
-  "title": "البرهان: كل من اعتدى على السودان من الدول حولنا سيدفع الثمن",
-  "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxNVHhyNnhFSVlHOVdKNmVmaFFyNHpPMlUyNXE2cjdudHBfTUVvY2JlMDBGeHdWR2RKOWtrYnk2SkJaTy1yQmFMbFhVaEhQVFZqdHJ0cElRaU44X3MweDQyNi1tbDZITFNyUlJDT1FhWjdSWm1OUEdubXFiRXVHamdFd214YWZhZ09hRXNaOEVWaWp2Nl9wcDFOeWZGUTByN1NLeWwxUXRReHdXU0xrUi1jalVKdEstbkNRRy1LTkNzejE5UC1VUVRRWE1IVWtPWFAyb1BJOVhkSFpiRDk0eHAyVzc4UVVoa1BWTGpUQ3FkWkNwWW9MTWVkWTE4OGUwZ21iTVlCbURBcWJROFlIY3N1Z2cwZ2N0TVZQLS0zNDFaS05rclkzRWVodVN5ckg0MkZVNG42SG1iR3lvT2dZYmN6b3M0MGI1dEVrS09yODVNX0FVQ0VsUTFBM1RtWmtic1cwbnFSbHlkMW5QN0ZpcllWV01hd1kySnFKcGpPMzBBR3FINFNUQVFDSDZJbHlBcWtSODlZX2lmYmIzQlhocHRTVkhUNkhLT29iMkR5QzQwaHdfYmhSWUlWLXdNLUtsT00zNkJIUG5QcG9TMUNXaV9ONHVpSE5CZw?oc=5",
-  "ts": 1795896900000,
-  "summary": "البرهان: كل من اعتدى على السودان من الدول حولنا سيدفع الثمن &nbsp;&nbsp; الشرق الأوسط"
- },
- {
-  "id": "988af708edcf",
-  "src": "aawsat",
-  "cat": "ar",
-  "lang": "ar",
-  "title": "السودان: 41 قتيلاً بقصف مركز للنازحين في النيل الأزرق... و«الدعم السريع» تنفي مسؤوليتها",
-  "url": "https://news.google.com/rss/articles/CBMijAVBVV95cUxOVTAwUkNoZmtFcXM3VWZhclA1X3V4VWZwTWI1ZW9BZGhJOElEMXJJWXo3ODA0X2RjeUdFZnExczdlUjJDTGl4eDB3OTdjcnFlZzVvbHVIWks3bmJOWFlJelNKQ0F2M3plMGVaRDhxMVhhVjYyekFzdkY5QmFaUF9hNC11OVNYZGIzUTZ5ZE5Oci03NzVfUHhfN3VlWjFBVC1tV1RJOWZuTU10Zkg4NUNldkhBOGFENWJtTkhvUTNQRmxmSWNPSG5qUFZ0YnljVHFqZkd4b2UzU3l4Qmd5U2lVSEpLdWRtSExPbXduOHl4am9YdjRzUmpBZU5TX2s0dlVlWjkyTzlCa2ZSQmVheWg0Q2x2OHFYZ3A2dDJxTWtEUGs2TWsyUDJudEd6NDc4YlBBTkdwek1pbXA2X3FtbGVHblh4eTczQWRUcmFjaktxbmtEZnVNUUNPR2RMQUVMdVRVS2VMVjVFZ29uU3lfMElPb3ZKZmsya1o1dGpUWFA2eXllNXRzY2JMWFpYcGdQLVpOckRjWFl6aXIzUExtUHByZTd6NlJjOVQwWEVod3V6X1lQWXV6RDZWTkxCa2lsdU1hdUd1V3Vkc29IZ0ZEdElha2ZIdU8zVVd4eVlpLVJHMFU1VUx3WHpBU0lrN3I4d01keWZJWHhxMnhPeUhHbEZtV181cl9hb2g2V0pqRW43WEV4c1ZUOVFvV3Y2Vzc2cEJ4QUhjUGk4VnVCNnVobFdRc0pySEFfVi1lSU1GallaYjM5Z1hFajhURTBlazE1b0dXSmxxdHYxNlV5Z2c5aFJCY0sxdk9ISUVBSjAzSWFCR25Lckc0ZVI5MldXOHZHT2xmR1JZa3g1QU5COGlt?oc=5",
-  "ts": 1795893196000,
-  "summary": "السودان: 41 قتيلاً بقصف مركز للنازحين في النيل الأزرق... و«الدعم السريع» تنفي مسؤوليتها &nbsp;&nbsp; الشرق الأوسط"
- },
- {
-  "id": "beeb682655d5",
-  "src": "aawsat",
-  "cat": "ar",
-  "lang": "ar",
-  "title": "عبد الواحد نور: لا حكم للبرهان وحميدتي بالبزة العسكرية",
-  "url": "https://news.google.com/rss/articles/CBMi8ARBVV95cUxQalpvYTg0N29YaHNGblR6Vkxmb00ydUdmb0J6WUNnVEM1cUZwZDB1Y3lWaVZwOXBvWGdxU1M0SnREdEZDY0pQNGh5Rk9UcjZYcnJpODJaRTBfX3U3NXJTbWRDZDZHMlE4OEMyMHVDMVBaRzJIZzVLTEtuVTBVT2s5eThLZ3JPR1FlNlBpWHFvdENYblpubWY2YzJZT3ZPWm05UzdZVkJLcVpZTVhpMnZwZWdYcl9ESzFZM0VfRTZSV2FfRkVzN0pZbFJfcEc0V1poaWo4cnVGOUVQZmowWjQ3VHJZTzR0anpZOXB0TnEwWG9Ba09lTnR6bU1NU0l4d3hoMVhEUmlidUhSN0FTRVdOMXIyVG5uVFJOcGJhcmFqQ1BVSTRUalFiWFVWVHBBNExXRUFzcXp2NWtXOTluWV82eHh3R3pHNDRKcjY1TFllb1NZOXBBYVhGMWxjcV9pZlFOczg0OGJNajI1Vm9wUldQRFhmeTRXU0ViOFhWUWVvSlNqWUF3OEtsWmdBTDQ4VlI3MHFma2h1ZFhXVTVvVzV0UEIxQURJU2NTSVpmLWFET2FuU0E2VDVUWWpySHU1LWg1aUFOYjF3M1NicVl1TGJzUTk4TUNNUDl1ZF82Z3h5NXFEYk9oMko1U2dXQ25vSGtqbW9kUjVPaTd1d0xtQTZkZVFseE9VTXhlVzlvRXFQQkpMRXREUVdwM09GT0NjNlJxaDJSU1VDVWJZOU5VQ3VjMlhmOG9BLUltZlVscGJYclFyYnNrejg2cThwOXRTOG1LcUJCTWJDOHhLdDNKMVE1Y1hoclJNWDdCaTgwRy1LVDI?oc=5",
-  "ts": 1795892856000,
-  "summary": "عبد الواحد نور: لا حكم للبرهان وحميدتي بالبزة العسكرية &nbsp;&nbsp; الشرق الأوسط"
- },
- {
-  "id": "39458e5e1ed0",
-  "src": "arabiya",
-  "cat": "ar",
-  "lang": "ar",
-  "title": "قذيفة سرقت قدميه في حرب الخرطوم إلى رحلة استعادة الحياة.. الطفل أحمد عيسى",
-  "url": "https://news.google.com/rss/articles/CBMiywRBVV95cUxNRTNNUXp1emNTaVZUbWxJajBhSTRiQ2RPRHVLeWc0U0xrQUdaN3J3dkZ5TTFiYlJnVUFDVTdILXl4dUV3Mmg4R01fdTlDRl9EcVNtTU1heENMMVNpZEsxY3A5b3F6R0lEbFRwUE42Ry1SNC1oMzhuNzZ5enFpNGp3NzAtcjRZWTRmMEF1aFZhNTRxb2RmemVzOUNhWVBYY2szczBQNWtoSnMtTWRFQy1meGFYRVNldmFId0FvUF8tTmZDcGY4dElUWTJ2aEpvVTlfRjVLME45UVI1WG53UkJmdFo2SWhiMUI2X0R3TnlYZTZTSmRDVnNSRHVqeDM0VG5qejN2U044eGlUZ0FSRmh1cDlScjZkUFNwRXFXUlhWWmFOVFBsc2tQVHVaM3Z5aWtFTTdNWEc0THpzVzhaZW9aZ1ZKbEY5eU4wSjNWa3pQRWRlRHFUdU1rcFRIYWJhQTNlajF0bHgzYnFhT1d5OTFITzdHblpfeTVRTjB6SUJvQjdQd2tPVWtzR21HNTF2QjN4ZzZSTmM5VW01OVBaVFpKRDA0QkIzMEEyRlFuNU5WVndVaEg1SHJDTEo3ZzhvY3UwdmZJY194aTN0U0g1N2RCR1lXeVpObjV0Ui1JWTFvcXhkcGtMeW5MTTdCd0dUZHNrN2RSWjZGRzd6NVZPN1pXRWtBSndPQ0NJdnBpU3p0TExHWUpLWFRzZTZZeklrNTdTYUxvbEtJTlNXMm13WnpjbDZPQUJEZC04b1h2NXo0clB6dFd4OUZNeVNpaw?oc=5",
-  "ts": 1795915539000,
-  "summary": "قذيفة سرقت قدميه في حرب الخرطوم إلى رحلة استعادة الحياة.. الطفل أحمد عيسى &nbsp;&nbsp; العربية"
- },
- {
-  "id": "d1b464a3c7b8",
-  "src": "ahram",
-  "cat": "ar",
-  "lang": "ar",
-  "title": "13 منطقة فى السودان تواجه الموت جوعا.. الجيش السودانى يكبد «الدعم السريع» خسائر فادحة فى النيل الأزرق",
-  "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxQNU53VVlFRG9Mb0dBQmRlOHpEM2pZNE9fNzB5TldDc08wM05UbUs1dTNyNU9JM2lqYXBNZmZ3cUVWR1hIV1kxZnYyR0hFZ2UwYlhJV29yN3FnbHd5UVpjTXBUZV9zNzJrQzU1ckVEUVl5X2ZRUDViVHFQZ1lfYUkwczlCNTM3VU41SzdIVklrUWRhU3RRT2w5S1lmNW4wbFNFeWtiMXJqc013Q3A1U0Ezb0NzcWtrLTN6QmZFV19nU3d6WWxxTHlORHpJcFJ5WVdCdmNNUTNGWXVNbmJnTnNleXRaTE4wc2lrM1liR3BsbDJFczJuTEJYZEFuREEtaklwTGE1azFUcjIzb0x3WkozMEhWUzVTMHNNRFNMb2tNTndlZE9zYUNxNTBldjZTSElPMmhvcDJRY2FmWS00ZVZOTkhTOS1qWHhEYlNpMDA5bUNPYVhPZlpiQ2czd2Y4Ymg0X2tjOE5YMlRhbXVVSTZlZk0wc2RaSlY3enllMlRrM0lteTRDN0pTYVZrY21EVl9FOWcxVHJCZkhpSXYxN1hHbzNnNXNqNUZndzhldWFWcUIzeUVPanhiQjRzb1Uzai0xc1l4RmotZWh2NXg1TVl6anhkMXQyaGY2ZGxDbGY3Mi1zSmF1R1JCdFJLWW5PYzVHb2lPMm4zNlZ4MzdzOVZzT3RhRllELUt5MmZMeEdic1BzTDVUc1V6UzBPMFFTdnNhUkhMeXllSXpGdmNKX3J1a0M3a2NZbThUSDNlYXRJd1ptQU1wYkpya1JSd2F0Zw?oc=5",
-  "ts": 1795904472000,
-  "summary": "13 منطقة فى السودان تواجه الموت جوعا.. الجيش السودانى يكبد «الدعم السريع» خسائر فادحة فى النيل الأزرق &nbsp;&nbsp; بوابة الأهرام"
- },
- {
   "id": "ffa48eeccaeb",
   "src": "safwa",
   "cat": "sport",
@@ -139,61 +28,6 @@
   "url": "https://elsfwah.com/53729/",
   "ts": 1795935725000,
   "summary": "الصّفوة – الأخبار يخوض المريخ الرديف في الثالثة من عصر اليوم الأحد مواجهة مهمة أمام نظيره الناصر أم درمان، على ملعب استاد الخرطوم، ضمن مباريات الجولة الثانية من منافسات الدوري السوداني الممتاز. ويدخل رديف المريخ المواجهة بقيادة مدربه الملغاشي رورو بشعار مواصلة الانتصارات، وتحقيق الفوز الثاني على التوالي، لتعزيز موقعه في صدارة مجموعة الخرطوم وتأكيد … The post المريخ الرديف يستهدف الفوز الثاني أمام ",
-  "_tk": {}
- },
- {
-  "id": "0c9248a2ef65",
-  "src": "sport-gnews",
-  "cat": "sport",
-  "lang": "ar",
-  "title": "مجموعة بيراميدز.. الهلال السوداني يبدأ مشواره الأفريقي بمواجهة حوريا كوناكري",
-  "url": "https://news.google.com/rss/articles/CBMitARBVV95cUxQZ1BRVVRmaTYxVjdYdlNMenpQelY1NmRMY09sb2NmcnVkemE2bVlPVzVVOUZKRXcwbWFHZVctUWhZazl0QUJOS2hSUDdCanJfeWVZc19XY0haYS1uOWpITmJBbXY3NzVtQVFUekg0MjVDaWdGYnExT05XdmpONkM4SU8wOFRsRmJpQ1lyMFZtbkthUjNxa3VlRlAxaVV6bng5VHk4OXRKc3Rma2RPSEpBcWxxVzdBU3dvblRsVWFLTkdLUVFOYTNJdExVUE9NOXY2WHFLWEpDVFkwRF92WmRORTdXLV9PZEVMN1l0TzhkeXk1eUZSLUx4dGp2MVN1cDFxdDJ2NmNCaTRkalhEUDNoMEpBSzdqTGlfeHA0T3d4ZGVIdGI5bVNxY2N5NjRxbDh0dE9vTGZUTVVrVkdsWTZCX0ktWmhna2NSMGU3MGowMldGLVJWbTVRdi1pci1aT0htSGt2N0VYYlpsTDh5cnRVWFJyajQ2ejJFcnM2Um9XYmpkM1Q4ajJmelE2eHgwMnRaYUY0M1N2R2lJV0M3cHg0dk8zSUpfMmp2YVdLT1ZLbHlZNFBTaTBXREQwazYzaE1Id2dyV3o1LThuekpLYmJlZk5WTE11Z2FFb3E4UWpQR3hEV010Z3liY2h5b0xOUmFPOG5UbGo0eU0zRmxWa2Z0V25OWUFSMnRUNWJid0F3VzVtTjZ6R21RWXRpUkxzVTdvUk9WTm9Wd2pZTk93Ny1neUo4WGPSAV5BVV95cUxPZVZYQmJiSjM4VHRnMUx6VVRTWlhCcFUwYWFEejdjRGRNSWNkNVVEa1d3UlpZUlV2WVpqWUpVaFRmWjBQRkp1TURlTkRsbTJzR2h1dWU4Nl9uck1Fbkxn?oc=5",
-  "ts": 1795911486000,
-  "summary": "مجموعة بيراميدز.. الهلال السوداني يبدأ مشواره الأفريقي بمواجهة حوريا كوناكري &nbsp;&nbsp; برس بي",
-  "_tk": {}
- },
- {
-  "id": "4f0bc37ca3c0",
-  "src": "sport-gnews",
-  "cat": "sport",
-  "lang": "ar",
-  "title": "الهلال السوداني يبدأ رحلته الأفريقية بمواجهة حوريا كوناكري",
-  "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOZWEtc2pBV08tMEpCYW9rSm4zWlJOY1ZLTFlETzUtTHVCZzhnaC0wamJMTmxCMlBlY0dBV1B4ZWdicFZPd1UwQmNiSDVULW9HSW9iai16LUNmdFJHc3dESlN1Y2ZqcHRlcVc3b2JWSi1ERTFLZmxTaGt5d1EwQWxySFZZUUNvcDE2QkpQWVFaaFhkNGp5bWI2QmNENFNDYThYT2NZOEJfaklNUzlPNlpDYTVjbDhqaHUxSFQtMmVBbGk0bW5JYmFXNjBfcTA3SGNkRU81Qmh0QzZKaHRsLTBtLTFGelI1YVhHV2FxUU9OWE50amVWb2hFb1g4UC1iWm1WdWo2Y0hjRnR5bjFWRmFfTHJZUlhRb0Y4RDZfR3VrbXRUS0NMNjJhN1dyWDI1M3RGeWpiU1MyM0VnTUplWlE?oc=5",
-  "ts": 1795910254000,
-  "summary": "الهلال السوداني يبدأ رحلته الأفريقية بمواجهة حوريا كوناكري &nbsp;&nbsp; مانكيش نت",
-  "_tk": {}
- },
- {
-  "id": "26cadf09c525",
-  "src": "sport-gnews",
-  "cat": "sport",
-  "lang": "ar",
-  "title": "مجموعة بيراميدز.. الهلال السوداني يبدأ مشواره الأفريقي بمواجهة حوريا كوناكري",
-  "url": "https://news.google.com/rss/articles/CBMi7wRBVV95cUxNcE5qQzA5TVZXSEk2VVZmYWdXVDRWNGI3ay13cFdWS0FQZDlDM0M1QkJnSEttcm5SWGZyY2tvTU9aUERZTjNyc19EN1YwRU1jTHZ6ZWJvaENXSm1vQUJiQWpPbHFNMzV0YVJmTDNWaF9ZaFpBUi1hbUFzblgwc1pxOG5ia2FDY1hxOEtBSGg2ZXQwV0NCODJ0YXlScVc5MENybWNSVVNRNTdqdVdPYzNVQVFWX0FON2ZDc1JuSzh1ekFONl9ZTzNpdlhBSkZVNFVTa3FkdTdJYmktZFpYaUplaVJic05GcGhWcXhrTTVpUnZaM2pnVm5EaDllbWc0bW9vdmFlckVxaVY4TllqbjRpMi02eUlublZzLTJHTThCTS1oMWZjY2R5aTZQaHJiemZZSWdVS1h6dEx0QUthNGU1QTUzQnJTcGNpaTlkTDEtRTItcTF2d21VQ29zb09oZ2FrMVpGQmJ4ZERoa0l0VEhmWWc3VzNlMWJhOTAzaG1TSFljZFJMdWxPeWpkd09Yc3AzMzJicEFQQmItYS1TME1hdGRMb1dQb0tWTEFCbW81TEFOdk1yTUJGemRUTEFkbWgyanBLVzJLNGhNVUtZRUEtN2lNYWlYZE54eTNreFV5RUtuYTBTSk9sV2o5VmFvWTRyeURPN0t5NkZzdVF0cnNneGtuX3JSV0Nha1NVYXZnaVFtWXQ4M0luZ3RzWm1kMkk0eWlyclpVWmtxU1JGWFNYeWczd1plRXI1S3NWRm8xRmItTEt2cGpoeXBnbE54V3pmdEZhdmRGWGdFTHpncTRweGZ4LUgzUjVUV2lTWnFiONIB6gRBVV95cUxPaEJFTXNYSU9MMVY0M1RIUnNFd1NyX0lKQ3I3QXV6cHVsZHk3NVV5UUxwX0s1bzByZ09QWURjN1htRDdsM2daRFJRTlNETmZBQm1zVmYyOHBiMVU1UFlENjBReHVoeDhQVkZDZlBRRHFmSG5kbHJOQkxlMnV0d2VDcGxyemF1QTh1b2FRYVpZVk5pZVhManBYeGMzeGoza0JIcElBWDNFWmE0ZGZNVktrUkFuQlA3QU00REMzQXpxczFobWdBWFNXTUZRSE5pbWRVbEswZVZuQ041UnhvRGJScWt1Tnc0TlNiUXdXUVJ6aWYtd0M2aUpxQmtUeDlMZElET0NUTExCeElhdGJaSUJLeW9fWjBYeFRyb0p6b24yMjdTRUVzaTlvRFhpNFZHRjZKYVNCZFVxVDgzT1JHY2V2S2NoQ1A5RFlHcUlTbHpmN1ZWTjk1TkEwVzR6MDVNS01fN0MyMEg4REFLZ2hIR00wdkp5OFJqU3dZYXJxVF82M1RaN21Pd3BvZko5N3dQQ3RKTHdLYXd0c2ExZ3dJUGVWOU1TYks0VHRMVTJ1REQ5aWMybUxzbGlObHlxWVRTYkphU3puOWdZQUlkbkkxRXRLaFlUNk1KcUxSMVE3NnNCLXhEeE5jbmgzSHVwSWIxSVVhVFU4cGdMN05uMW5OalN1emNOaVdVd3oybUNIeFhPZnBkQjlVb19VcEM1ay1weTJDWVBBcGFjTUZxWDk5RlBldVBSd3Z6TGZIS1VLUjFVQVYtYktJdEVCanJFLUNnNTFNNTlfc0FWQ0J2X3ZXQ2JKakZEUGlhUXEyaHc?oc=5",
-  "ts": 1795906800000,
-  "summary": "مجموعة بيراميدز.. الهلال السوداني يبدأ مشواره الأفريقي بمواجهة حوريا كوناكري &nbsp;&nbsp; اليوم السابع",
-  "_tk": {}
- },
- {
-  "id": "d1987e64767c",
-  "src": "sport-gnews",
-  "cat": "sport",
-  "lang": "ar",
-  "title": "موعد مباراة الهلال السوداني ضد حوريا اليوم والقنوات الناقلة والمعلق",
-  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9GSU1iT3BtMUxvcWZodTRYWG1Cd1lEb2JYcm5YUXRLZWRySE50TG94T3Z6bjBsbmFINEM2SHI3d0xfOVZWaWxwU0JOWQ?oc=5",
-  "ts": 1795903438000,
-  "summary": "موعد مباراة الهلال السوداني ضد حوريا اليوم والقنوات الناقلة والمعلق | دوري أبطال أفريقيا &nbsp;&nbsp; السعودية نيوز",
-  "_tk": {}
- },
- {
-  "id": "a6a8c0984fa8",
-  "src": "rwanda-league-en",
-  "cat": "sport",
-  "lang": "en",
-  "title": "Al Hilal Omdurman vs Horoya AC: Where to Watch, TV Channel, Live Stream and Kick-off Time",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdTMxSVNjV3V4cUxNczJEZkk4aXl1dHZub0hRX2lKcGVWMnpwamZhc0ZQeU1MZlJaOFpCTWk1azR3MFg2b3lDUGVtRWN0cF9CWE5Nc0JiUWVaTjF4bi1QaW1MM2YtNGxvcGpHN3FFcjlaR3hJMThCZGc4QkEyM25hcFVCc05LTXNlOFQxY213ZDZVNXh1d0RmOEpPVXoxZzRKYTd2N1NFTWJEOTlTVUM5Q2RmUlNVZw?oc=5",
-  "ts": 1795900104000,
-  "summary": "Al Hilal Omdurman vs Horoya AC: Where to Watch, TV Channel, Live Stream and Kick-off Time &nbsp;&nbsp; Goal.com",
   "_tk": {}
  },
  {
@@ -638,16 +472,6 @@
   "summary": "البنت.. نافذة النجاة في زمن الشتات &nbsp;&nbsp; صحيفة التيار"
  },
  {
-  "id": "c94a3b434282",
-  "src": "tayar",
-  "cat": "ar",
-  "lang": "ar",
-  "title": "عدد الأحد 29 نوفمبر 2026م",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS0ZzbWptUkdjVlFLbkhQdWNKa3hJVTVhNjJfYVpfN2RRdG9zUXNEelNMVHFjTlE2STRhbnp4MGpka3IzX3FtcG5neDNvRkEyMVhNNVNySG40WWI1WGp6SEhhNmI3MDFnUUJkazFpMHJINmJac2thMWVfaUdvdHB5Ny1PS2FyUjRYOEF4VGFmbVRZaHNqVGxEYlBvSU45OC1DR0NpQzcwT0xvdWNlNVBkTURXRVNVUXJiY19MLXE0NA?oc=5",
-  "ts": 1795908012000,
-  "summary": "عدد الأحد 29 نوفمبر 2026م &nbsp;&nbsp; صحيفة التيار"
- },
- {
   "id": "c5c34dbcfb73",
   "src": "aja",
   "cat": "ar",
@@ -726,16 +550,6 @@
   "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxQeENkM1dhczc0bU03STVLVGZEZlhydHhrbHJUUG11Nk9MZGFLQmpKX3p5MHVJUVRMZlNlS2dTTXJWeW9sVkM1aHZCdGhfYVg3eVQ4dl90SWtpOEdkVjRZRnY5STd3U3RDajlDdHYtclpfLTN3dTM2aWlrUU5aZk51WHR3aGdwa3NmRHVMdVdfOFhjZUZOTDd0b056eGpVeTNEeTNvV2x0ejNMdWd0eC0xYlhUVUljYk96UlRCNlpVV2h1RDFVbVp3WURwcmlOYTdpdDhRQXg2ZlFaMVVCX053aGZkUjZjTE9KaEVoMlFOWFNxNm1qQWtFeW5TSEhESTFrU0tzMXI5UHE1RTRVVk1hb3J4akstc3U3UFI4T2MyMl9TMW9QRy1maDZoVTBpNThMZlhwY0RJNV8tNmJKMGpwSERqb2h4aVptYkZvUGpxYVBmaTZtUDNxSFpIa2dKajdxbXE4OEdsMVRfUEZaQkhJYWYzMXBpNjlHZndLd3RaWjlGTFRDUzZsRUwtZlVva0hUNGlKTlhiNVJrc21wZy10MURmUzg2VG9aUGdRVlFGd2laZGNQQ1JHTkNZd2x3Ry0yT2lfS19xOWxsOHZwSXpYUEFUdzFtdWtvYmNYU2szRnBzUmF3aVhKSTNOZGRzZFlLamfSAfIDQVVfeXFMUHhDZDNXYXM3NG1NN0k1S1RmRGZYcnR4a2xyVFBtdTZPTGRhS0JqSl96eTB1SVFUTGZTZUtnU01yVnlvbFZDNWh2QnRoX2FYN3lUOHZfdElraThHZFY0WUZ2OUk3d1N0Q2o5Q3R2LXJaXy0zd3UzNmlpa1FOWmZOdVh0d2hncGtzZkR1THVXXzhYY2VGTkw3dG9OenhqVXkzRHkzb1dsdHozTHVndHgtMWJYVFVJY2JPelJUQjZaVVdodUQxVW1ad1lEcHJpTmE3aXQ4UUF4NmZRWjFVQl9Od2hmZFI2Y0xPSmhFaDJRTlhTcTZtakFrRXluU0hIREkxa1NLczFyOVBxNUU0VVZNYW9yeGpLLXN1N1BSOE9jMjJfUzFvUEctZmg2aFUwaTU4TGZYcGNESTVfLTZiSjBqcEhEam9oeGlabWJGb1BqcWFQZmk2bVAzcUhaSGtnSmo3cW1xODhHbDFUX1BGWkJISWFmMzFwaTY5R2Z3S3d0Wlo5RkxUQ1M2bEVMLWZVb2tIVDRpSk5YYjVSa3NtcGctdDFEZlM4NlRvWlBnUVZRRndpWmRjUENSR05DWXdsd0ctMk9pX0tfcTlsbDh2cEl6WFBBVHcxbXVrb2JjWFNrM0Zwc1Jhd2lYSkkzTmRkc2RZS2pn?oc=5",
   "ts": 1795951140000,
   "summary": "الجيش السوداني يستعيد مواقع جديدة في إقليم النيل الأزرق &nbsp;&nbsp; العربية"
- },
- {
-  "id": "b1ed9479fcd4",
-  "src": "arabiya",
-  "cat": "ar",
-  "lang": "ar",
-  "title": "قذيفة سرقت قدميه في حرب الخرطوم إلى رحلة استعادة الحياة.. الطفل أحمد عيسى",
-  "url": "https://news.google.com/rss/articles/CBMiywRBVV95cUxNRTNNUXp1emNTaVZUbWxJajBhSTRiQ2RPRHVLeWc0U0xrQUdaN3J3dkZ5TTFiYlJnVUFDVTdILXl4dUV3Mmg4R01fdTlDRl9EcVNtTU1heENMMVNpZEsxY3A5b3F6R0lEbFRwUE42Ry1SNC1oMzhuNzZ5enFpNGp3NzAtcjRZWTRmMEF1aFZhNTRxb2RmemVzOUNhWVBYY2szczBQNWtoSnMtTWRFQy1meGFYRVNldmFId0FvUF8tTmZDcGY4dElUWTJ2aEpvVTlfRjVLME45UVI1WG53UkJmdFo2SWhiMUI2X0R3TnlYZTZTSmRDVnNSRHVqeDM0VG5qejN2U044eGlUZ0FSRmh1cDlScjZkUFNwRXFXUlhWWmFOVFBsc2tQVHVaM3Z5aWtFTTdNWEc0THpzVzhaZW9aZ1ZKbEY5eU4wSjNWa3pQRWRlRHFUdU1rcFRIYWJhQTNlajF0bHgzYnFhT1d5OTFITzdHblpfeTVRTjB6SUJvQjdQd2tPVWtzR21HNTF2QjN4ZzZSTmM5VW01OVBaVFpKRDA0QkIzMEEyRlFuNU5WVndVaEg1SHJDTEo3ZzhvY3UwdmZJY194aTN0U0g1N2RCR1lXeVpObjV0Ui1JWTFvcXhkcGtMeW5MTTdCd0dUZHNrN2RSWjZGRzd6NVZPN1pXRWtBSndPQ0NJdnBpU3p0TExHWUpLWFRzZTZZeklrNTdTYUxvbEtJTlNXMm13WnpjbDZPQUJEZC04b1h2NXo0clB6dFd4OUZNeVNpa9IB0ARBVV95cUxQRU12aTZrXzEtOE9nVFI1VllPM1BVWjBuLXpBVHB5MFcwdW9OMDNXcDlNdFd3YjRKVlVSLXFzNXV1eHg5Mm9rQm1EdmgzaU9WNUNfZzhiQms0TE5fOVd5OUNTRGpCMlpUVkFlb19Uckh6TEtDLW90VmJDcFRLZlZQSkNWTDhCU0MyQXM4OUFiUjZreE00ZFktUko4bnVlWDhEUDQ5dWtxQXhXVVk3OEt4d1YyU3VtbDZ5b0k0NUozaGlKVno1M3k3NUprUXZSbWluTUk3WjBUMllqQUs1Ni1FdFJ3VVJFOXM3czZfTjdwbDVhdTUtS3NEcWY0enBnQWZQMEJTMFR4YU40OTJlQ3lCS3pfcWxWSDFEMUEtMDBBUGNoZ2d0V3lzVmRNOGI3ekpmcnZVSl9RaTB6UHVnalBuZjdnVS13b1ZzWFFTaEs5UjQxbzE0dDFQS0cwNE1vVzdaMWhaUTFKclVZU2psS0tiYlB5akwxbzZaVGtoSmswU3V4SjNvV0Y4VGtzMFN5eTNoMmN1eWhoLVFubWNGZ2dBRV9wTHh4ZVNvdTRUWDFWaWZOMWduZkc4T0pOcGFTZmVKSHJmcDlhck1HM3UzX2xPb25JUThuc0l5SGNQcFFMRXFqYlR5V3RjUTdKaE1IbWxzSV96ekJuRzJoSUIwUTFxTHVHRW0wTWNwWlRCbEVpbWxUWXhKeU50RFNOWGlwazhPNXZzSURLeEV3ZFVOcGc5Z1ZnU0lKOVM4N3dfanhFRDh3VTNQUU9NalhUNkhhREZI?oc=5",
-  "ts": 1795915539000,
-  "summary": "قذيفة سرقت قدميه في حرب الخرطوم إلى رحلة استعادة الحياة.. الطفل أحمد عيسى &nbsp;&nbsp; العربية"
  },
  {
   "id": "d9edb4254dc9",
@@ -869,16 +683,6 @@
   "summary": "الهلال في مواجهة مهمة أمام حوريا &nbsp;&nbsp; cover-sd.com"
  },
  {
-  "id": "1492683c4704",
-  "src": "cover",
-  "cat": "sport",
-  "lang": "ar",
-  "title": "الهلال يضع اللمسات الأخيرة لمواجهة حوريا",
-  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EaVB2Mjd3VkJ2ZEhmY3luU0hISW5LV2VEdERETDhtSHpkX25hd25zRWRmTnBzUWVvazlEbGp1cVdjUDV5a1RxcXBXQQ?oc=5",
-  "ts": 1795915851000,
-  "summary": "الهلال يضع اللمسات الأخيرة لمواجهة حوريا &nbsp;&nbsp; cover-sd.com"
- },
- {
   "id": "590b36449ea2",
   "src": "sport-gnews",
   "cat": "sport",
@@ -952,17 +756,6 @@
   "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNSTJYdTJ4eVhiZVpTeWdMMUc4cEs2Zm9KUFBiVVlwX2FlYjU0VTFSR3VDandxNjdGRzlHdHA1RXo1NUxsbWlyaUFqaU1xLW10RkVSZHIyeDNBUFNjUXFaNVdwSWU1c2lDYWdFODZMc3RwMDMya2NkUW1Hc1RjV3Mzc0FFSWdGdmNCanpHOEJlRi1WeUhycm41akJ1ZTFsWnFlSHJsRWFOVlZQbkdVN1lCNnlsb2tXbnRkYUF6QXlGV2g5a2FlSl9NQmhhLXJfZkFySnJweTFyYkJBd2xWUzR5YTUySVlrYXl1cFV0MTFwVmNkdEdDakpBNFlJWnF3b2Jaa09tdnVwNnFkN0t0US1NQ0QtSmNfOXU3UW5fWVhuUkRSelJsSElJb3dNdXJ4a0d2bHVoLVpRNEphbUVIek45V000YlZBb3UtSWNpRGxXcUlpMHFad0o3VEhRMFRJUk1BYmc?oc=5",
   "ts": 1795935671000,
   "summary": "مباراة الهلال السوداني ضد هورويا : اهداف المباراة مع تشكيلة الفريقين والنتائج : مباشر على Winwin &nbsp;&nbsp; winwin.com",
-  "_tk": {}
- },
- {
-  "id": "9cd9f571d0ee",
-  "src": "sport-gnews",
-  "cat": "sport",
-  "lang": "ar",
-  "title": "مباراة الهلال السوداني ضد هورويا: الأهداف وتشكيلة الفريقين وآخر الإحصاءات",
-  "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQcHFHbnNKNEFLY2I3Y3h1LUFfd01JazFheGlEWmtWS2JlZ3I4TDdaZ0tlWHktN25NcV8yUURiektKd2c4RHFEY0w4ZkxqTXZwSm9IeGJlNFpWRDlpS2ZnWXBua1VMd09FQndIUGtWX2hDUUxEdUs3eVpEWklubU0xcEVYb1JlSHRYc3l3TWJGUVVpVUUzWDM0ejBDVmJHY2JQTkllcEk0SnN4ZER5aHUyWU9BcFJfZ18tWFBOQktld2k4U1RXTkFCSEItenRCSGNabXFpMjItcGYxMEVaWkVPTC02WkllNEloS2I3UXF4T2lMT3d5QWxtaFhzV1FKWkw5dUJkRkpaT3pFdUY3ZExORWpHemZvZmRl?oc=5",
-  "ts": 1795919788000,
-  "summary": "مباراة الهلال السوداني ضد هورويا: الأهداف وتشكيلة الفريقين وآخر الإحصاءات &nbsp;&nbsp; العربي الجديد",
   "_tk": {}
  },
  {
@@ -1047,16 +840,6 @@
   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sWkZZWWtfSFFWS291WldsT1VEcWQyeExIdnJycXhfWld3ZjlrcVF5WUVBTHRpUWV2SWx5cjRCQk5FNjZKRnZIU3dtT1hSS0d4?oc=5",
   "ts": 1795989171000,
   "summary": "ICRC ready to act as neutral intermediary for Sudan prisoner releases &nbsp;&nbsp; Sudan Tribune"
- },
- {
-  "id": "cbb897477f90",
-  "src": "st-en",
-  "cat": "en",
-  "lang": "en",
-  "title": "Dozens killed, four villages burned in East Darfur tribal attacks",
-  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hXzk3WlBsdHpaZy1OY01hNm5OQTA1MWtxRFJMRUJLYXN5ckFFZExIQUR2ZlUxM2ZKZ2t1cFN5UkpMUkE2TlFPcDhDaVNOaVBM?oc=5",
-  "ts": 1795906581000,
-  "summary": "Dozens killed, four villages burned in East Darfur tribal attacks &nbsp;&nbsp; Sudan Tribune"
  },
  {
   "id": "94ed8393d3d6",
@@ -1386,16 +1169,6 @@
   "url": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxOa3diRWphRk9oU1ptR1lkVHVKQXVQRHFUQ01FSFo1QUJMUkVKYTNnZzV3aWNCT3czbVRIWXlRd2F0U3pGbzBTejFqYTNwYW5FTjlWRGdaVi1NaXlJU1F2UUNmOUYyM0Q5Q2FSYnl3NzI5bkhXcEpwaFVvVjJ1S1hzVUNtU3lkM2IxQkVSNi1tWFd3b2stUGJOWUlOelNaTDRRRUJKR3hGdWJDRkU5RGc3VDkxc3RySEY3NzVxNWJCNzE1cHRudXBva0c1LXhBUm9CeG9SalJlb1J4V0RzV0FOYkhuUFRLQTh6dUt1UzBMOHRuZ3ZBLUZvbHpnMVFEMjk3OHRfbEluaUdaTVZTZVVhc3ZMaTFRblRxN2VfVWJFR1JfNFd5Z0RDd1psQWNZamJ2OHJBbzhBN05FYTNHSXJpOE1YLUR4TXQzQjVNSk02SFppRExmckFXOUhoVVJOT3pkeDI4ZzB5b2lIbEJqM1o5OHlMRWYyd0hMcWp2TksyR2o5VDRHcU1lT1ZxRHE0blVsdE5VRTBaazJnQk1xdWluTHRLWnFYWWp6YUVKMHBFR0M5NGFwdzdMSzltUWNyMXktVmhzdXZVN3VLckNXV2tTcEJNMmNzallLeHhwT0x4bDFTVXZrYXdJN21aRHRjMkJqTmo5VEZjalZ4NjV0d1pvWldVbExyZUJGMzlZS01iVm9iUTIweUJzTl9CQ2hrNDhndkVkTk9xN1lHOW9zZXBySHR1Sml6R2x3bFJhaW9ib3MzWm14bHRIbnRhZDBhR0E4UGxXdXByWEpBMlpvcXhaSF9zZEpjY2c3eFViQg?oc=5",
   "ts": 1795964060000,
   "summary": "مقتل 28 مدنياً على الأقل في السودان جراء ضربات بمسيّرات &nbsp;&nbsp; الشرق الأوسط"
- },
- {
-  "id": "2d6bec44fddb",
-  "src": "aawsat",
-  "cat": "ar",
-  "lang": "ar",
-  "title": "«البترول» المصرية تنفي إبرام عقود إنشاء مناجم للذهب شمال السودان",
-  "url": "https://news.google.com/rss/articles/CBMisgVBVV95cUxObGZUSTZwWWUwWW82N2htWjNyTE5meDdQVkFCaE9tMmZKTkhXWktvYTRuRzFlYjZVa3V4dVYtb1ZaX3JQMGhrZ2lQRmxxbUdqQWN5TkprVHVJLWZXWlI1LVc0eGdIb2lQS2c0U0M1WHUzS216cjdabnJ0QWF5dTBJUFVOdWtEeTZRc0xqQ29TRVRmMmttRzY0X04zSkxYaEN2bEoxc1dib3Y2bDdQcjZRMGUwVFFwNXF3UFZ3QWJJWF9SMUF6TXZKU2k4YU9rblB4Q3pxR3RnRlhMaGg2OHFRalAzeWctZnZkcjlMd3RyOWFuM1Vrdy10cDNZbm00QlpHTUFkSDFOYWc3eXBGY0tDZ3ZEdno2dGFMSmpaTl9vXzROc19HOGxrZHFNYUN6blJHQjRqTzVhd1dqdlFhV0lhUjd2NTQ0UUhpTXFQZWZxR3NUUGczX1Zxc3Qtc1pvbmpjSmVQbk41T3NqYm82WGE3LW5kVGRwUklsZzF2bTVLLVRreUNRNS1YeS05QUhCdjN1YlFWSGxPWDZ5b1dzcUQ1bm9OZ3ZBUDV2ZzkzSUJqRWJPbTRRTm9mdzF1amxZR1ZGSi1IcUNQUFlTc3dPQnhRQi1lY0QtNDNVRU5UNVVCQ0xORUhfd1IwTTVzN1FfT252M1N5b2JOZzJtR1R5aDM1ZUg2TS1QV0FtQlI2Nnk3T05wekpKZ1Ixb0pMZWlydHNHcFBLWUx1RXNaNDZMUEIwVmNOQ2tNdndPazQ0ZDFlR2I0MXVfclg5WHJYYjR3c3dsN2JQRnM3UmFYQzhaSU5nVE1lbFZGMDJLWEpJWGszNTZkeFpVMlh6Q0x3ZGE2eF9kcVpYX1RhaE4tM0E5X0xWQVJPZ0ExREtjQWZxRzh1aVhFQ0d2MVBrdkpQblZ4dVZMY2c?oc=5",
-  "ts": 1795896749000,
-  "summary": "«البترول» المصرية تنفي إبرام عقود إنشاء مناجم للذهب شمال السودان &nbsp;&nbsp; الشرق الأوسط"
  },
  {
   "id": "ea0e2257c6c4",
@@ -2332,16 +2105,6 @@
   "summary": "تقرير أممي: المسيّرات مسؤولة عن نحو 75 % من القتلى المدنيين في السودان هذا العام &nbsp;&nbsp; الشرق الأوسط"
  },
  {
-  "id": "6de51d71d43f",
-  "src": "aawsat",
-  "cat": "ar",
-  "lang": "ar",
-  "title": "«أبيي» تشعل خلافاً جديداً بين الخرطوم وجوبا",
-  "url": "https://news.google.com/rss/articles/CBMingRBVV95cUxPY3UtWlFhYnNSUmtVRXE2WF9WcnNYOXVkdUN3dmxWQkcybERmMnF5VjJ6QU53eW1MWWp1R2NVWjhqLVdSaGRDYzFQWHRJMFZzT05SY1JDd1VKOE1NdjJMM1loS0tPOE96Z0IyTks5WGhIbWN2Q0MxbE5vbTVYUU9zOENzSGpSeC1wZ1phVWVkcEl1Y3VJTTFaTTRPLWtncGF1djQ4a1NIVFlDeFFLcnJxVEI4R040cm13c1JWRWdRdXI3b1ZpQTBxdDhLS1hqOG8tRXlaenhQQVBGNXNMTHlIM3VSbTRSVm80Y0hzNzJQTlpGWDlfTlJDS3NfZmZwSkdVRlhvYUJwbzVpMkF4aC1pOEJrUFc4NnVoWmg1ZFdTNDZ5eV9jT2UzUjhpWGlySVZQWGNqZkQwS2R0RndfNEkwNi1TbVNodmNoWmk0cDFxSzk1M1ZJMzNfbFVSZGZPSjVKZU9lVWdQal9IdlZlYVBNUlllOWFiQ01rcGVXX0JLT25NWlBNNlA1UlN2WkpOd3VoVGdRS1l5aHZ5cDJpMzNESC1tOVhQNWsxQTYtNXJRZmMzOFYwbDJlMEpOS29rOHZaY2k3LVpzRnUxZ3VCa1JTd1hXNWdUaUJ4aXp0N3FidngyRFVvRHV4N0FUVHRxTWVKbzF2TkVJM3h6OEp2d25WUW9MU0ZmSFVQT3lYU1hpWHQtZTYwcEpqTWtiQ214dw?oc=5",
-  "ts": 1795891950000,
-  "summary": "«أبيي» تشعل خلافاً جديداً بين الخرطوم وجوبا &nbsp;&nbsp; الشرق الأوسط"
- },
- {
   "id": "27d47962101c",
   "src": "arabiya",
   "cat": "ar",
@@ -3211,17 +2974,6 @@
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42TEdmMTJleUdKb21nYzZ3TGswX0VzOHVpSXNhbkxndjVpVEZSbWlncVozcGN3bm5RdjNFcnVCT25RcmZDcDNzYnl1MmNfSlE?oc=5",
   "ts": 1795983480000,
   "summary": "Al-Hilal Omdurman held 0-0 by Horoya AC at half-time in CAF Champions League opener &nbsp;&nbsp; 懂球帝",
-  "_tk": {}
- },
- {
-  "id": "b3c85fab0381",
-  "src": "rwanda-league-en",
-  "cat": "sport",
-  "lang": "en",
-  "title": "Watch Al Hilal Omdurman vs Horoya AC live today: Who is broadcasting the match on TV and via live stream?",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY0hoNHM5YVZBUHJzbk9BU015OTU4MWl5Ym5WMUFzQVZjSElsamItS29zcTV4LVJjdVpKY3A5OGVZUWdUZnB5UGM0b1JXTnhnZkVDYzRKWVppYjBZNXdmZ0tMM3UxN3NyZGVrTHRRRlpQckdPSFNXcHBlZW1uMjV1dGtKUGNfUFh3SFpySmZudnd5dXE4cExDUWlCMkZLSTBGTDNvU1duMmlQclZkTElaUy1kendEX0FIWEE?oc=5",
-  "ts": 1795899975000,
-  "summary": "Watch Al Hilal Omdurman vs Horoya AC live today: Who is broadcasting the match on TV and via live stream? &nbsp;&nbsp; Goal.com",
   "_tk": {}
  },
  {
@@ -4955,17 +4707,6 @@
   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV1dqVmp4bHk1M19LSEl2OEJpbXBNSkItMmxWMjVYYnlLUlBIb0Nqc1lWVjBWZ3dCLUtzQlFMTXpYbVB4OW1MODRDaHFaeDM4bTNyWElvU3E5MDFyWERSNHZadExmb3JsVXhTVjhEakhzbVRUZmlTQllocmNjcDdNcEIxTE9uUQ?oc=5",
   "ts": 1795939200000,
   "summary": "Maghreb Fès vs Al Hilal Omdurman: match statistics and data &nbsp;&nbsp; BetMines",
-  "_tk": {}
- },
- {
-  "id": "426a662b944e",
-  "src": "rwanda-league-en",
-  "cat": "sport",
-  "lang": "en",
-  "title": "CAF Champions League — Horoya brings back a point from Kigali against Al Hilal",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOXFiM2x1THdrMno4WmhLQXJQR3JjcFBwYU9Ka2Z4WHBpZjV4VkZXUEVKTWxvSTVTRWJ3eWVmOHcwVXVjeVMzd2xVOGxZTS12Y3BFZnAyYk1jcFVSRHFKNFFYWnQ3Uk9GTHZpQWl4clctSWJFN0JoN0MwVUZqeHl1Ui04NWg4MGo5MXRDSEJkNXU0cGxzaUJfOFBVT2lUb21KWjVOUFN3?oc=5",
-  "ts": 1795907391000,
-  "summary": "CAF Champions League — Horoya brings back a point from Kigali against Al Hilal &nbsp;&nbsp; beninwebtv.com",
   "_tk": {}
  },
  {
@@ -6732,16 +6473,6 @@
   "summary": "Sudan’s RSF summons relatives of escaped prisoners in Central Darfur &nbsp;&nbsp; Sudan Tribune"
  },
  {
-  "id": "a3894ed79b57",
-  "src": "st-en",
-  "cat": "en",
-  "lang": "en",
-  "title": "Sudanese political groups agree on truce, link security and political tracks at Swiss talks",
-  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPbUZOZ01nMl8wWkdPM0V4Y2FLSlA0Xzh3Z1Z2SlBTa1lyNHByNlBTa25zdVladjBQZkQyc0pURFgwVDZyc0ZXc01ybWtWc1lE?oc=5",
-  "ts": 1795911935000,
-  "summary": "Sudanese political groups agree on truce, link security and political tracks at Swiss talks &nbsp;&nbsp; Sudan Tribune"
- },
- {
   "id": "b5c558a3c96e",
   "src": "tamazuj-en",
   "cat": "en",
@@ -7834,7 +7565,8 @@
   "title": "” كير” تدين الهجوم بمسيّرة على مقرها في نيالا وتنفي تعرض أي شخص لأذى",
   "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQd215OWY3MWpiRmhYU2hCelJhYlo1LTdadlBDVmd2THNmQk94ZlFKMzU3WEgtZnNkOGNmNXFBR3ZublZ6Nk5rb2JQR0ZzckNqc3RSVWl2U0NRd1B4YmJUWnZkZGtOOVFsQ1VJbHRqS2o1al9rd1VuQkwxbzVycVV2SGRqU3RhQTIyY1NncnhFbmlCeG5qYXVHRHNJQldCNWNDV2EwVWpsQ29hNU50Szh0ZGVSaHhfMWt1MkFTT3ZZZTRlYXFNV1ZlTGFETHYwcW5CeU9XOGRXNDU1TUhhRVlxR0d6U0xKc3QyOEF1R1k2Um9INjRfM1dNaV9ic0F0X01oQnhyVGRtek9yWjIxN00xQWVVMnU0WVNvOFRHSlVocjdscWsxZjRRcTU4N0tkZ3NUTTdjMlo4Q3hucVhBeXpuVTEtMHlVUTBZMy1pX2NqNGc1SjIzeGI1MUMyb3djVkk?oc=5",
   "ts": 1796328274000,
-  "summary": "” كير” تدين الهجوم بمسيّرة على مقرها في نيالا وتنفي تعرض أي شخص لأذى &nbsp;&nbsp; Dabanga Radio TV Online"
+  "summary": "” كير” تدين الهجوم بمسيّرة على مقرها في نيالا وتنفي تعرض أي شخص لأذى &nbsp;&nbsp; Dabanga Radio TV Online",
+  "_tk": {}
  },
  {
   "id": "d264b0823208",
@@ -10414,5 +10146,249 @@
   "ts": 1796391302000,
   "summary": "تشكيل الهلال المتوقع ضد المغرب الفاسي في دوري أبطال أفريقيا &nbsp;&nbsp; شبكة تواصل الإخبارية",
   "_tk": {}
+ },
+ {
+  "id": "5a853884e0eb",
+  "src": "swm",
+  "cat": "en",
+  "lang": "ar",
+  "title": "مُسيّراتُ الجيش تقصفْ منطقة كيلو 50 بمحلية الدبب بولاية غرب كردفان",
+  "url": "https://sudanwarmonitor.com/p/50-d4a",
+  "ts": 1796497582000,
+  "summary": "مقتل وجرح 52 مدنياً من أسرةٍ واحدة بينهم نساء وأطفال"
+ },
+ {
+  "id": "d37b54233804",
+  "src": "st-ar",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "السودان يصدر ثاني شحنة من اللحوم إلى الكويت خلال 2026",
+  "url": "https://sudantribune.net/article/322022",
+  "ts": 1796505384000,
+  "summary": "الخرطوم 5 ديسمبر 2026 – أعلنت السلطات السودانية تصدير شحنة جديدة من اللحوم المذبوحة إلى دولة الكويت، وهي الثانية من نوعها خلال العام 2026 بحمولة بلغت 10 أطنان، وكشفت عن ترتيبات لتصدير شحنة إضافية تبلغ 20 طنًا خلال الأسبوع المقبل. وتأتي هذه الخطوة في وقت تواجه فيه صادرات اللحوم السودانية تحديات هيكلية ولوجستية كبيرة خلال العام 2026، جراء تداعيات الحرب التي أدت إلى تضرر البنية التحتية للمسالخ وتعطل "
+ },
+ {
+  "id": "b7035ae437bf",
+  "src": "st-ar",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "مطالبات بالتحقيق في اعتداء على أسرة سودانية بمخيم للاجئين في أوغندا",
+  "url": "https://sudantribune.net/article/322020",
+  "ts": 1796504099000,
+  "summary": "كيرياندونغو 5 ديسمبر 2026 – طالب المكتب القيادي لمجتمع اللاجئين السودانيين بمخيم كيرياندونغو في أوغندا، السبت، الشرطة بالتحقيق في اعتداء استهدف أسرة سودانية أسفر عن إصابات بالغة، وتوقيف المتورطين وتقديمهم إلى العدالة. وتستضيف أوغندا أعدادًا كبيرة من السودانيين الذين فروا من الحرب، ويُعد مخيم كيرياندونغو أحد مراكز استضافتهم، حيث يواجه اللاجئون تحديات تتعلق بالخدمات الأساسية والحماية والأوضاع الأمني"
+ },
+ {
+  "id": "39826d53e2cc",
+  "src": "rakoba",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "إيران: ما وراء الملالي والحرس الثوري… حين تواجه القوة العسكرية ذاكرة الحضارة",
+  "url": "https://www.alrakoba.net/32186142/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d8%a7-%d9%88%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d9%85%d9%84%d8%a7%d9%84%d9%8a-%d9%88%d8%a7%d9%84%d8%ad%d8%b1%d8%b3-%d8%a7%d9%84%d8%ab%d9%88%d8%b1%d9%8a-%d8%ad/",
+  "ts": 1796494076000,
+  "summary": "تكشف الحرب الأمريكية الإسرائيلية على إيران عن تداعيات تتجاوز المواجهة العسكرية، وتمتد إلى مستقبل المنطقة والتوازنات الدولية، بل وإلى الداخل الأمريكي نفسه. فقد تزامنت الحرب مع تحول موازين القوى في الانتخابات النصفية الأمريكية لصالح الديمقراطيين، وهو ما يعكس، ضمن عوامل أخرى، أن كلفة الحروب الخارجية قد تتحول إلى عبء سياسي على من يقرر خوضها. لكن … The post إيران: ما وراء الملالي والحرس الثوري… حين توا"
+ },
+ {
+  "id": "47e0f83c9989",
+  "src": "rakoba",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "سلسلة ومضات (ق.ق.ج) في ذكرى ثورة ديسمر الخالدة [30 – 1]",
+  "url": "https://www.alrakoba.net/32186140/%d8%b3%d9%84%d8%b3%d9%84%d8%a9-%d9%88%d9%85%d8%b6%d8%a7%d8%aa-%d9%82-%d9%82-%d8%ac-%d9%81%d9%8a-%d8%b0%d9%83%d8%b1%d9%89-%d8%ab%d9%88%d8%b1%d8%a9-%d8%af%d9%8a%d8%b3%d9%85%d8%b1-%d8%a7%d9%84%d8%ae/",
+  "ts": 1796493772000,
+  "summary": "ومضة رقم [1] فستان الفرح : كانا حبيبين .. التقيا في ساحة الاعتصام . خرجت صباحًا .. جميلًا . لتقتني فستان .. الفرح . حين عادت .. لم تجده . قالوا لها .. لقد استُشهد . واصلت عملها الثوري في الساحة . بفستان زفافها الأبيض . The post سلسلة ومضات (ق.ق.ج) في ذكرى ثورة ديسمر الخالدة [30 – 1] appeared first on صحيفة الراكوبة ."
+ },
+ {
+  "id": "d5800cb47659",
+  "src": "rakoba",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "الطائرات المُسيَّرة في السودان بين جدوى التخصص الجامعي وفرص الاستثمار والتوظيف وبناء اقتصاد المستقبل",
+  "url": "https://www.alrakoba.net/32186138/%d8%a7%d9%84%d8%b7%d8%a7%d8%a6%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d9%8f%d8%b3%d9%8a%d9%8e%d9%91%d8%b1%d8%a9-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d8%a8%d9%8a%d9%86-%d8%ac%d8%af/",
+  "ts": 1796493253000,
+  "summary": "د.محمد شرف الدين الطيب لا تُقاس نهضة الاقتصادات بعدد الجامعات التي تنشئ تخصصات جديدة، ولا بعدد الشهادات التي تمنحها سنوياً، وإنما بقدرتها على تحويل المعرفة إلى إنتاج، والمهارات إلى فرص عمل، والابتكار إلى قيمة اقتصادية مضافة, فالمشكلة الحقيقية التي تواجه كثيراً من الاقتصادات النامية، ومن بينها الاقتصاد السوداني، ليست فقط في محدودية الوظائف المتاحة، بل … The post الطائرات المُسيَّرة في السودان بين ج",
+  "_tk": {}
+ },
+ {
+  "id": "a8a37052204e",
+  "src": "rakoba",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "دارفور.. من حرب البقاء إلى مشروع الرخاء",
+  "url": "https://www.alrakoba.net/32186136/%d8%af%d8%a7%d8%b1%d9%81%d9%88%d8%b1-%d9%85%d9%86-%d8%ad%d8%b1%d8%a8-%d8%a7%d9%84%d8%a8%d9%82%d8%a7%d8%a1-%d8%a5%d9%84%d9%89-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d8%a7%d9%84%d8%b1%d8%ae%d8%a7%d8%a1/",
+  "ts": 1796492741000,
+  "summary": "تقف دارفور اليوم أمام واحدة من أكثر مراحل تاريخها تعقيداً واستثنائية. فهي لا تعيش تداعيات حرب عسكرية، وإنما تواجه واقعاً تجاوز حدود النزاع المسلح إلى غياب مؤسسات الدولة الوطنية عن معظم أراضيها، وخضوع مراكزها الحضرية ومناطق واسعة منها لسيطرة قوات الدعم السريع، مع وجود مناطق أخرى خارج سيطرة الدولة. وقد أدى هذا الواقع إلى نشوء … The post دارفور.. من حرب البقاء إلى مشروع الرخاء appeared first on صحيفة"
+ },
+ {
+  "id": "6bc64eceac9c",
+  "src": "rakoba",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "خلافات بين البرهان و كباشي و الأنباء المتداولة بشأن مقتل شمس الدين كباشي أو وضعه تحت الإقامة الجبرية غير صحيحة",
+  "url": "https://www.alrakoba.net/32186133/%d8%ae%d9%84%d8%a7%d9%81%d8%a7%d8%aa-%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d8%a8%d8%b1%d9%87%d8%a7%d9%86-%d9%88-%d9%83%d8%a8%d8%a7%d8%b4%d9%8a-%d9%88-%d8%a7%d9%84%d8%a3%d9%86%d8%a8%d8%a7%d8%a1-%d8%a7%d9%84/",
+  "ts": 1796492395000,
+  "summary": "أواب عزام البوشي تضاربت الأنباء خلال الأيام الماضية بشأن مصير الفريق أول شمس الدين كباشي مساعد القائد العام للقوات المسلحة، بعد أن نشرت منصات إخبارية تقارير تحدث بعضها عن وضعه تحت الإقامة الجبرية بقرار من قائد الجيش عبد الفتاح البرهان، فيما ذهبت روايات أخرى إلى الحديث عن مقتله، دون تقديم أدلة تؤكد صحة تلك المعلومات. … The post خلافات بين البرهان و كباشي و الأنباء المتداولة بشأن مقتل شمس الدين كباش"
+ },
+ {
+  "id": "da4257c1430e",
+  "src": "rakoba",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "زنزانة الوعي….. وقيد الإستسلام",
+  "url": "https://www.alrakoba.net/32186131/%d8%b2%d9%86%d8%b2%d8%a7%d9%86%d8%a9-%d8%a7%d9%84%d9%88%d8%b9%d9%8a-%d9%88%d9%82%d9%8a%d8%af-%d8%a7%d9%84%d8%a5%d8%b3%d8%aa%d8%b3%d9%84%d8%a7%d9%85/",
+  "ts": 1796491570000,
+  "summary": "إن من أخطر نتائج الحرب أنها لم تكتفِ بتدمير المدن وقتل المواطنين وإضعاف المؤسسات، وإنما خلقت واقعًا نفسيًّا تبدو فيه المطالبة بالحكم المدني تهديدًا للوطن. فالجيش يقاتل دفاعًا عن الوطن، والقيادة العسكرية تمثّل الجيش، ومن هنا يُصوَّر تغييرها كأنه إضعاف للجيش وتمكين للدعم السريع. هكذا تتحول ضرورة مؤقتة إلى ادعاء بشرعية دائمة، وتصبح القوى المطالبة … The post زنزانة الوعي….. وقيد الإستسلام appeared fir"
+ },
+ {
+  "id": "a2f0b3514030",
+  "src": "rakoba",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "سماسرة الوهم وتجار النساء ملفات الدجل والشعوذة (1)",
+  "url": "https://www.alrakoba.net/32186129/%d8%b3%d9%85%d8%a7%d8%b3%d8%b1%d8%a9-%d8%a7%d9%84%d9%88%d9%87%d9%85-%d9%88%d8%aa%d8%ac%d8%a7%d8%b1-%d8%a7%d9%84%d9%86%d8%b3%d8%a7%d8%a1-%d9%85%d9%84%d9%81%d8%a7%d8%aa-%d8%a7%d9%84%d8%af%d8%ac%d9%84/",
+  "ts": 1796491318000,
+  "summary": "بقلم: السر جميل في خضم المآسي الكبرى التي تضرب المجتمعات، وحين تشتعل نيران الحروب وتتصدع جدران الأمان النفسي والمادي، لا تتوقف طفيليات الظلام عن النمو. لقد كان تاريخ الدجل والشعوذة في بلادنا عبر العصور حافلاً بكل ما هو غثٌّ وبغيض، لكن الحاضر يبدو أكثر مرارة وقسوة، سيما في أزمنة الأزمات والحروب التي تضعف فيها مناعة … The post سماسرة الوهم وتجار النساء ملفات الدجل والشعوذة (1) appeared first on صحيف"
+ },
+ {
+  "id": "8d3bf289ee5f",
+  "src": "rakoba",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "المقابر متاحف القلب وذاكرة من نُحب",
+  "url": "https://www.alrakoba.net/32186127/%d8%a7%d9%84%d9%85%d9%82%d8%a7%d8%a8%d8%b1-%d9%85%d8%aa%d8%a7%d8%ad%d9%81-%d8%a7%d9%84%d9%82%d9%84%d8%a8-%d9%88%d8%b0%d8%a7%d9%83%d8%b1%d8%a9-%d9%85%d9%86-%d9%86%d9%8f%d8%ad%d8%a8/",
+  "ts": 1796490973000,
+  "summary": "من بين الصور الكثيرة التي رأيتها للطيب صالح في حياته، وجدتني أكثر تأثراً بصورة لم يكن هو فيها. كانت صورة للروائي الجزائري واسيني الأعرج وهو يقف أمام قبره بمقابر البكري في أم درمان. شيء من التراب، وقليل من العشب، وشاهد متواضع يحمل اسم الطيب صالح. هنا يرقد رجل ما زال يكسب أصدقاء جدداً لم يمهله … The post المقابر متاحف القلب وذاكرة من نُحب appeared first on صحيفة الراكوبة .",
+  "_tk": {}
+ },
+ {
+  "id": "30b299ce4d05",
+  "src": "rakoba",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "ألف أسرة نازحة بسبب الصراعات القبلية تعاني ظروفا صعبة بمخيم السريفة",
+  "url": "https://www.alrakoba.net/32186124/%d8%a3%d9%84%d9%81-%d8%a3%d8%b3%d8%b1%d8%a9-%d9%86%d8%a7%d8%b2%d8%ad%d8%a9-%d8%a8%d8%b3%d8%a8%d8%a8-%d8%a7%d9%84%d8%b5%d8%b1%d8%a7%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d9%82%d8%a8%d9%84%d9%8a%d8%a9-%d8%aa/",
+  "ts": 1796488851000,
+  "summary": "تتواصل معاناة النازحين الفارين من محلية السنطة بولاية جنوب دارفور إلى مخيم السريفة بمحلية برام في ظروف إنسانية قاسية غالبيتهم من النساء والاطفال وكبار السن. وقالت منظمة مناصرة ضحايا دارفور ومنظمة الأمل والملاذ للاجئين، في بيان، إن النازحين الذين يبلغ عددهم حوالي ألف أسرة يعانون من نقص المياه، الغذاء، الصحة، وذلك بسبب الصراع القبلي، وأطلقت … The post ألف أسرة نازحة بسبب الصراعات القبلية تعاني ظروفا"
+ },
+ {
+  "id": "87324e7f67ab",
+  "src": "rakoba",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "الأمم المتحدة تدين قصف دار ضيافة للعاملين في المجال الإنساني في نيالا",
+  "url": "https://www.alrakoba.net/32186121/%d8%a7%d9%84%d8%a3%d9%85%d9%85-%d8%a7%d9%84%d9%85%d8%aa%d8%ad%d8%af%d8%a9-%d8%aa%d8%af%d9%8a%d9%86-%d9%82%d8%b5%d9%81-%d8%af%d8%a7%d8%b1-%d8%b6%d9%8a%d8%a7%d9%81%d8%a9-%d9%84%d9%84%d8%b9%d8%a7%d9%85/",
+  "ts": 1796488479000,
+  "summary": "أدان الأمين العام للأمم المتحدة بشدة ما يُشتبه في أنه قصف بمسيرات في الساعات الأولى من صباح اليوم على دار ضيافة يقيم به عاملون في المجال الإنساني في نيالا بولاية جنوب دارفور بالسودان. وكان أفراد من الأمم المتحدة ومنظمات غير حكومية موجودين بالمبنى وقت القصف منهم نائب منسقة الأمم المتحدة للشؤون الإنسانية في السودان. ولم … The post الأمم المتحدة تدين قصف دار ضيافة للعاملين في المجال الإنساني في نيالا"
+ },
+ {
+  "id": "bdb5edc4a7b3",
+  "src": "rakoba",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "انفجارات في نيالا بعد هجوم مسيّرات",
+  "url": "https://www.alrakoba.net/32186118/%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d9%86%d9%8a%d8%a7%d9%84%d8%a7-%d8%a8%d8%b9%d8%af-%d9%87%d8%ac%d9%88%d9%85-%d9%85%d8%b3%d9%8a%d9%91%d8%b1%d8%a7%d8%aa/",
+  "ts": 1796487893000,
+  "summary": "كشفت مصادر وشهود عيان، اليوم السبت، عن وقوع انفجارات في مقارّ قوات الدعم السريع بمدينة نيالا في ولاية جنوب دارفور، إثر تعرضها لهجوم بطائرات مسيّرة. وتُعد نيالا مركزًا لوجستيًا مهمًا لقوات الدعم السريع في حشد المقاتلين وتجميعهم وتدريبهم، فضلًا عن اتخاذها مقرًا لحكومة تحالف تأسيس. وقال شهود لـ«دارفور 24» إنهم سمعوا دوي انفجار عند منتصف ليل … The post انفجارات في نيالا بعد هجوم مسيّرات appeared first"
+ },
+ {
+  "id": "6204ba24cc68",
+  "src": "rakoba",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "السودان.. لعبة الهروب إلى الخارج",
+  "url": "https://www.alrakoba.net/32186114/%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d9%84%d8%b9%d8%a8%d8%a9-%d8%a7%d9%84%d9%87%d8%b1%d9%88%d8%a8-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%ae%d8%a7%d8%b1%d8%ac/",
+  "ts": 1796487571000,
+  "summary": "مختار الدبابي هل تكمن مشكلة السودان في الإمارات؟ يبدو هذا السؤال، الذي بات حاضراً في خطاب المؤسسة العسكرية وحلفائها، أقرب إلى محاولة لنقل النقاش من جذور الأزمة السودانية إلى البحث عن شماعة تُعلّق عليها إخفاقات عقود من الحكم العسكري المتحالف مع الحركة الإسلامية. والآن، بعد انسحاب الإمارات من الرباعية المكلفة بالوساطة، هل ستنتهي الحرب بضغطة … The post السودان.. لعبة الهروب إلى الخارج appeared first "
+ },
+ {
+  "id": "f322c2543f22",
+  "src": "rakoba",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "لماذا لا يفتح الافاكون الضلاليون بلاغات ضد كيكل والنور القبة؟",
+  "url": "https://www.alrakoba.net/32186112/%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d9%84%d8%a7-%d9%8a%d9%81%d8%aa%d8%ad-%d8%a7%d9%84%d8%a7%d9%81%d8%a7%d9%83%d9%88%d9%86-%d8%a7%d9%84%d8%b6%d9%84%d8%a7%d9%84%d9%8a%d9%88%d9%86-%d8%a8%d9%84%d8%a7%d8%ba/",
+  "ts": 1796487106000,
+  "summary": "رشا عوض اكذوبة ان سبب الهجوم المنهجي على القوى المدنية وبصورة اشرس من الهجوم على الجنجوييد هو عدم ادانتها للانتهاكات، يفضحها الواقع المعاش، اذ ان خطاب التجريم للمدنيين واستهدافهم بدأ منذ اليوم الاول لاندلاع الحرب وبحملة تم التحضير لها جيدا قبل الحرب ، اي قبل ان تبدأ الانتهاكات ويتم توثيقها! هذا الاستهداف لا علاقة له … The post لماذا لا يفتح الافاكون الضلاليون بلاغات ضد كيكل والنور القبة؟ appeared ",
+  "_tk": {}
+ },
+ {
+  "id": "41ffb643dad0",
+  "src": "rakoba",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "«محامو الطوارئ»: رصد نزوح 50 ألف أسرة في أربع محليات بالنيل الأزرق",
+  "url": "https://www.alrakoba.net/32186109/%d9%85%d8%ad%d8%a7%d9%85%d9%88-%d8%a7%d9%84%d8%b7%d9%88%d8%a7%d8%b1%d8%a6-%d8%b1%d8%b5%d8%af-%d9%86%d8%b2%d9%88%d8%ad-50-%d8%a3%d9%84%d9%81-%d8%a3%d8%b3%d8%b1%d8%a9-%d9%81%d9%8a-%d8%a3/",
+  "ts": 1796486885000,
+  "summary": "أعلنت مجموعة «محامو الطوارئ» رصدها نزوح أكثر من 50,000 أسرة في أربع محليات، هي الدمازين والروصيرص وود الماحي والتضامن، في إقليم النيل الأزرق حتى الرابع من ديسمبر 2026. وأوضحت المجموعة أنها رصدت، في الفترة من 27 نوفمبر إلى 4 ديسمبر 2026، اتساع أزمة النزوح في إقليم النيل الأزرق. وشمل الرصد 4 محليات، هي: الدمازين، والروصيرص، … The post «محامو الطوارئ»: رصد نزوح 50 ألف أسرة في أربع محليات بالنيل الأزر"
+ },
+ {
+  "id": "682f43fd1dac",
+  "src": "rakoba",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "قتلى وجرحى جراء استهداف عربة بمسيرة في محلية الدبب بغرب كردفان",
+  "url": "https://www.alrakoba.net/32186107/%d9%82%d8%aa%d9%84%d9%89-%d9%88%d8%ac%d8%b1%d8%ad%d9%89-%d8%ac%d8%b1%d8%a7%d8%a1-%d8%a7%d8%b3%d8%aa%d9%87%d8%af%d8%a7%d9%81-%d8%b9%d8%b1%d8%a8%d8%a9-%d8%a8%d9%85%d8%b3%d9%8a%d8%b1%d8%a9-%d9%81%d9%8a/",
+  "ts": 1796486526000,
+  "summary": "كشفت مصادر محلية قصف طائرة مسيرة تابعة للجيش قرية بمدينة الدبب جنوبي المجلد بولاية غرب كردفان، فجر الجمعة، ما أدى لسقوط قتلى وجرحى. وقال تحالف السودان التأسيسي ( تأسيس) مسيّرة تابعة للقوات النسلحة استهدفت عربة مدنية تقل أطفالاً ونساءً كانوا في طريقهم للمشاركة في مناسبة اجتماعية، ما أدى إلى سقوط أكثر من 30 قتيلاً وعدد … The post قتلى وجرحى جراء استهداف عربة بمسيرة في محلية الدبب بغرب كردفان appeare"
+ },
+ {
+  "id": "b8e0fb0cf4c5",
+  "src": "rakoba",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "هجوم بالمسيرات يستهدف سكناً للمعلمين بود الماحي في النيل الأزرق",
+  "url": "https://www.alrakoba.net/32186104/%d9%87%d8%ac%d9%88%d9%85-%d8%a8%d8%a7%d9%84%d9%85%d8%b3%d9%8a%d8%b1%d8%a7%d8%aa-%d9%8a%d8%b3%d8%aa%d9%87%d8%af%d9%81-%d8%b3%d9%83%d9%86%d8%a7%d9%8b-%d9%84%d9%84%d9%85%d8%b9%d9%84%d9%85%d9%8a%d9%86/",
+  "ts": 1796483030000,
+  "summary": "كشفت مصادر محلية عن هجوم شنته قوات الدعم السريع فجر السبت بالطائرات المسيرة على محافظة ود الماحي بالنيل الأزرق. وقال محافظ ود الماحي إن مسيرة انتحارية استهدفت سكنا للمعلمين في المدينة 4 بالمحافظة، من جانبها قالت مبادرة المجتمع المدني في النيل الأزرق استهدف منزل الأستاذ مبارك النور البشير، مدير مرحلة التعليم برئاسة المحافظة ، بمدينة … The post هجوم بالمسيرات يستهدف سكناً للمعلمين بود الماحي في الني",
+  "_tk": {}
+ },
+ {
+  "id": "a016fdc3e5c0",
+  "src": "rakoba",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "مطالب أمريكية جديدة بتنحي البرهان وحميدتي وتسليم السلطة لحكومة مدنية",
+  "url": "https://www.alrakoba.net/32186102/%d9%85%d8%b7%d8%a7%d9%84%d8%a8-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%a8%d8%aa%d9%86%d8%ad%d9%8a-%d8%a7%d9%84%d8%a8%d8%b1%d9%87%d8%a7%d9%86-%d9%88%d8%ad%d9%85/",
+  "ts": 1796481097000,
+  "summary": "الراكوبة : متابعات طالب خمسة أعضاء ديمقراطيين في لجنة العلاقات الخارجية بمجلس الشيوخ الأمريكي، قائدي الجيش السوداني وقوات الدعم السريع، الفريق أول عبد الفتاح البرهان ومحمد حمدان دقلو «حميدتي»، بالتنحي عن السلطة وإفساح المجال أمام تشكيل حكومة مدنية، داعين في الوقت نفسه إلى وقف فوري وغير مشروط لإطلاق النار لأغراض إنسانية في السودان. وجاءت المطالب … The post مطالب أمريكية جديدة بتنحي البرهان وحميدتي "
+ },
+ {
+  "id": "f1ba96a15f3f",
+  "src": "rakoba",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "إخوان السودان.. الوعد الوحيد الذي أوفوا به",
+  "url": "https://www.alrakoba.net/32186100/%d8%a5%d8%ae%d9%88%d8%a7%d9%86-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d8%a7%d9%84%d9%88%d8%b9%d8%af-%d8%a7%d9%84%d9%88%d8%ad%d9%8a%d8%af-%d8%a7%d9%84%d8%b0%d9%8a-%d8%a3%d9%88%d9%81%d9%88%d8%a7/",
+  "ts": 1796480878000,
+  "summary": "“عبد الحي الكوز الني”. هكذا هتف الثوار في السودان. ولفهم لماذا رأوا في الشيخ عبد الحي يوسف وجها سياسيا للتنظيم، يكفي الاستماع إلى علي عثمان محمد طه، النائب الأول الأسبق للرئيس المعزول عمر البشير. ففي تسجيل بثته “العربية”، تحدث طه عن قناة “طيبة” التي يرأسها عبد الحي وتواصل بث برامجها ونشراتها حتى اليوم. قال إن … The post إخوان السودان.. الوعد الوحيد الذي أوفوا به appeared first on صحيفة الراكوبة ."
+ },
+ {
+  "id": "2c1aad13b45b",
+  "src": "rakoba",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "هدِّئ السرعة قليلاً.. أمامك منعطف؟!",
+  "url": "https://www.alrakoba.net/32186098/%d9%87%d8%af%d9%90%d9%91%d8%a6-%d8%a7%d9%84%d8%b3%d8%b1%d8%b9%d8%a9-%d9%82%d9%84%d9%8a%d9%84%d8%a7%d9%8b-%d8%a3%d9%85%d8%a7%d9%85%d9%83-%d9%85%d9%86%d8%b9%d8%b7%d9%81%d8%9f/",
+  "ts": 1796480644000,
+  "summary": "في اللوحات الإرشادية على جوانب الطرق، تقف عبارة قصيرة تهمس للعابرين: «هدِّئ السرعة قليلاً.. أمامك منعطف». عبارة، لا تطلب منك التوقف تمامًا، ولا تدعوك إلى الرجوع، إنما تطلب منك أن تمنح بصيرتك لحظةً تسبق فيها قدميك، قبل أن يفاجئك الطريق بما لم تحسب له حساباً. ولعل هذه العبارة، في معناها الأعمق، ليست موجهة إلى السائقين … The post هدِّئ السرعة قليلاً.. أمامك منعطف؟! appeared first on صحيفة الراكوبة ."
+ },
+ {
+  "id": "31027a68a11a",
+  "src": "rakoba",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "الأمم المتحدة: التكنولوجيا تحدث تحولا في أساليب استقطاب ضحايا الاتجار بالبشر والسيطرة عليهم واستغلالهم",
+  "url": "https://www.alrakoba.net/32186095/%d8%a7%d9%84%d8%a3%d9%85%d9%85-%d8%a7%d9%84%d9%85%d8%aa%d8%ad%d8%af%d8%a9-%d8%a7%d9%84%d8%aa%d9%83%d9%86%d9%88%d9%84%d9%88%d8%ac%d9%8a%d8%a7-%d8%aa%d8%ad%d8%af%d8%ab-%d8%aa%d8%ad%d9%88%d9%84%d8%a7/",
+  "ts": 1796480472000,
+  "summary": "قال مكتب الأمم المتحدة المعني بالمخدرات والجريمة إن التكنولوجيا، بما في ذلك الذكاء الاصطناعي، تحدث تحولا جذريا في أساليب استغلال ضحايا الاتجار بالبشر وتحقيق الأرباح منهم، حيث تسهم الأدوات الرقمية “في توسيع نطاق هذه الجريمة وحجمها ومدى انتشارها”. وبحسب التقرير العالمي عن الاتجار بالأشخاص لعام 2026 الصادر عن المكتب، يقوم المتاجرون بالبشر بدمج مجموعة واسعة من الأدوات … The post الأمم المتحدة: التكنول"
+ },
+ {
+  "id": "d180b95624fa",
+  "src": "safwa",
+  "cat": "sport",
+  "lang": "ar",
+  "title": "مجد المريخ يصنعه أبنائه الأوفياء",
+  "url": "https://elsfwah.com/54032/",
+  "ts": 1796503090000,
+  "summary": "آدم عبدالله حمّاد من بين ​ دهاليز الكرة السودانية يتردد بين الحين والآخر مقوله تحولت بمرور الزمن إلى ما يشبه “المُسلّمة” التي لا تقبل النقاش “المريخ أكبر من الأشخاص” ترفع هذه اللافتة في أوقات الخلاف وتُستدعى عند كل مفترق طرق إداري وفى اوقات الشدة وكأنها عصا سحرية كفيلة بسد الفراغ أو تعويذة تغني النادي عن … The post مجد المريخ يصنعه أبنائه الأوفياء first appeared on الصّفوة.. صوت الحقيقة ."
  }
 ]
