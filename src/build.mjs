@@ -210,6 +210,37 @@ await fs.writeFile(path.join(DIST, "index.html"), R.rootPage(cfg));
 await fs.writeFile(path.join(DIST, "404.html"), R.notFound());
 await fs.writeFile(path.join(DIST, "sitemap.xml"), R.sitemap(cfg, lastUpdate, extraUrls));
 await fs.writeFile(path.join(DIST, "robots.txt"), R.robots(cfg));
+// llms.txt: a plain summary of the site for AI answer engines.
+{
+  const U = cfg.siteUrl, li = (t, p, d) => `- [${t}](${U}${p})${d ? `: ${d}` : ""}`;
+  const txt = [
+    "# Lamha – لمحة", "",
+    "> Lamha is a neutral, bilingual (Arabic and English) Sudan news aggregator. It collects headlines about Sudan from Sudanese, regional and international outlets, UN agencies and official bodies, groups coverage of the same event, and links every headline to its original publisher. Each language edition is a separate page.", "",
+    "Lamha does not write news reports. Headlines are shown as published, with the source named. See the editorial standards for how sources are chosen and how corrections work.", "",
+    "## News (English)",
+    li("Sudan news today", "/en/", "latest headlines from every source"),
+    li("Official statements", "/en/official/", "statements by the Sudanese government, RSF, UN agencies and foreign governments, attributed to the issuer"),
+    li("Daily brief archive", "/en/brief/", "short daily summaries of the most-covered stories"),
+    ...R.REGION_KEYS.map(k => li(`${R.REGIONS[k].en.name} news`, R.regionPath("en", k))),
+    li("Sudanese football", "/en/sports/", "Al-Hilal, Al-Merrikh and the national team"), "",
+    "## الأخبار (العربية)",
+    li("أخبار السودان اليوم", "/ar/", "أحدث العناوين من كل المصادر"),
+    li("بيانات رسمية", "/ar/official/"),
+    li("أرشيف الموجز اليومي", "/ar/brief/"),
+    ...R.REGION_KEYS.map(k => li(`أخبار ${R.REGIONS[k].ar.name}`, R.regionPath("ar", k))),
+    li("الرياضة السودانية", "/ar/sports/"), "",
+    "## Guides",
+    li("Scholarships for Sudanese students", "/en/scholarships/", "verified scholarships open to Sudanese applicants, with dates and official links"),
+    li("منح دراسية للسودانيين", "/ar/scholarships/"),
+    li("Hotels in Port Sudan and Khartoum", "/en/hotels/"),
+    li("الفنادق في بورتسودان والخرطوم", "/ar/hotels/"), "",
+    "## About",
+    li("Sources", "/en/sources/", "every outlet Lamha follows, with the date of its latest story"),
+    li("Editorial standards & corrections", "/en/about/editorial/"),
+    li("About Lamha", "/en/about/"), ""
+  ].join("\n");
+  await fs.writeFile(path.join(DIST, "llms.txt"), txt);
+}
 // IndexNow key file (lets Bing and other engines accept our update pings).
 if (cfg.indexNowKey) await fs.writeFile(path.join(DIST, `${cfg.indexNowKey}.txt`), cfg.indexNowKey);
 // The hotels page used to be at /stays/. Keep a permanent redirect so old links and
