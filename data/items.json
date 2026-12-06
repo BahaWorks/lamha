@@ -1,49 +1,5 @@
 [
  {
-  "id": "af4a221ee1c5",
-  "src": "swm",
-  "cat": "en",
-  "lang": "ar",
-  "title": "ادم رجال يحذر من اتساع مخاطر المجاعة وسوء التغذية في السودان",
-  "url": "https://sudanwarmonitor.com/p/502",
-  "ts": 1795939468000,
-  "summary": "ضمان وصول الإغاثة إلى المناطق المتضررة دون عوائق"
- },
- {
-  "id": "1e207f760d34",
-  "src": "jpost",
-  "cat": "en",
-  "lang": "en",
-  "title": "Sudan's planned Yemen deployment raises questions over Bashir-era networks - opinion",
-  "url": "https://www.jpost.com/opinion/article-916192",
-  "ts": 1795936018000,
-  "summary": "Sudan's planned Yemen deployment raises questions over Bashir-era networks - opinion &nbsp;&nbsp; The Jerusalem Post",
-  "gurl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yWlJSSjVVYm5xb255aFo5blBHZEFVOERteHZqejQ3NF9XaHVpY09JejZrQ3V1QVVuRm5EMHlRanZOQUlYSFI1Rm1wS0ZlQU5NbWZEVXJHSQ?oc=5"
- },
- {
-  "id": "ffa48eeccaeb",
-  "src": "safwa",
-  "cat": "sport",
-  "lang": "ar",
-  "title": "المريخ الرديف يستهدف الفوز الثاني أمام الناصر وتأكيد صدارة المجموعة",
-  "url": "https://elsfwah.com/53729/",
-  "ts": 1795935725000,
-  "summary": "الصّفوة – الأخبار يخوض المريخ الرديف في الثالثة من عصر اليوم الأحد مواجهة مهمة أمام نظيره الناصر أم درمان، على ملعب استاد الخرطوم، ضمن مباريات الجولة الثانية من منافسات الدوري السوداني الممتاز. ويدخل رديف المريخ المواجهة بقيادة مدربه الملغاشي رورو بشعار مواصلة الانتصارات، وتحقيق الفوز الثاني على التوالي، لتعزيز موقعه في صدارة مجموعة الخرطوم وتأكيد … The post المريخ الرديف يستهدف الفوز الثاني أمام ",
-  "_tk": {}
- },
- {
-  "id": "94afa9a00104",
-  "src": "rwanda-league-ar",
-  "cat": "sport",
-  "lang": "ar",
-  "title": "شاهد الان مباراة الهلال وحوريا دورى ابطال افريقيا",
-  "url": "https://alkhabarkw.com/46186/%D8%B4%D8%A7%D9%87%D8%AF-%D8%A7%D9%84%D8%A7%D9%86-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%88%D8%AD%D9%88%D8%B1%D9%8A%D8%A7-%D8%AF%D9%88%D8%B1%D9%89-%D8%A7%D8%A8/",
-  "ts": 1795930024000,
-  "summary": "شاهد الان مباراة الهلال وحوريا دورى ابطال افريقيا &nbsp;&nbsp; الكويت الإخباري",
-  "_tk": {},
-  "gurl": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNRi1zUWJqVzZsWnR2aWtwcmUxYTkxb1BUOTZHRVJiR2pHTUZham5zYmhqazBHN19RYzQtUUl2UGtPbDBtQUo3RU50RFZhSmY0aTdSdUNEZjZfMnFURm10Mi0xZW53Nzc0VnE2Qlh0Q3BXQWpPQVk5LTYtdDJleVE2ZnlhRVI3ZTdIZVowYnRDTGFHOXBSajZkaTY3TlctY2lZZGJXT1pQYXpNX2ZrUGIxdHQyR0Z6VXlHLVJyMW9DSE41LVd2YmZNMXJsaS1kZjJfeGdDT3NLdUh6S1RNLVBwYWVmX20xbm01c1R5dWhQN3FGZnFIWGdySG9GWHVaSkJpOW5lUDEycV8wWGU3cGY2YzZZOVo0NndIN3htQ1JMckJBTWI1UmFFUWtfZzFKVFJzQktvTk90OEc4Y1J0eHh6cWpON0FtbXhDRWhpRg?oc=5"
- },
- {
   "id": "4e10151728b4",
   "src": "dabanga-en",
   "cat": "en",
@@ -490,17 +446,6 @@
   "gurl": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNWU1VNzgwYlh6QldPVGM2aUNrdHNvUWtrMjdlY3ZXYkVfV05TWFlDZzRGZ0ZiN0pRRWpvdk1nTURmZHBWQlNtR3hoejFzWkowczVPNEJjMVR5dGVNbHI0WkJSNFkyMkFONkJKWmUwUlpQdTQ0QUl6bzF0cTZ0T1U1bXZVZTZVbjdRS3ZhdldvY2Q1SV9GUTU0QmlfUXBGMndWUGJvMlpaRG9KQXpNMk5vMkdvT1NTOWIwZ0YzLUxyc2tXclgta21IcXdTZ1luUEw5el9JbWV6WGVLdFhkNnczNFBQd2pPenVoZkZXdkVIODhsSTBpcnRaSGlwdTNWRU1BLVNPRWpMQ01HM0JTWHpZQkNoVFI1UzdiWjZHS0NjRUllN0dvMEdkeWkyY3ZoaDlMTWpzUEo3RmNpTVN2MlBQNGJB?oc=5"
  },
  {
-  "id": "eb6a343795c6",
-  "src": "tayar",
-  "cat": "ar",
-  "lang": "ar",
-  "title": "البنت.. نافذة النجاة في زمن الشتات",
-  "url": "https://al-tayar.net/%D8%A7%D9%84%D8%A8%D9%86%D8%AA-%D9%86%D8%A7%D9%81%D8%B0%D8%A9-%D8%A7%D9%84%D9%86%D8%AC%D8%A7%D8%A9-%D9%81%D9%8A-%D8%B2%D9%85%D9%86-%D8%A7%D9%84%D8%B4%D8%AA%D8%A7%D8%AA/",
-  "ts": 1795936388000,
-  "summary": "البنت.. نافذة النجاة في زمن الشتات &nbsp;&nbsp; صحيفة التيار",
-  "gurl": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNbVBYYnhRakZiekJuSzVzcGI2b1V4VnU0Q2MwaW5vbXFfUENTb0V0aXBJQnJqSWFVSWJLbjVSYzhZWnlmaVMwdlcwX1lvUjdMQlZTQU42ZDdsd2JpNU9mX1gtYTJRdFhLRjRhZk5lb3psZjcyR1pjdjBtNkZCZS1KZWRTNU1TbV9QWnpmclFabnJiSjJGRGFycVA0cENtZzkxNmdESHZLeUVOUDl0NENMcTBjTnRhcGtuX3VNN2ZMQUMyMmlxcmRZUnpvMjRKQ2taY2YzRFRhdkpPZTByQnFZM1RnLWdzVUN1aHRNbHJFOVppUDlDTTU2S0c1bUN1OHQ1Qmhhb2EwVjI2NER6a1VXckxScUxmc1Qz?oc=5"
- },
- {
   "id": "c5c34dbcfb73",
   "src": "aja",
   "cat": "ar",
@@ -633,17 +578,6 @@
   "gurl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtdE9xeDczOWNHQmwtR203WkJQdF9IRG81V3JzbVVhRFl3cjU5bjBDVExkMDMydVdzdElNN3M1dEpPWE1LZm8wZWpjSEl4cERtVUc0U0d3?oc=5"
  },
  {
-  "id": "9e7f469a09cd",
-  "src": "ahram",
-  "cat": "ar",
-  "lang": "ar",
-  "title": "وكالة الأنباء السودانية: ضبط 15 ناقلة وقود من حصة ولاية الخرطوم كانت متجهة إلى مناطق الدعم السريع",
-  "url": "https://gate.ahram.org.eg/News/5993494.aspx",
-  "ts": 1795938420000,
-  "summary": "وكالة الأنباء السودانية: ضبط 15 ناقلة وقود من حصة ولاية الخرطوم كانت متجهة إلى مناطق الدعم السريع &nbsp;&nbsp; بوابة الأهرام",
-  "gurl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rTzhXaUpKZXF0NE11bmhmeWowbEplT1M1OTlyUlROUkh5emQ1ek1XU1M4MC1DR19YOHBnZzVsT0ExeGthX3ZnQ1dPR3JDblgxLWhJaGpB?oc=5"
- },
- {
   "id": "0eb0a36de0d9",
   "src": "safwa",
   "cat": "sport",
@@ -717,17 +651,6 @@
   "gurl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tdFdULUM4cmtHSk9DVEhiTzlhTk5HdnhSeGtTMlp1Z1Q5bUZidDdlcnRpVk52bWJkOFdEQm5jV002VFZTUEFPUVFSRQ?oc=5"
  },
  {
-  "id": "ebb69a9d6481",
-  "src": "cover",
-  "cat": "sport",
-  "lang": "ar",
-  "title": "الهلال في مواجهة مهمة أمام حوريا",
-  "url": "https://www.cover-sd.com/39163.html",
-  "ts": 1795924522000,
-  "summary": "الهلال في مواجهة مهمة أمام حوريا &nbsp;&nbsp; cover-sd.com",
-  "gurl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBub3hJaFZzRWJyNmZJTDUxcWJIYlVjdlh1VElZUnlwcnQ3Zm53THl2QmJCRHc2S0dCWUc0M0JqLU1JXzVpLU5tdFVZNA?oc=5"
- },
- {
   "id": "590b36449ea2",
   "src": "sport-gnews",
   "cat": "sport",
@@ -784,30 +707,6 @@
   "summary": "موعد البث المباشر لمباراة الهلال السوداني ضد حوريا اليوم في دوري أبطال إفريقيا &nbsp;&nbsp; برس بي",
   "_tk": {},
   "gurl": "https://news.google.com/rss/articles/CBMioARBVV95cUxPTDQxMmhsSGhBSlhOdnVBLVh4dkptZEdjdUV0VElhOC03QVV5WGFOTlpwXzBEVklIM3BHZ001OUhzeTdZUWZ6QU1DTk05V2xKNWVyRXJJaWpBeHctaDhTamFET0VpVV9FOUloZEUyMkVSWG14MlVQSko3czlnVkE4Y25NckpkMmtrVHo5SllmQVFSXzRvYWNKSW9MbFFOT2djVHU0c0JKVzEtYTdoZGthbUhNZGhySmlLTHhWNUZac29wYUlaMTNMTURPeVFmdGt5X0ZxT0NoRVhuUXl0LXotcUZNUVlsZzB1Qkl6Wi0xcHVSSEtqaGZXV2JPeGE2QWd2ZVdpcFlNUlplX0ZQdmpRaW4wRlZrd0dySmNEQW1DU2ZBMmZXb2N4WEJzZ2J6eV9hN3F1RHNwTkNUbVkxVS12eHMyWHZpNnd4U3Y2SjYxSUhyQm5MakFuVmg0Vl9QRlZUbDI1TnVvZjZiVXNpQmplSmVUSUUxUWdzZE12ek9MVy05eTZ0QUJ6WXZRdS12LUxnQ19TTm5CZHZjSDY4bXZJRE0yUmRkY3lOUm9GOVNLUVlFbkhsUzVLZHFacjJiR1d4aVR4ZWQxUUhib182bVRlV3JkT2hiQmxBLU1VZjJJQVpYaXRHZlNjMGc0QmQ5QUxTMmhoY3h5UEtIeVNTc2ZEMmF5eENVYnduT3Bpd08ycjNxY0diaENvYXNoV09fWURW0gFeQVVfeXFMUFp1U1VacWM4Y3dZUVQ0QzNUZmNIZV9qLW5mUDlVVVFwLXJkdTJkZmdpcVNXa2hnbWxHMHJfdVlYNnREa00ySGNEeE1zRTN6VDBsa01kQjVEVlBabXN6dw?oc=5"
- },
- {
-  "id": "0a8a153b33cd",
-  "src": "sport-gnews",
-  "cat": "sport",
-  "lang": "ar",
-  "title": "شاهد الان البث المباشر لمباراة الهلال السوداني ضد حوريا اليوم في دوري أبطال إفريقيا",
-  "url": "https://arabic.pressbee.net/show11150665.html?title=%D8%B4%D8%A7%D9%87%D8%AF-%D8%A7%D9%84%D8%A7%D9%86-%D8%A7%D9%84%D8%A8%D8%AB-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D8%B6%D8%AF-%D8%AD%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-",
-  "ts": 1795936454000,
-  "summary": "شاهد الان البث المباشر لمباراة الهلال السوداني ضد حوريا اليوم في دوري أبطال إفريقيا &nbsp;&nbsp; برس بي",
-  "_tk": {},
-  "gurl": "https://news.google.com/rss/articles/CBMioARBVV95cUxPY2pBb1dfalk5bXRGaE5BNnA5VllIcXZVTGQ3Nks5c3BqT3VDOTdmeWZRZVZCaENJVUlXU0lLc1FKazVpNDZCSFN6MFJ6YnBvS0Jxa3dxWmpyOWwzcFZlMmtpcFhxVVU2ZG5FTldlR0VBLWpHbTN3bFFlQko3LTVPVHpoM1ZpdVl6cDl2b0J1elpJRXYwY2tUN1o3Wm5vdlFpRTBLYnJaMElsWmc2NEFLaU56eEg4Uml4WEFTUEJSbEZNUGoyeDZMVng4T3BxU0VSbE41SnNKMlNBbEVKYUc0MV9lSlA1b1ZJakZXNkRiVDBPalJEMlVhWXBET2RrMU5iMnltR204V0R2NF90QllEOFF0SmF3clZLd0xnd0gyaG44RnJJX2hlSlZWXzhaX2tuV1hnRUM5djBBWmZJYmVZdzEyX0hBUHFZYTZYS0hNY1lqMi10QmJxZnVZRkRteG12YXdlVXVhOC02ZVFlR1dUNXVqLUZjX3ZtT1ZwbUpKNWRmd3dibHhJYkRCb2E4ZVFMZG8waHJBeXhibnM3bWplUDFuLW5XMjJ5Q2RrRGJQbU1CUks4QVA2U1ZLZmhzaDgtT0p3U0VhQXJMQnYya3RNV2w2TUp0UjB4WTl0SDRPN3M4aVVmRGNtNS1FUUtWWFg3YTFkUUlnazFjR3pyTmJmWGlSVGRfaG1xVERUZVJpZEV5TG5FTW1iNEttcVlyU05P0gFeQVVfeXFMTzgwdWE4OGFqVUxHSjV3eUM2aTk4YUd2WFltUndNdFJBMzU1R0JMaUVVdlViWnJlVVo0TFNmMTNvZm5hR0FqN0NSS0gyWmRKOGExZ2k4dUNERDI5Q2JjZw?oc=5"
- },
- {
-  "id": "fe7961c14338",
-  "src": "sport-gnews",
-  "cat": "sport",
-  "lang": "ar",
-  "title": "مباراة الهلال السوداني ضد هورويا : اهداف المباراة مع تشكيلة الفريقين والنتائج : مباشر على Winwin",
-  "url": "https://www.winwin.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D8%B6%D8%AF-%D9%87%D9%88%D8%B1%D9%88%D9%8A%D8%A7-2026-11-29",
-  "ts": 1795935671000,
-  "summary": "مباراة الهلال السوداني ضد هورويا : اهداف المباراة مع تشكيلة الفريقين والنتائج : مباشر على Winwin &nbsp;&nbsp; winwin.com",
-  "_tk": {},
-  "gurl": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNSTJYdTJ4eVhiZVpTeWdMMUc4cEs2Zm9KUFBiVVlwX2FlYjU0VTFSR3VDandxNjdGRzlHdHA1RXo1NUxsbWlyaUFqaU1xLW10RkVSZHIyeDNBUFNjUXFaNVdwSWU1c2lDYWdFODZMc3RwMDMya2NkUW1Hc1RjV3Mzc0FFSWdGdmNCanpHOEJlRi1WeUhycm41akJ1ZTFsWnFlSHJsRWFOVlZQbkdVN1lCNnlsb2tXbnRkYUF6QXlGV2g5a2FlSl9NQmhhLXJfZkFySnJweTFyYkJBd2xWUzR5YTUySVlrYXl1cFV0MTFwVmNkdEdDakpBNFlJWnF3b2Jaa09tdnVwNnFkN0t0US1NQ0QtSmNfOXU3UW5fWVhuUkRSelJsSElJb3dNdXJ4a0d2bHVoLVpRNEphbUVIek45V000YlZBb3UtSWNpRGxXcUlpMHFad0o3VEhRMFRJUk1BYmc?oc=5"
  },
  {
   "id": "ee2fed11bf66",
@@ -1265,17 +1164,6 @@
   "ts": 1796019648000,
   "summary": "البرهان يهدد أربع دول.. تصعيد خطير يدوّل حرب السودان &nbsp;&nbsp; سكاي نيوز عربية",
   "gurl": "https://news.google.com/rss/articles/CBMisgNBVV95cUxOQk1oeWVwV3k1S2NQVEo1aEhPTUQ4Zy1EZUNmOUxPWHVXOElsTjhOcWY4MGw2Mk5EdjYzSkUyT2ZhSHYwbWxCNjZBZjcwYVBZZ1NfSi1pd1BLX3g5VkQ0VklvUTl0N3dlWWNPQmdaN2tPQ2FkcDRTWXl2a0FEYy1NNW9pQWMzSjM4ZF9EZ1ExVlZ1VWs2SmVNbnZZYktOa1VDSHEtUkdzN1FiLU1PaXNqeENUam9nQzItQVNNbG1iNVdrYVE1TjJ6SzBObDRncFUwaXNKOHJqd2dTUEdtVjFiRWY5UzJWZElJdzJpTWI0b3RjeXBLMk9hcS1LRlczaHdSTUZZaU1STHZQMUZGYlRqVnVKNml1cWZvUE14Mk1id0NoZlRXXzlEeEgweFJEYjhCYjcxdmFmWUxENm1YdzBWRG91OHBORWRwT29VMW5WcHJMSmJVdGdrM3RabU1OWE4zSV9ua2E3THo0d2FyNzN0aEt0WFZZZ1dZZ0JzZkllbTRiTkYzMWdlZk51a2lYald1UHFGU0JWZmlQcDV0VWtUSXFjZTBtaTZNOE1VUGR4S2RmQdIBtwNBVV95cUxNdmNnSS0yNi0yUmpyMmNITm8tazZfUU1saTBOQXIxOFpKU0E1V0tWeVlhb0hyQ19DdTFkMThjSEpUM2tYWnJsUEhNU2VWTHNPRDZHdXFRVDFENUtDLTN4RVJ0eVFmclVtaldTUkVfUmktXzRQOUFORXZBTE9MVkpVdHRob3hld3FPbGlhdUhEVmlkVlBTWDNTaTR2eHN1d1h1SDJ6VWR5Nktfbmc2ZnN0SFJ4aWwwY2JoT3RTOE9iZDFFNi1DbWkzbktNVlMzUDZENDFZV3hWRkNWNTBXQlh4NHZZOXk2T2JDcEhzQTItbHdmSUxDQllpWDdOVGxzZzl2cENMQTlXQlR5aXZZTjhXYnYzeDhNdm9TUW5FbGFWWnhvZTRNbVNxSTZnZmpTT3BsZHBuRm96NEtVOTNVQ1AyNEdlbnJIT24tQldnRk1HTDU4UkIzNXJRd2JJUmZZVjFva1UwVF9UbHI5eFhjY19aZjFsX0N0TG5LWGo4VGY3WVFBUmVUbFdPRHNkWjUyTXNzNjBZRG9Fdmd4b2xwX09oT2FOQVVtdlZwZkdfSGdVZHRBVTJ6eVRj?oc=5"
- },
- {
-  "id": "99f8c5c81d9f",
-  "src": "ahram",
-  "cat": "ar",
-  "lang": "ar",
-  "title": "البرهان يتوعد «الدعم السريع» وداعميه",
-  "url": "https://gate.ahram.org.eg/daily/News/1037093.aspx",
-  "ts": 1795923343000,
-  "summary": "البرهان يتوعد «الدعم السريع» وداعميه &nbsp;&nbsp; بوابة الأهرام",
-  "gurl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBodWh6OHVxMG9tWjVSalI5dzg0N0I0emJRTjFRdWZpZDYxVHFDYmdtNXB1QzNxbGhSX2FOSHEteHJOamQySWVlMXBOek9Sd2pFMHNoYkJHeVBpYkUwaGc?oc=5"
  },
  {
   "id": "bba343f8ba3d",
@@ -3117,17 +3005,6 @@
   "ts": 1796100187000,
   "summary": "الهلال يفتح ملف المغربي &nbsp;&nbsp; cover-sd.com",
   "gurl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBKSV9tS3RRSUdLeTFWQ0g3eEc3TjVQeDFldVFnUTd4aWhzT2JVaTVSWTgta0YzQVZzSWNhMTEwQ3Y2SERRa3Jlbi1lSQ?oc=5"
- },
- {
-  "id": "fd76b1ce96ce",
-  "src": "cover",
-  "cat": "sport",
-  "lang": "ar",
-  "title": "ثنائي الهلال يدخل تشكيلة الجولة الأولى لأبطال افريقيا",
-  "url": "https://www.cover-sd.com/39358.html",
-  "ts": 1795933306000,
-  "summary": "ثنائي الهلال يدخل تشكيلة الجولة الأولى لأبطال افريقيا &nbsp;&nbsp; cover-sd.com",
-  "gurl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ySWRHd194eFVFSUN3NERINnZGMWZuM0ZxTFkzSkpLLVpyZWNwem1LaEkyNFh0UXZtWGE5Z09Mck1RX3FrN3l1NGtGQQ?oc=5"
  },
  {
   "id": "7376d761373f",
@@ -4993,18 +4870,6 @@
   "ts": 1796010949000,
   "summary": "Al Merreikh storm TotalEnergies CAF Champions League group stage &nbsp;&nbsp; CECAFA FOOTBALL",
   "gurl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUElBWnZ4dGc0NEpfTF9sQzBkZTBQX0dXRXZBTkh4YlFudDVReGw0TnVuazFzdl9yb3pWQTVrUkRYR25oM0k4SEFvRzQ1QUhpRVl2eUd6OFZuNzZRbW5nSWw3ZWt5YlFfSWxQalRNTmdES3BKNVhvZkdmeHBsV2N0X3ZEQjIwelVrY3pGR3dMajF2a0tv?oc=5"
- },
- {
-  "id": "59df6c44bfee",
-  "src": "rwanda-league-en",
-  "cat": "sport",
-  "lang": "en",
-  "title": "Maghreb Fès vs Al Hilal Omdurman: match statistics and data",
-  "url": "https://betmines.com/matches/predictions-maghreb-fes-al-hilal-omdurman_19902781",
-  "ts": 1795939200000,
-  "summary": "Maghreb Fès vs Al Hilal Omdurman: match statistics and data &nbsp;&nbsp; BetMines",
-  "_tk": {},
-  "gurl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV1dqVmp4bHk1M19LSEl2OEJpbXBNSkItMmxWMjVYYnlLUlBIb0Nqc1lWVjBWZ3dCLUtzQlFMTXpYbVB4OW1MODRDaHFaeDM4bTNyWElvU3E5MDFyWERSNHZadExmb3JsVXhTVjhEakhzbVRUZmlTQllocmNjcDdNcEIxTE9uUQ?oc=5"
  },
  {
   "id": "4c08964d4545",
@@ -6978,7 +6843,8 @@
   "title": "UAE withdraws from Sudan Quad peace group as ceasefire efforts stall",
   "url": "http://www.africanews.com/2026/12/02/uae-withdraws-from-sudan-quad-peace-group-as-ceasefire-efforts-stall/",
   "ts": 1796290350000,
-  "summary": "The United Arab Emirates on Wednesday said it was exiting the \"Quad\" group of nations that have been working to end the Sudan conflict, as talks over a peaceful resolution stall."
+  "summary": "The United Arab Emirates on Wednesday said it was exiting the \"Quad\" group of nations that have been working to end the Sudan conflict, as talks over a peaceful resolution stall.",
+  "_tk": {}
  },
  {
   "id": "6b6ed990da51",
@@ -7089,17 +6955,6 @@
   "_tk": {}
  },
  {
-  "id": "9f275810db88",
-  "src": "reliefweb",
-  "cat": "en",
-  "lang": "en",
-  "title": "Sudan Country Director - Sudan",
-  "url": "https://reliefweb.int/job/4240491/sudan-country-director-sudan",
-  "ts": 1796035088000,
-  "summary": "Sudan Country Director - Sudan &nbsp;&nbsp; ReliefWeb",
-  "gurl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HWXJhNXk5SVlPU2ZGdVJXQzByY0oteXlVOU9SWUZLZzVLdGFXRFVpOVN6cGdERC0yeDZ1aGV5eFhLSTBaVHAzSkNHVjNDbWJYTFdraVZVQ3IwM3pIb2NIdGU5a2dwczZXOTBnaXE3Zw?oc=5"
- },
- {
   "id": "d4f5df8a3a0f",
   "src": "dabanga-ar",
   "cat": "ar",
@@ -7163,8 +7018,8 @@
   "url": "https://www.dabangasudan.org/ar/all-news/article/%D8%AD%D8%AF%D9%8A%D8%AB-%D8%A7%D9%84%D9%8A%D9%88%D9%85-3-12-2026",
   "ts": 1796304698000,
   "summary": "حديث اليوم | 3-12-2026 &nbsp;&nbsp; Dabanga Radio TV Online",
-  "_tk": {},
-  "gurl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQamVrYlJ2Y0tVcC1nTklLamxUQzZlRXg2dWVZRjFBbEo5cG8zZTR5cDJzZExZb0FibGIyOG41RHhGMFJwRVR6OVRnWHI5S1E0TFZNQ1hWVUVOX0tLd2hZQjAzQ0I2WE5STG1NUE9Mb1pfTzFfUklNc0k3amMyMWFXclB1bGlZVEJZX2hsVFhFeDlJNmNIdHdRbmpGd0ZPSlJ3dXMxTHpQZ3FSNVdRdDdQejVzMUw?oc=5"
+  "gurl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQamVrYlJ2Y0tVcC1nTklLamxUQzZlRXg2dWVZRjFBbEo5cG8zZTR5cDJzZExZb0FibGIyOG41RHhGMFJwRVR6OVRnWHI5S1E0TFZNQ1hWVUVOX0tLd2hZQjAzQ0I2WE5STG1NUE9Mb1pfTzFfUklNc0k3amMyMWFXclB1bGlZVEJZX2hsVFhFeDlJNmNIdHdRbmpGd0ZPSlJ3dXMxTHpQZ3FSNVdRdDdQejVzMUw?oc=5",
+  "_tk": {}
  },
  {
   "id": "12721d6a334e",
@@ -10577,7 +10432,8 @@
   "url": "https://www.youm7.com/story/2026/12/5/%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D9%81%D9%89-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-%D9%82%D8%A8%D9%84-%D9%84%D9%82%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8/7643536",
   "ts": 1796479200000,
   "summary": "ترتيب مجموعة بيراميدز فى دوري أبطال أفريقيا قبل لقاء المغرب الفاسي والهلال &nbsp;&nbsp; اليوم السابع",
-  "gurl": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxOSVRqNEU4U1VBa3NsYWpXektGV3FMd2FiVmNQa3dnX0ZTS2Y0NU5ZbWNTRzhHWkpUc0J6R1hVc2I0eFdWM0VDeGtNRXZkZGR0ci1BSFJncEZvcUR5N0RXc2wtamNDNmg2dWp3UnRlWDFIa2FJV0RHMmx5MFFIWjhtdWRiR0FyLXBTN0dyN0hVOVNLeVRCcUJLQnhDYkRWem5tcHRQcjZEUkRFdFluTWphdjE5MDVSSFZzTkU0RldjM2lzTjVlQ1R4eE4xeUlEVkhWZi0xcHl5SmVETG5hcHlETGtVdzN0aW84S1p6TnVyMVBLSUFjampIa0RBX016OWtWZ0VodUpEY05XR1NrNHZLWGdJVEZzb0tNZDNkY0U0QllFRUpVbXNYN1BvM00zRDRtSkIyeHdVQlVXN0F3SFpWbWg3VFFYSllWZldJY1R6SUQ3Tms5QmRJUGctWXJJQWQ4Wm5kLVQ5bnhPQnVfNEpSMG93S2NxRGwwVG9JX1pBNzB3MnkyR25KVEtxRFh0QWpHMzBXcjNOWmJlampsSmUxU2xUNVUwTlpZaDAtWXhUVVpmaUZIeHJmY0hlRmFMWGtkS1BCZGtIVlJ6UXJDU0EyWGZybGtiTFNkZG9Dcjg5U01QNFRmeUhXR0UzVWw3OVJTUGo4b3RR0gHwA0FVX3lxTE5mX3BlYjlyZ0pjQU5FeEczbFRPLTh6S1dyWnVPNmxMM19lNVpmSWg3c0xaTndpNU9rV2gybER3Z2IwbndvRkQtT3NBNHA3TVo3RmpWUGMtQnY3R1B3YmlObjExTHJibmNINDdiT2VVM2pKTHVlSWRWR0xfWGpsb0JpUWM1V1FrS1JXaGpkSlJMUTVDbXlhTGVYVHhXdE5mME1HZ2QyUGpKZVNPRkt5UFEzVVNUakctbmc4akJ3R0hoTEE0MFhFQkdJREtnTmwySWhVdHhTNko1S09HdjFfa3hQQTFkRFQ4UVZFWWY1eGJwWnVRdDdwUUNHcXZMRlU4b0lJUmRPWGNscVVjelhsVmlRX1c3TmFHTXdyWlpZUFpWdGhnY2ZKNmhvZGpFekJzYnBldl9wQmZkMjU3b1VtcGcxdzVOQ0Q3Y1Bza3ZNSnBVVmZfRFl0X2ZYTGdMUGJrY0NQV3U3WE1vb1pIeHdWSnV2VnU0ZGFnZHFZb2pldURVbFhFZWlJSmRvLS1pQzhNWUhwOGRWb3lHODhpZ2s4RVBsN29FaDFCOE1fT0Q5VTFCT1FIN05yeVpNb2RBQlUyUzI4YVVqUHVHVVk4WUZPU3JlRHRqcnNITUlTTzZhYVRHSkxnVlBseXRaaDVETVhoRFk?oc=5"
+  "gurl": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxOSVRqNEU4U1VBa3NsYWpXektGV3FMd2FiVmNQa3dnX0ZTS2Y0NU5ZbWNTRzhHWkpUc0J6R1hVc2I0eFdWM0VDeGtNRXZkZGR0ci1BSFJncEZvcUR5N0RXc2wtamNDNmg2dWp3UnRlWDFIa2FJV0RHMmx5MFFIWjhtdWRiR0FyLXBTN0dyN0hVOVNLeVRCcUJLQnhDYkRWem5tcHRQcjZEUkRFdFluTWphdjE5MDVSSFZzTkU0RldjM2lzTjVlQ1R4eE4xeUlEVkhWZi0xcHl5SmVETG5hcHlETGtVdzN0aW84S1p6TnVyMVBLSUFjampIa0RBX016OWtWZ0VodUpEY05XR1NrNHZLWGdJVEZzb0tNZDNkY0U0QllFRUpVbXNYN1BvM00zRDRtSkIyeHdVQlVXN0F3SFpWbWg3VFFYSllWZldJY1R6SUQ3Tms5QmRJUGctWXJJQWQ4Wm5kLVQ5bnhPQnVfNEpSMG93S2NxRGwwVG9JX1pBNzB3MnkyR25KVEtxRFh0QWpHMzBXcjNOWmJlampsSmUxU2xUNVUwTlpZaDAtWXhUVVpmaUZIeHJmY0hlRmFMWGtkS1BCZGtIVlJ6UXJDU0EyWGZybGtiTFNkZG9Dcjg5U01QNFRmeUhXR0UzVWw3OVJTUGo4b3RR0gHwA0FVX3lxTE5mX3BlYjlyZ0pjQU5FeEczbFRPLTh6S1dyWnVPNmxMM19lNVpmSWg3c0xaTndpNU9rV2gybER3Z2IwbndvRkQtT3NBNHA3TVo3RmpWUGMtQnY3R1B3YmlObjExTHJibmNINDdiT2VVM2pKTHVlSWRWR0xfWGpsb0JpUWM1V1FrS1JXaGpkSlJMUTVDbXlhTGVYVHhXdE5mME1HZ2QyUGpKZVNPRkt5UFEzVVNUakctbmc4akJ3R0hoTEE0MFhFQkdJREtnTmwySWhVdHhTNko1S09HdjFfa3hQQTFkRFQ4UVZFWWY1eGJwWnVRdDdwUUNHcXZMRlU4b0lJUmRPWGNscVVjelhsVmlRX1c3TmFHTXdyWlpZUFpWdGhnY2ZKNmhvZGpFekJzYnBldl9wQmZkMjU3b1VtcGcxdzVOQ0Q3Y1Bza3ZNSnBVVmZfRFl0X2ZYTGdMUGJrY0NQV3U3WE1vb1pIeHdWSnV2VnU0ZGFnZHFZb2pldURVbFhFZWlJSmRvLS1pQzhNWUhwOGRWb3lHODhpZ2s4RVBsN29FaDFCOE1fT0Q5VTFCT1FIN05yeVpNb2RBQlUyUzI4YVVqUHVHVVk4WUZPU3JlRHRqcnNITUlTTzZhYVRHSkxnVlBseXRaaDVETVhoRFk?oc=5",
+  "_tk": {}
  },
  {
   "id": "d412554ff294",
@@ -10790,8 +10646,7 @@
   "url": "https://darelhilal.com/News/3357598.aspx",
   "ts": 1796460353000,
   "summary": "مواعيد مباريات اليوم السبت في أبطال أفريقيا.. أبرزها الهلال والمغرب الفاسي &nbsp;&nbsp; بوابة دار الهلال",
-  "gurl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYUGZ3anExaUJ0c0U0Nng1M241X3lfUnpEUGlPQXhGWlhCek9VZHk0bVM5SE96c0ZmcmlEV0hlUldoOUl5NzBJY3B1RDk0dXRrcXc?oc=5",
-  "_tk": {}
+  "gurl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYUGZ3anExaUJ0c0U0Nng1M241X3lfUnpEUGlPQXhGWlhCek9VZHk0bVM5SE96c0ZmcmlEV0hlUldoOUl5NzBJY3B1RDk0dXRrcXc?oc=5"
  },
  {
   "id": "6f8b281d4459",
@@ -11226,7 +11081,8 @@
   "url": "https://www.filgoal.com/articles/543390/amp/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D9%8A%D8%B9%D9%88%D8%AF-%D8%A8%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%AB%D9%85%D9%8A%D9%86-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D9%81%D8%A7%D8%B3%D9%8A",
   "ts": 1796510940000,
   "summary": "مجموعة بيراميدز - الهلال السوداني يعود بتعادل ثمين أمام المغرب الفاسي &nbsp;&nbsp; FilGoal",
-  "gurl": "https://news.google.com/rss/articles/CBMiswRBVV95cUxPX1htcElHRFRDVlBxMVBVOWQ1TlhxVFZ6UGdkYXFrZzBVVEJrd0l6dkp3Ukt1OFh4bTFRYkdWakJKWXhhbjIzYUtYcjNEX1dWc0pSdW1QTzd0OUUxc29vM25pSkZSWTJIRWl2bU81TER1MzFHSTE1UUdIWGRyR3RDbWJZZEs3SXhwN01CelZDUkRBVTFRWGgzTVJtVEJuYjY3RVdTV3BCaFVfbzgyM3JIOEdCOHFEQnpBUWdTb2tiUElDb1dzSGhaalBUVFRWMmhWczhXeThkRXl4OUN6cjBiamZhejJzNWtXSlphdWM1dHlzZm5ZVTRueUs3bDJucXRTZnpBaFMwVF9pS2tDeEZpXzRvdjJTSHBkeEFoMHJkX1BHWEJNa3p0Q3poRVRGdEthOURLN3VrRExld29jckhlRTR1LWVrU2Fxd1M0Z1F1OVhfeVdDMjc4ZVBmVWFiSzZGZ01BdkZ1ZHcyV0FmVVY3Ti1SaVV2bGFKa01NVUFvX0Z2MlhwN3NoTmRaNVhRNm5LM1pxcEF4QkhNRnRSVEhZNDVpSWFvTmlEcGh2YS1iZ3Z0SjZseHpGZWZ5X1VyN3J1SGdjdHRKN1IwU3JLbEdERHRMcXZSWXlSRUU1VE1KcjBWVEdmaG5CZC1iTkdFN2tSMGotYnNNaTZDbkNpeEtXMnBJOEplZ1N5akZFYjRUaktEWkJuMk5lZDhJeUd1QUdRNi0xZkdUZERJS09TejdHWjlNa9IBswRBVV95cUxPX1htcElHRFRDVlBxMVBVOWQ1TlhxVFZ6UGdkYXFrZzBVVEJrd0l6dkp3Ukt1OFh4bTFRYkdWakJKWXhhbjIzYUtYcjNEX1dWc0pSdW1QTzd0OUUxc29vM25pSkZSWTJIRWl2bU81TER1MzFHSTE1UUdIWGRyR3RDbWJZZEs3SXhwN01CelZDUkRBVTFRWGgzTVJtVEJuYjY3RVdTV3BCaFVfbzgyM3JIOEdCOHFEQnpBUWdTb2tiUElDb1dzSGhaalBUVFRWMmhWczhXeThkRXl4OUN6cjBiamZhejJzNWtXSlphdWM1dHlzZm5ZVTRueUs3bDJucXRTZnpBaFMwVF9pS2tDeEZpXzRvdjJTSHBkeEFoMHJkX1BHWEJNa3p0Q3poRVRGdEthOURLN3VrRExld29jckhlRTR1LWVrU2Fxd1M0Z1F1OVhfeVdDMjc4ZVBmVWFiSzZGZ01BdkZ1ZHcyV0FmVVY3Ti1SaVV2bGFKa01NVUFvX0Z2MlhwN3NoTmRaNVhRNm5LM1pxcEF4QkhNRnRSVEhZNDVpSWFvTmlEcGh2YS1iZ3Z0SjZseHpGZWZ5X1VyN3J1SGdjdHRKN1IwU3JLbEdERHRMcXZSWXlSRUU1VE1KcjBWVEdmaG5CZC1iTkdFN2tSMGotYnNNaTZDbkNpeEtXMnBJOEplZ1N5akZFYjRUaktEWkJuMk5lZDhJeUd1QUdRNi0xZkdUZERJS09TejdHWjlNaw?oc=5"
+  "gurl": "https://news.google.com/rss/articles/CBMiswRBVV95cUxPX1htcElHRFRDVlBxMVBVOWQ1TlhxVFZ6UGdkYXFrZzBVVEJrd0l6dkp3Ukt1OFh4bTFRYkdWakJKWXhhbjIzYUtYcjNEX1dWc0pSdW1QTzd0OUUxc29vM25pSkZSWTJIRWl2bU81TER1MzFHSTE1UUdIWGRyR3RDbWJZZEs3SXhwN01CelZDUkRBVTFRWGgzTVJtVEJuYjY3RVdTV3BCaFVfbzgyM3JIOEdCOHFEQnpBUWdTb2tiUElDb1dzSGhaalBUVFRWMmhWczhXeThkRXl4OUN6cjBiamZhejJzNWtXSlphdWM1dHlzZm5ZVTRueUs3bDJucXRTZnpBaFMwVF9pS2tDeEZpXzRvdjJTSHBkeEFoMHJkX1BHWEJNa3p0Q3poRVRGdEthOURLN3VrRExld29jckhlRTR1LWVrU2Fxd1M0Z1F1OVhfeVdDMjc4ZVBmVWFiSzZGZ01BdkZ1ZHcyV0FmVVY3Ti1SaVV2bGFKa01NVUFvX0Z2MlhwN3NoTmRaNVhRNm5LM1pxcEF4QkhNRnRSVEhZNDVpSWFvTmlEcGh2YS1iZ3Z0SjZseHpGZWZ5X1VyN3J1SGdjdHRKN1IwU3JLbEdERHRMcXZSWXlSRUU1VE1KcjBWVEdmaG5CZC1iTkdFN2tSMGotYnNNaTZDbkNpeEtXMnBJOEplZ1N5akZFYjRUaktEWkJuMk5lZDhJeUd1QUdRNi0xZkdUZERJS09TejdHWjlNa9IBswRBVV95cUxPX1htcElHRFRDVlBxMVBVOWQ1TlhxVFZ6UGdkYXFrZzBVVEJrd0l6dkp3Ukt1OFh4bTFRYkdWakJKWXhhbjIzYUtYcjNEX1dWc0pSdW1QTzd0OUUxc29vM25pSkZSWTJIRWl2bU81TER1MzFHSTE1UUdIWGRyR3RDbWJZZEs3SXhwN01CelZDUkRBVTFRWGgzTVJtVEJuYjY3RVdTV3BCaFVfbzgyM3JIOEdCOHFEQnpBUWdTb2tiUElDb1dzSGhaalBUVFRWMmhWczhXeThkRXl4OUN6cjBiamZhejJzNWtXSlphdWM1dHlzZm5ZVTRueUs3bDJucXRTZnpBaFMwVF9pS2tDeEZpXzRvdjJTSHBkeEFoMHJkX1BHWEJNa3p0Q3poRVRGdEthOURLN3VrRExld29jckhlRTR1LWVrU2Fxd1M0Z1F1OVhfeVdDMjc4ZVBmVWFiSzZGZ01BdkZ1ZHcyV0FmVVY3Ti1SaVV2bGFKa01NVUFvX0Z2MlhwN3NoTmRaNVhRNm5LM1pxcEF4QkhNRnRSVEhZNDVpSWFvTmlEcGh2YS1iZ3Z0SjZseHpGZWZ5X1VyN3J1SGdjdHRKN1IwU3JLbEdERHRMcXZSWXlSRUU1VE1KcjBWVEdmaG5CZC1iTkdFN2tSMGotYnNNaTZDbkNpeEtXMnBJOEplZ1N5akZFYjRUaktEWkJuMk5lZDhJeUd1QUdRNi0xZkdUZERJS09TejdHWjlNaw?oc=5",
+  "_tk": {}
  },
  {
   "id": "f1fa2e83c2ee",
@@ -11237,7 +11093,8 @@
   "url": "https://24saa.com/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D9%81%D8%A7%D8%B3%D9%8A-%D9%8A%D9%83%D8%AA%D9%81%D9%8A-%D8%A8%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%87/",
   "ts": 1796507222000,
   "summary": "المغرب الفاسي يتعثر بميدانه أمام الهلال السوداني في دوري الأبطال &nbsp;&nbsp; 24saa.com",
-  "gurl": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPT0F1NEdUVEFiWFREZlI4S1JMYTJxOEdITXMxenFBMm95SndXUTlPU1RpNmVwTVhKRW5KWWZlb0lwUHNWQ005VzNUR1BXSHNYUjdhamVIX3NrMmNiem1YQnluM0RSZXNXek4wSldQTVhUVm02Nm11VkdXd09pUmpnMGxRaGlsMlI4MWp5M0ZUOUdaOThmZ1ZvMm4xSER1b2tMSnJUaVdBSmQ4UEFJVlpwbzdzc00wbkZaR2NtTFlRT29udGZNOUJ0TXJINHMzaXlERlNYOElSb2dleEsxd1NQTkZ3Wk54Q3BIWFJ5U1JwVVBwb3lIRXFyekVPSW1CX0V5bmVNUExBc3Y5ZHp6SHFOVGx3bDhDOTJoOUd6WlRmOXd4Sy1HNGNVbEw3TEtFZVNGb3dOOVJ6UExpa2U2?oc=5"
+  "gurl": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPT0F1NEdUVEFiWFREZlI4S1JMYTJxOEdITXMxenFBMm95SndXUTlPU1RpNmVwTVhKRW5KWWZlb0lwUHNWQ005VzNUR1BXSHNYUjdhamVIX3NrMmNiem1YQnluM0RSZXNXek4wSldQTVhUVm02Nm11VkdXd09pUmpnMGxRaGlsMlI4MWp5M0ZUOUdaOThmZ1ZvMm4xSER1b2tMSnJUaVdBSmQ4UEFJVlpwbzdzc00wbkZaR2NtTFlRT29udGZNOUJ0TXJINHMzaXlERlNYOElSb2dleEsxd1NQTkZ3Wk54Q3BIWFJ5U1JwVVBwb3lIRXFyekVPSW1CX0V5bmVNUExBc3Y5ZHp6SHFOVGx3bDhDOTJoOUd6WlRmOXd4Sy1HNGNVbEw3TEtFZVNGb3dOOVJ6UExpa2U2?oc=5",
+  "_tk": {}
  },
  {
   "id": "ca467df26b30",
@@ -11403,7 +11260,8 @@
   "url": "https://www.almountakhab.com/node/13233724",
   "ts": 1796505207000,
   "summary": "\"نمور فاس\" اكتفوا بنقطة في العصبة أمام الهلال السوداني &nbsp;&nbsp; جريدة المنتخب",
-  "gurl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JR1hCend2eGFvRWltY3V3MTVHR29SMkFwR01ram9iYVJVakFhdGcwQXJxaUJ6MHF2ZEVrendGbEt3Z1Z3NHI4NnlWdHRXaXFSRXFUUA?oc=5"
+  "gurl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JR1hCend2eGFvRWltY3V3MTVHR29SMkFwR01ram9iYVJVakFhdGcwQXJxaUJ6MHF2ZEVrendGbEt3Z1Z3NHI4NnlWdHRXaXFSRXFUUA?oc=5",
+  "_tk": {}
  },
  {
   "id": "456c2d6a25cb",
@@ -11533,7 +11391,8 @@
   "url": "https://fr.besoccer.com/match/maghreb-fes/al-hilal-omdurman/2027262554/compos",
   "ts": 1796494261000,
   "summary": "Maghreb Fès vs Al-Hilal Omdurman compositions - Ligue des Champions CAF 2026/27 &nbsp;&nbsp; BeSoccer Livescore",
-  "gurl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQlJHNkNCbXNtWjZBSHpiYUdoRExrT3VoVTJhajR5SFVhLTYweXUxWm5idTJxX3liOWhRWk1yQXJjUnNoVXFOM1NPUklvZ0puWnhQeUZOMFh4Uko5S2wxOU53aWx4YjgyR3VPLW9ZbzdtRVRjZ0tHNnU1N3Y4Q2N2cDQ0cw?oc=5"
+  "gurl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQlJHNkNCbXNtWjZBSHpiYUdoRExrT3VoVTJhajR5SFVhLTYweXUxWm5idTJxX3liOWhRWk1yQXJjUnNoVXFOM1NPUklvZ0puWnhQeUZOMFh4Uko5S2wxOU53aWx4YjgyR3VPLW9ZbzdtRVRjZ0tHNnU1N3Y4Q2N2cDQ0cw?oc=5",
+  "_tk": {}
  },
  {
   "id": "77eb5c129d06",
@@ -11568,8 +11427,7 @@
   "url": "https://www.cafonline.com/caf-champions-league/news/mas-fes-and-al-hilal-share-points-in-totalenergies-caf-champions-league-four-goal-thriller/",
   "ts": 1796505441000,
   "summary": "MAS Fes and Al Hilal share points in TotalEnergies CAF Champions League four-goal thriller &nbsp;&nbsp; CAFOnline.com",
-  "gurl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVXQ3RlNxR3pndGpmWno5SFVScXAtLW5SV2o0R0ZfX09iUWUwdTVIRU45c0NZQlBsS2piZWZURUdnOFJnVmJWWlkzYTBRY1F4Rk1VcDV0QVFIOWlTdnBsbnZEaHlvSmhXODZFeWxnaldkaUtRdTR6OTFFaENzWmZBVXl1VWFyU1psZGFlaVN1TjAwYVFEUXlPVjAzdDNHbGxzcUttSTg5YTdXeG93TXJFNlh0bnMtNGxxUUhDWUZnaVJqcmt6aFo4NWYzVXBtczZrS0g0Y3k4M1dHVFE?oc=5",
-  "_tk": {}
+  "gurl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVXQ3RlNxR3pndGpmWno5SFVScXAtLW5SV2o0R0ZfX09iUWUwdTVIRU45c0NZQlBsS2piZWZURUdnOFJnVmJWWlkzYTBRY1F4Rk1VcDV0QVFIOWlTdnBsbnZEaHlvSmhXODZFeWxnaldkaUtRdTR6OTFFaENzWmZBVXl1VWFyU1psZGFlaVN1TjAwYVFEUXlPVjAzdDNHbGxzcUttSTg5YTdXeG93TXJFNlh0bnMtNGxxUUhDWUZnaVJqcmt6aFo4NWYzVXBtczZrS0g0Y3k4M1dHVFE?oc=5"
  },
  {
   "id": "d5b9d9c1abe0",
@@ -11580,7 +11438,8 @@
   "url": "https://www.elbotola.com/en/article/2026-12-05-21-08-924.html",
   "ts": 1796504400000,
   "summary": "Champions League: MAS Fes held to a draw by Sudan's Al Hilal in the second matchday of the group stage (2-2) &nbsp;&nbsp; Elbotola",
-  "gurl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XWVRMbHM1ZTBIRkJNSThvWUV3YzFRb2M1VW12RjVkTVQ1ZmFPTnpYZ2lXNVZublREbnZpYU1BV2N3cU00dzFzc3ppRkhxRE1MQ0RhWWVzMHhiVGhyRms1X1ZpN08tT1FYT2gyajNR?oc=5"
+  "gurl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XWVRMbHM1ZTBIRkJNSThvWUV3YzFRb2M1VW12RjVkTVQ1ZmFPTnpYZ2lXNVZublREbnZpYU1BV2N3cU00dzFzc3ppRkhxRE1MQ0RhWWVzMHhiVGhyRms1X1ZpN08tT1FYT2gyajNR?oc=5",
+  "_tk": {}
  },
  {
   "id": "b1adeea3dd79",
@@ -11683,6 +11542,357 @@
   "url": "https://m.dongqiudi.com/en/news/345769",
   "ts": 1796506320000,
   "summary": "Ivan Nana scores twice as Al Hilal hold MAS Fès to 2-2 in CAF Champions League &nbsp;&nbsp; 懂球帝",
-  "gurl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EUkw1OVBoOUdWVVpHeExFaGt1aW9WR2xrUzE2Q21wN1JtTHVka3Axb0V0aGdralg4YldHa0RVWDhTMjdha0ZfS2tQNkExRUU?oc=5"
+  "gurl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EUkw1OVBoOUdWVVpHeExFaGt1aW9WR2xrUzE2Q21wN1JtTHVka3Axb0V0aGdralg4YldHa0RVWDhTMjdha0ZfS2tQNkExRUU?oc=5",
+  "_tk": {}
+ },
+ {
+  "id": "3ad69a31182c",
+  "src": "swm",
+  "cat": "en",
+  "lang": "ar",
+  "title": "نزوح الآلاف وتفاقم الاحتياجات الإنسانية في ولاية النيل الأزرق جراء تصاعد القتال",
+  "url": "https://sudanwarmonitor.com/p/1ff",
+  "ts": 1796531882000,
+  "summary": "نزوح الآلاف وتفاقم الاحتياجات الإنسانية في ولاية النيل الأزرق جراء تصاعد القتال"
+ },
+ {
+  "id": "5a337d8f6c69",
+  "src": "africanews",
+  "cat": "en",
+  "lang": "en",
+  "title": "UAE withdraws from Sudan Quad peace group as ceasefire efforts stall",
+  "url": "https://www.africanews.com/amp/2026/12/02/uae-withdraws-from-sudan-quad-peace-group-as-ceasefire-efforts-stall/",
+  "ts": 1796290711000,
+  "summary": "UAE withdraws from Sudan Quad peace group as ceasefire efforts stall &nbsp;&nbsp; Africanews",
+  "gurl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdWhhQ1BqVjNZR2hXMkZpVHpvUWJ2WHQ1OGVGLVVQc1dFU3UzVU1UT2hpWkU1LU5CV3kyLWIyU0NEM0s2NmFzcGVXcURJaURveWNTbUZFX0hyTTVKZjVsaUN6NlNGdUhHdXdRNERobXBCNXY4eWFZMHlTb2laMkhyaTVJOF9nNVFCUmtZSVZBSndTbmRWUkhlYXFzT0FMYTEtSy1jZ1VmYjZoa0tPVkt0NtIBsAFBVV95cUxQdWhhQ1BqVjNZR2hXMkZpVHpvUWJ2WHQ1OGVGLVVQc1dFU3UzVU1UT2hpWkU1LU5CV3kyLWIyU0NEM0s2NmFzcGVXcURJaURveWNTbUZFX0hyTTVKZjVsaUN6NlNGdUhHdXdRNERobXBCNXY4eWFZMHlTb2laMkhyaTVJOF9nNVFCUmtZSVZBSndTbmRWUkhlYXFzT0FMYTEtSy1jZ1VmYjZoa0tPVkt0Ng?oc=5"
+ },
+ {
+  "id": "d3db9fff674a",
+  "src": "reliefweb",
+  "cat": "en",
+  "lang": "en",
+  "title": "Statement by the United Nations Resident and Humanitarian Coordinator in Sudan, Denise Brown",
+  "url": "https://reliefweb.int/report/sudan/statement-united-nations-resident-and-humanitarian-coordinator-sudan-denise-brown",
+  "ts": 1796279010000,
+  "summary": "Statement by the United Nations Resident and Humanitarian Coordinator in Sudan, Denise Brown &nbsp;&nbsp; ReliefWeb",
+  "gurl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZmlic3BqamlLOUo5NllTUUp4SlNiWUwyRWdveDN3cUVqRTBua29oTVM5T25XRmZqdUx4V0RKQloxRElRQnR2TGViejl0VV9iMWE5QmpNd1p5OTNvNkxmR2VrQ1dFYk5SRXU0ZG9wWUoxZm9CbFBZVlNKTXVQb2ZtelJia2lIeFNrVVk5UmJmaVZwc3p4LXFHenVyMHplVDVUeGd0al82UzVzdGZGUTV3eklKQjN4SFE?oc=5"
+ },
+ {
+  "id": "fe027a251a8b",
+  "src": "dabanga-ar",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "القوات المسلحة تعلن تدمير طائرة شحن تحمل إمداداً عسكرياً في مطار نيالا",
+  "url": "https://www.dabangasudan.org/ar/all-news/article/%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%AD%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%AA%D8%AF%D9%85%D9%8A%D8%B1-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D8%B4%D8%AD%D9%86-%D8%AA%D8%AD",
+  "ts": 1796535317000,
+  "summary": "القوات المسلحة تعلن تدمير طائرة شحن تحمل إمداداً عسكرياً في مطار نيالا &nbsp;&nbsp; Dabanga Radio TV Online",
+  "gurl": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPelc5YnM3M2Vnamh1Vk1aS0Y1NHphTHRFdzZNQWNONmtfYWVidjZBZnliZnRDRmVWUkhpRDhiMExDMEdZQmYwUURYRElwdzdEZTBZNWp5QVdTbWVLNzNyOTRVeGw5Yml3M083YjFEbnFGOTJENjZCX1hhaHpJNmlsM1MxMm9YUlpnNU10ZGVtWURzVGJHcE9MZWxneGNBa2lCQWZUZDBValNhTXJsMmoyUF9OQ2puVEw4aGJvMVFGNzFqaU1JbG9iSGVjd1hSTE0za0tmWUFuNW1NaXBYbVNMYmZGU1JFTW1TcHgzaEFPdmM5RjUtZjJJTXVMRVBmc3hpTXhFZUtwTlhiN3B1U1pnTV9jaU1YUU14aUFWUXl2N29FRVpjejduZEpEY2MxZTBxc0RYNDJkUGUwXzNUUVdUTElCYXBiVnJvMTktSHNJTENUUnh2YmFnZ1pKZ0Fyeml0cy1FYUp3?oc=5"
+ },
+ {
+  "id": "2cc00c399c7a",
+  "src": "dabanga-ar",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "القوات المسلحة تعلن تدمير طائرة شحن تحمل إمداداً عسكرياً في مطار نيالا",
+  "url": "https://www.dabangasudan.org/ar/all-news/article/%d8%a7%d9%84%d9%82%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%b3%d9%84%d8%ad%d8%a9-%d8%aa%d8%b9%d9%84%d9%86-%d8%aa%d8%af%d9%85%d9%8a%d8%b1-%d8%b7%d8%a7%d8%a6%d8%b1%d8%a9-%d8%b4%d8%ad%d9%86-%d8%aa%d8%ad",
+  "ts": 1796535240000,
+  "summary": "نيالا – 6 ديسمبر 2026 – راديو دبنقا أعلنت القوات المسلحة أنها تمكنت، فجر الأحد،... The post القوات المسلحة تعلن تدمير طائرة شحن تحمل إمداداً عسكرياً في مطار نيالا appeared first on Dabanga Radio TV Online .",
+  "_tk": {}
+ },
+ {
+  "id": "2db48f15c2ae",
+  "src": "st-ar",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "الجيش السوداني يعلن تدمير طائرة شحن بمطار نيالا",
+  "url": "https://sudantribune.net/article/322034",
+  "ts": 1796538464000,
+  "summary": "نيالا، 6 ديسمبر 2026 – أعلن الجيش السوداني، الأحد، تدمير طائرة شحن في مطار مدينة نيالا بولاية وسط دارفور. وتُعد مدينة نيالا، التي تسيطر عليها قوات الدعم السريع منذ أكتوبر 2023، مركزاً رئيسياً في تجميع وتدريب المقاتلين وتخزين الأسلحة، كما اتخذتها حكومة تأسيس مقراً إدارياً لها. وقال المتحدث باسم الجيش في بيان إن القوات المسلحة تمكنت فجر اليوم من تدمير طائرة شحن بمطار نيالا. ونشرت الصفحات الرسمية للج"
+ },
+ {
+  "id": "a3fcd57419f6",
+  "src": "taghyeer",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "غوتيريش: 19 مليون سوداني يواجهون الجوع وأكثر من 10 دول تدعم الحرب",
+  "url": "https://www.altaghyeer.info/ar/2026/12/04/%D8%BA%D9%88%D8%AA%D9%8A%D8%B1%D9%8A%D8%B4-19-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D9%8A%D9%88%D8%A7%D8%AC%D9%87%D9%88%D9%86-%D8%A7%D9%84%D8%AC%D9%88%D8%B9-%D9%88/",
+  "ts": 1796338605000,
+  "summary": "غوتيريش: 19 مليون سوداني يواجهون الجوع وأكثر من 10 دول تدعم الحرب &nbsp;&nbsp; صحيفة التغيير السودانية",
+  "gurl": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxONWpfOGhKYjdCQTYtdmFOX2xBVmYwZFRCT1BDTDFZbmdqeEhnVm8zX0daOXgwdXM4OXlIeGg5VEszbUZpZTB6Z3NkTTZuNXQyVnJNTVpyX0lwSkxRbDlxQnMwT1ZpdThOSGZNUW1GdWYxbmVpR2pNQ0I1WEpTNXdSckdJR282cW9Dc291ZVREUTBvajY5aE15WGJsMTNlcnFUM0ptb0xWbFl2ZmZGd3NTYzV3eU9EVVpSZjZ3S2dnMEMzT21hd1RxM0JqOGJZekM4b2VSOGpuQ21Sa0lYTU8yVDRTcWdiS0J1WUx0SlJmeU5OeUJFeWIyVmxjdkItTEQtREZ4Sl9VVVVJOW9pRDFUQWhRcU9OaURMZUFTZTdweTUxUlo2ZEZhTDZPWmtCMk9kUG5kbGt4NjI1QUxTM0UwR0haZlRmTW9LT2xQZC0yRjdmczZPc1VQRA?oc=5"
+ },
+ {
+  "id": "90d78cfd65a8",
+  "src": "tayar",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "الجيش الأبيض.. من يقف بجانب من وقفوا مع الجميع؟",
+  "url": "https://al-tayar.net/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6-%D9%85%D9%86-%D9%8A%D9%82%D9%81-%D8%A8%D8%AC%D8%A7%D9%86%D8%A8-%D9%85%D9%86-%D9%88%D9%82%D9%81%D9%88%D8%A7-%D9%85%D8%B9-%D8%A7/",
+  "ts": 1796540080000,
+  "summary": "الجيش الأبيض.. من يقف بجانب من وقفوا مع الجميع؟ &nbsp;&nbsp; صحيفة التيار",
+  "gurl": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPdGQ2S256ZjVYcHNOVFZRZTBNN1RBNm9VcG1UWF9EUWVsa19EdGZzNjNza2ZMbUlmQmRMT0FzNVlKZ2JvdDFzUlZ5VVZ1T1NHUkx3RTBQV2l3TjFaNnZGSDhORG1tckpRb1pEOG9sUkp5Q3dJN1U0WWZ0Y3R2OVZiek9DaDJzTXdvOGlKaHNaY0ljamVxOFR4c1hfdlgyQ0lPd0FxaHJHOGIzMEZMWXFBRTlRajJpY2RVbWtRNFY4aUhicjAzRjBDWHpNejNYSTRnclVsQ2tnTlZkV29HM1NZcnZHMUd2RjQyMkdzdHdXRS1FVXZ6OTd3TFE0UnN5UUI2dXM2bzBWNjNOUDczLUhNdHRXV0w5QnpwZGdKbV9vQkVvbUtKemF4ZDlzQzhYdDFwWkVQQ0pQLVBRSExt?oc=5"
+ },
+ {
+  "id": "d63c7aa67d23",
+  "src": "tayar",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "الصحفية مشاعر تكونا.. وصراع السرطان",
+  "url": "https://al-tayar.net/%D8%A7%D9%84%D8%B5%D8%AD%D9%81%D9%8A%D8%A9-%D9%85%D8%B4%D8%A7%D8%B9%D8%B1-%D8%AA%D9%83%D9%88%D9%86%D8%A7-%D9%88%D8%B5%D8%B1%D8%A7%D8%B9-%D8%A7%D9%84%D8%B3%D8%B1%D8%B7%D8%A7%D9%86/",
+  "ts": 1796539355000,
+  "summary": "الصحفية مشاعر تكونا.. وصراع السرطان &nbsp;&nbsp; صحيفة التيار",
+  "gurl": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNNWJhdEV5ME5mVjhkMllYaC1LbDdpMWxfYzh0M1Z3aGU5d19yMlF5NnBDbnhfTURTYW9TLU44b1J1c3poMEFxRTNxcTdqdlpLYXMtTm52cEN0S2RWNDNWeXJoRWpxclNEaEd1ajVMUWRBQnBQN3o0Rmp4SU10T3ZLZVozb1YwTEpKWklJZ2x4cVJJMUFJYkwyZ0MxWUFvQkJOOWstNHJFX1NNWnE5Y0o4VF9HeFI1LVE2Rjd3MWxpd0gtbFo1dng0bXppUk85VmItRUVyZE5tVGh3WEV5Um9MT1NkYXNtVEduc3BzdkpHcTd6VW5aRnhEYTljb21yc2o0Mk5xa3hPZkNzN0ZEalp1ZGNwZ2hHc3BWdUQ5eHJyZG1mY3B4TU5R?oc=5"
+ },
+ {
+  "id": "f7a2a8ee797b",
+  "src": "tayar",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "مزمل أبو القاسم: الجيش السوداني يدمر طائرة شحن في مطار نيالا",
+  "url": "https://al-tayar.net/%D9%85%D8%B2%D9%85%D9%84-%D8%A3%D8%A8%D9%88-%D8%A7%D9%84%D9%82%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D9%8A%D8%AF%D9%85%D8%B1-%D8%B7%D8%A7/",
+  "ts": 1796525588000,
+  "summary": "مزمل أبو القاسم: الجيش السوداني يدمر طائرة شحن في مطار نيالا &nbsp;&nbsp; صحيفة التيار",
+  "gurl": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNNmF1a3lnNU5QV2tvQ3NTZXM3VUVSRU5ySXlwZXBDT2NtRkcyNjJLT3ZFZmNYc1FRbHJNY1J1bzFHNzMxZDZ5WWN2eUFjVG9DdUhZZVJHUV9hLVRkWHJUVm1mQkhXSk1ENHpLeTRNRTd2eWFLMnFWcHdtTUo3SmZoR3JyZVdjYUx0ckhsQzZiUDB2VkwwT2xubFF4ejBGeWdEejE4RlBBcDk3b3VwZlhrRkl5SEpQbFZuSkRObEFjMmF0ckVyb2llMkFaMDByMEZuZEljZ1NvQ1EtVlVFUzZtY19HM00wRGZ3dmRGVkNGRXItZVNYTnVFb1YwdDRrRjZ1RGFJR0cwMkFFVUstYm9kRUlfVHdvbDV1ZWs0aXhDUl9rUTlwUi1qZVhHMnQ2U1BfREoxeS1pQllyWTdYN2FfNGtB?oc=5"
+ },
+ {
+  "id": "4e09a7c3f7de",
+  "src": "arabiya",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "الجيش السوداني: تدمير طائرة شحن في مطار نيالا جنوب دارفور",
+  "url": "https://www.alarabiya.net/arab-and-world/2026/12/06/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D8%AA%D8%AF%D9%85%D9%8A%D8%B1-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D8%B4%D8%AD%D9%86-%D9%81%D9%8A-%D9%85%D8%B7%D8%A7%D8%B1-%D9%86%D9%8A%D8%A7%D9%84%D8%A7-%D8%AC%D9%86%D9%88%D8%A8-%D8%AF%D8%A7%D8%B1%D9%81%D9%88%D8%B1",
+  "ts": 1796540280000,
+  "summary": "الجيش السوداني: تدمير طائرة شحن في مطار نيالا جنوب دارفور &nbsp;&nbsp; العربية",
+  "gurl": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxQb1BTd3RkTW9sektnaTZhSmtxdmF6MjJSdzYzQzFLNnBGdGJZVzRRRkYydndDbHlEc2JYZlFPWVJBbDdOcE1fek5wbWtOYWZWbEtKNEtYY05fQzk3U0c4bU93WEFjaHdtdWY0WUJTeU56cDNUUkNmY0tGWE9rRFZERkpBdmtJSm8zamRqa29RSFg3MC1ERW12akhMdTE3a2hVLVRmSTNsenpxbXFnZGt0R3JieXhYUzBJekJwbTV2dGdVWHoxTzJzQ3JxOVhiMGd1SjRUTU1YSmRtRWNrbDFSOE1vOWtmOEQ2SDZwNWN3aXVmVndHUlA4SWdQMnM5b19iZ0FveE5vMUFlalV2d2FFRndwTTlEeExPQ3N4MW1fNFhTd0IwenIyZTF4WXpiSDRPdUVUZ09yU1lmaUZLZlhNVzYzOElFMFRPU3NFQXRxWXktYXdtZThYOWNFNVM3akVKbkJkcmVNblJYdDZZcFdDamVIcm5NT3Fla3o0T2dPS2hzQnhqS1h5YmJtNHZob0l5NTJrdTNKbXpaRFpSYzBvVm84dE15bC01RjJzQU1IZk1OcXZsYkdnUHZLcDVhSlowNGZfc0pCaFlGQXZfbEJQRm9ENkM4cGxzVkdBcDhYRnZLNlZDS3fSAesDQVVfeXFMTjZaWTlqd3B5NnYwWTJsaVdkMHJrVUNGTng3YWtGaTFwY1Zxb3lXelkzUmJ0M3l4SFJ5ajUzT0gxb2Q4UjZ0a1hoc0dCSlExVzd1WHpjV2hIemY3ajlFMGVMOXZPQzFZZXFvTjFHYUNZdlByR2I3TWlHanNkUHVHa3VPUXdqNEhNSzBZZkM1dWhWUXRHN0Q4VDlKc1M0eERQenI0SHEtY01jNmVrMGlwaU1MZ1U2eXVMSmFYM1g3V2FxWG1TSWxpSU9UeWs0bWVnYXVDNUJGOXl1VFRnZjdKVjhUNlVfMHc3bTRqSlBXaHJlWWRjbDI1dmhyVy14NG1XRHhiaTA1c1NKcnk4YXNHanE3NGpmTVhXdno1a3pVaEdRVU5uMFlDNUtucl9acW94a1p5RnhVT2NUeWRvUktaUFhFNDJ5X3U2dnVHSy1FYWFoTEIybkVJSTQ3SXVVeHd0Q3RyVWtSeXFfalQtQVh0ZWQ3ZDdydEE5NWNCWEFvRWd0RTRGbFE1TV9CTGx2dmRKUE05LUtZaUVmbll4REw2c0hmOWZHWWlCaUZ3Tzh2MnhhQmFnakdFSVBFdGRoaWdVcFE0VjZMSVdjVDA4NUtEYjdfT3J1NDBHMThTOXAtU2xzRVFMNnZUYzhQcnM?oc=5"
+ },
+ {
+  "id": "cd636396a590",
+  "src": "skyar",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "مجزرة جديدة.. مسيّرات الجيش السوداني تقتل 35 مدنياً",
+  "url": "https://www.skynewsarabia.com/world/1909284-%D9%85%D8%AC%D8%B2%D8%B1%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%85%D8%B3%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D8%AA%D9%82%D8%AA%D9%84-35-%D9%85%D8%AF%D9%86%D9%8A%D8%A7",
+  "ts": 1796539962000,
+  "summary": "مجزرة جديدة.. مسيّرات الجيش السوداني تقتل 35 مدنياً &nbsp;&nbsp; سكاي نيوز عربية",
+  "gurl": "https://news.google.com/rss/articles/CBMikwNBVV95cUxNUG10MlN2dlQyZFl6RlNyZmt6UDBxV3E1UUl5QkZvYXZaYlVwMW90MWZscTFGQXdwTjRXakRkVlY0STdiZUNRQmdoWWFWUmRQM3I2cjJnOEFZNG1uNkdfczlhMHEyNUJXS3lSNG44RGUyZi11czItWDhxS0ItTXo2N2FDdGI3WWRwQ0J5bEhuM01fUDZDZWM2eUZYQjlYZ2RjMzhOUHBSaDhwck5XenFmZ0J5SUFPcGhxajRMTFNYcEl1QjFzczAzcmh6bVd4eENiVldkb0VhWGxKbWNmQWZDclJ5VFd0U0tlR2VOeWxxNTNqX3ZTS3psbXJvYktERzNIQlc3bFRJNHQzRS1vaDRJeUR1Y2ZYU21iZ21ZeDhrZFAyaDhubl9EblNWaXo2S1lRZFA5OWJxNjZIOEhuamlpS005M0FUUjJxaHpWQW8tWmtpNXFIYnNMTUtpVUt1T1pBSEtuTENnbTZMR2FpcVpKX2ZhdnAxY214dFlKVl9GNEFLb1o0RVBnaDViMjZyblVjNG1R0gGYA0FVX3lxTE5sRkxjS1VCRmJXaFBSVzNyeTdtQkY5ZG9TZjc1RXVXZHJVUmo2THhWYzlzNlZrUzlIZVBrblhjTEkxblpHajNkaHZoZzhrcXJxazc1cG9sbTBiVDRhOEh3ei1EYmplTTNmUTRSeU5NendpdXJlZlplcTZLb2hwV3VwdjdHbmZwckNoZWlhcVpfTUh6MWVvRXI4UkpLRFRwVjNDOUxfcWtKc25rQjNvQ3d3MkFJOHlIWUctbVVHaWdNd1dxTzdxMHVFWXZqeDFvSlVDM1VOVE9wZXhQTW1KOWowdm4tbXFydEtYcGFfM2JWSlpONmpvTng3X2hGZ0FSUEpKdGdrb1dTMnFKZW5vMzNGVlhSRzEyTXotdDJxRjJwTHN3NTNiZHpKalRucXZFMDBtQVBoQ2RuRE9lS085WTBJS0d4S0M4Vm1STkxwN0Iya09CZWs5UU9Wa0pNZXN4SjY3bi1xNW5hOFhGeUsyWDNqU09sQjRVQnRjUG9GLS1od2s2TjZPRHFmUURReGxTcFhOVWJFV1Bmcg?oc=5"
+ },
+ {
+  "id": "fd17e5b7aa45",
+  "src": "qahera",
+  "cat": "ar",
+  "lang": "ar",
+  "title": "الجيش السوداني: دمرنا طائرة شحن في مطار نيالا بولاية جنوب دارفور",
+  "url": "https://alqaheranews.net/news/187585/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D8%AF%D9%85%D8%B1%D9%86%D8%A7-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D8%B4%D8%AD%D9%86-%D9%81%D9%8A-%D9%85%D8%B7%D8%A7%D8%B1-%D9%86%D9%8A%D8%A7%D9%84%D8%A7-%D8%A8%D9%88%D9%84%D8%A7%D9%8A%D8%A9-%D8%AC%D9%86%D9%88%D8%A8-%D8%AF%D8%A7%D8%B1%D9%81%D9%88%D8%B1",
+  "ts": 1796530950000,
+  "summary": "الجيش السوداني: دمرنا طائرة شحن في مطار نيالا بولاية جنوب دارفور &nbsp;&nbsp; القاهرة الاخبارية",
+  "gurl": "https://news.google.com/rss/articles/CBMigwRBVV95cUxNWjNZS28zMWtyTG80MVNSTXV1RDF5N2ZZR3NRaTVkMU5ZZ2x6dFJiSFRZVnFBVnc1c05XREdQS1hONVdYbnVOUVhJZ185TFBfWTVWYmxPeWVjTkxEa1V5WS1MWUE2NFhDVzdxTVFRWm5nb2p0R3pBRXpnR01na0RiNFdhbDRtVHk5UURtbnFNMFBWZUJFU3dWQmhodWg2TlhIR3BOaXJDX2NwWDJ2TGlBV25ZUEFaZS12YkxTQTJaZFY3QVN1bndYd1d4VkdhQXA0RWFubmxXWS02LTUxMUdNQ0g5Y1FZWHh5UVFYbmMxY3BVNXV2WUZPYnI1bDZ3VThSc2c2YjRQYUd5MWo2eWc5ZXlRZDNjUlBhX3haX1ZrdUFsbHdGZHItWUNBdEY4ZXJONFlRLWlLWDUwa20ySHZ1cGVWaFFRUDE1R3ZKSzY4Q2tQN0pfNDdCdnp6RzRlek9TYjRnQ084UXNmX0V0NllCYTQxcXJEUXFuaWlfS2lCak1LWm5abElRaGNGVFlTTTlkYi1oeklyMzJVaWc1S1ppZFZyTU9DeUtELVJmbjZlUkdBeUctM0oyMUNRQ1RndUMwRlVMM1YtQ1BxRlNBSnpNeG5jX1N1Y1k3UHY2NFk2M29lUjlrd3k5NEdhdXd2Z3haZlhtVFg2Ynh3ZU1HYjdqM0lSNA?oc=5"
+ },
+ {
+  "id": "13f5ccdee99c",
+  "src": "safwa",
+  "cat": "sport",
+  "lang": "ar",
+  "title": "المريخ يواجه بوغيسيرا بحثًا عن مواصلة الانتصارات في الدوري الرواندي",
+  "url": "https://elsfwah.com/54034/",
+  "ts": 1796540206000,
+  "summary": "الصّفوة – الأخبار يخوض المريخ مواجهة جديدة في مشواره بالدوري الرواندي الممتاز عندما يلتقي فريق بوغيسيرا ضمن منافسات البطولة في لقاء يتطلع من خلاله الأحمر إلى مواصلة نتائجه الإيجابية وتعزيز رصيده من النقاط. ويدخل الزعيم المواجهة بمعنويات مرتفعة عقب فوزه الأخير على جيكومبي بهدفين مقابل هدف في مباراة شهدت تألق عدد من لاعبيه ليأمل الفريق … The post المريخ يواجه بوغيسيرا بحثًا عن مواصلة الانتصارات في ا"
+ },
+ {
+  "id": "c27ccd426449",
+  "src": "safwa",
+  "cat": "sport",
+  "lang": "ar",
+  "title": "مجد المريخ يصنعه أبنائه الأوفياء",
+  "url": "https://elsfwah.com/54032/",
+  "ts": 1796503090000,
+  "summary": "مجد المريخ يصنعه أبنائه الأوفياء &nbsp;&nbsp; elsfwah.com",
+  "gurl": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBBLVhYN0RkUmlsa2lZcjQwUkVEWU5fb2tzX0swNXBvdkkxZVNvdEJwYjNBNUtFWlgyaGFBaFJiVQ?oc=5",
+  "_tk": {}
+ },
+ {
+  "id": "ecf77144899d",
+  "src": "sport-gnews",
+  "cat": "sport",
+  "lang": "ar",
+  "title": "الهلال السوداني يعود بتعادل ثمين من ملعب المغرب الفاسي",
+  "url": "https://number1.news/2026/12/06/%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D9%8A%D8%B9%D9%88%D8%AF-%D8%A8%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%AB%D9%85%D9%8A%D9%86-%D9%85%D9%86-%D9%85%D9%84%D8%B9%D8%A8-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D9%81%D8%A7%D8%B3%D9%8A/",
+  "ts": 1796513460000,
+  "summary": "الهلال السوداني يعود بتعادل ثمين من ملعب المغرب الفاسي &nbsp;&nbsp; نمبر1 نيوز",
+  "gurl": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxPemoxbkJYanI3UXQ0cjgwR19meDl0Z1VjQWVnZ0VJQVF1ME5xNVRObF9jZ2JjS1ZKNWVIOUkwTk4zeVFTdlpzdTNwNHk4ZEtUWXM4WFRvLTVWeTllQ09qdUMwV1l0ZmJqOHZCWDJTRkxKc3p3eEJETkRIQkJVZDRnU04tY1N3WGJVY29uUG5uZXlwY1RqZXRqZW83Ql8wWWF1a0tQQXJldE52N3BOQnU1U3dlamFnM2dOSEQwZEFYV0ZFNGNGaHNmeUZwVVZMVmFHSVZpRGt3eXdablAwZUJQNE5ic2lqTGxLTUxQZnozUTNOTk5LeXBJb051WWZnRGduc0ZMcndHdEQ1SEMxdldnZzFGTnppb0pWTWlGQ0lON3FPdngxa0JRNjVQeE5ISlRaQUlIS0N1cmIxZ24wNW9UY1o1SmlnUHFYNEotdERlc3lZTms5dlh6cHIwWVdoa010RzRvLTVFOE82YXNVb1FhT2lXN3BWUWZxVWJmME1UZUw3Qk80cTA2UVVvZXRJSmdIQlZ6bVNRTTdENTF1bmN4TjZka0pSOTJmUTJveE5WWnBNQmtqRVprSDZUREloTkc4Q3VR?oc=5"
+ },
+ {
+  "id": "9fe39b1931c8",
+  "src": "sport-gnews",
+  "cat": "sport",
+  "lang": "ar",
+  "title": "تعادل مخيب للمغرب الفاسي أمام الهلال السوداني في عصبة الأبطال",
+  "url": "https://maacom.ma/2026/12/05/%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D9%85%D8%AE%D9%8A%D8%A8-%D9%84%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D9%81%D8%A7%D8%B3%D9%8A-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%81/",
+  "ts": 1796511742000,
+  "summary": "تعادل مخيب للمغرب الفاسي أمام الهلال السوداني في عصبة الأبطال &nbsp;&nbsp; معكم 24",
+  "gurl": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQVzd0TUxlc19uZTIxY2c3aFpjNnA2LVF6bFZTRlM0Z2Q0MTI4bTZKN0RNNkxzeTFrSl9oczhuWV81elB6VmNDbXZCbENNd2xxOFhJckE5RUl6LWpud3J6WlJtTEdxLV9uMVJkT1hCWkVhNXdFMW5CTFZELXY1eERRS1I1UlI5X2pmUllPZXZpdl82MTBGYzg0OWxucE40ODdfcTVwbXo1WTR4Vm1ldHdiS1cyYkh4YnNEZXE4MXJCNjhEZ0dIWldRWHZ6R2U0Y2owYmNiSU9qcjhMRUpwSThJSlMzRlVxWG9oRkZnUFUweDBxd0ZXSDM2dllNcTBPNlpTY1BRaGVGR2Rsa2pjbjk0WmE0cVAxVzhiRktEN3hDSEhON3dNZWlMdUlsOWRBdElSNndpNmtaZjFJXzVMT2RseWpMRHFMNUpZa05qSw?oc=5"
+ },
+ {
+  "id": "58615c730192",
+  "src": "sport-gnews",
+  "cat": "sport",
+  "lang": "ar",
+  "title": "المغرب الفاسي يفرط في فوز ثمين أمام الهلال السوداني ويكتفي بالتعادل",
+  "url": "https://inews.ma/news/8843805",
+  "ts": 1796511239000,
+  "summary": "المغرب الفاسي يفرط في فوز ثمين أمام الهلال السوداني ويكتفي بالتعادل &nbsp;&nbsp; https://inews.ma/",
+  "gurl": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE52YjF3NlNwdzVrRFo4OUYtUDNiT2dBNU9BTnNMRDNrdGszR2VPS3R0eVhDZm9QczdBRFp1RDZtcGhCQ28?oc=5",
+  "_tk": {}
+ },
+ {
+  "id": "5948c63087fa",
+  "src": "sport-gnews",
+  "cat": "sport",
+  "lang": "ar",
+  "title": "المغرب الفاسي يفرط في فوز ثمين أمام الهلال السوداني ويكتفي بالتعادل",
+  "url": "https://le12.ma/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D9%81%D8%A7%D8%B3%D9%8A-%D9%8A%D9%81%D8%B1%D8%B7-%D9%81%D9%8A-%D9%81%D9%88%D8%B2-%D8%AB%D9%85%D9%8A%D9%86-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%87/",
+  "ts": 1796510760000,
+  "summary": "المغرب الفاسي يفرط في فوز ثمين أمام الهلال السوداني ويكتفي بالتعادل &nbsp;&nbsp; Le12.ma",
+  "gurl": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOSk1sTTJHaWVLZU5UTy1VMXZGRTYtN25GMTZlYnIwenVDWVBHN2FHRU50VERZQ0p0dmw2WWdzdlBRWU9yRGh4R01SbjlXZTRRVDlFSXB6dktpR2NjRWhTNWl3dElCamRtZFBxNUJmeXNNNjNQV0lMWDJxODNYcVU3QXduY1pIUi1TRm5vZXhmZzlJTVlmOFJXRVg1bF9VdlZ2aElnVFdTMC1lUG5BZjNPblN6NnFfQVd6c1RjWGFNbzBmZjlydXJ3QXUzSE9iVlZxejVoU0VZbVZSR2h0NFl3ZjEwR0oxaGlIaHZGdzhDRUx0SWhBOEFxN1pnakZnODZESy1kZFY2d1JTM0lwbDg5alBlaDFhY21Qd09VNHVHTDhOVnlYMlFoR2RzS2w4TWVpVXlmdUpKYUdfUW8w?oc=5",
+  "_tk": {}
+ },
+ {
+  "id": "5a597d31e65f",
+  "src": "sport-gnews",
+  "cat": "sport",
+  "lang": "ar",
+  "title": "دوري أبطال إفريقيا لكرة القدم (المجموعة 4/الجولة 2).. المغرب الفاسي يتعادل مع الهلال السوداني (2-2)",
+  "url": "https://maghribona24.com/84623",
+  "ts": 1796508287000,
+  "summary": "دوري أبطال إفريقيا لكرة القدم (المجموعة 4/الجولة 2).. المغرب الفاسي يتعادل مع الهلال السوداني (2-2) &nbsp;&nbsp; Maghribona24",
+  "gurl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9SSXJvSzVaTXNKUnJzcGpIbFpDa19GcWx5eEpZV29tMWdteFZWbW94MjRzZ1ZvV2hpUE1wMXFSQ0VfMExH?oc=5",
+  "_tk": {}
+ },
+ {
+  "id": "c4439a75e488",
+  "src": "sport-gnews",
+  "cat": "sport",
+  "lang": "ar",
+  "title": "المغرب الفاسي يكتفي بنقطة أمام الهلال السوداني",
+  "url": "https://www.20minutes.ma/sport/174499.html",
+  "ts": 1796507959000,
+  "summary": "المغرب الفاسي يكتفي بنقطة أمام الهلال السوداني &nbsp;&nbsp; جريدة 20 دقيقة",
+  "gurl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xX29MZGl0VzB2cmRoZmlGeWxma29RWVViSHhWRzljSTVocFQ3QVg3ZTZ2SGdSNk1SQXBPdWg2VTM2ZWRaTGh3Vk9OYTNBRkkzMzFUag?oc=5",
+  "_tk": {}
+ },
+ {
+  "id": "e0d24edf2234",
+  "src": "sport-gnews",
+  "cat": "sport",
+  "lang": "ar",
+  "title": "المغرب الفاسي يتعادل مع الهلال السوداني (2-2) في مواجهة إفريقية مثيرة بالملعب الشرفي بمكناس",
+  "url": "https://akhbarmeknes24.com/2026/12/05/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D9%81%D8%A7%D8%B3%D9%8A-%D9%8A%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D9%85%D8%B9-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7/",
+  "ts": 1796507168000,
+  "summary": "المغرب الفاسي يتعادل مع الهلال السوداني (2-2) في مواجهة إفريقية مثيرة بالملعب الشرفي بمكناس &nbsp;&nbsp; أخبار مكناس 24",
+  "gurl": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNOG9UeFVpY0lEXzhldjJXVUdlVERZeUNsamo2V2hnSHJrUG5sRHFRbWtGLW9ad0VDWjdOMlU4YVYwTHpkR3hrRlA2MjFJRWhkVElYMDR1Z2VDeXhYM1B0cEdlN2ZNNWJ1bXVwSlYwNGk4Yl9aRDFOOElxblBmVGJZVDVyNFBfY1pSVU5na1I5RElFNi1MeWhXcGlBajRoMHJ1aGRFY1NoTF9jeXE3QWRCdGxLWk0ySUpDZ3drenhSRVlVLTV2YkU2cDVnMWp0NzF3RUltWHFDVTdPYUEyVFZQYm5WdjR5dm5OaWk0bEFmc1ZHeUdVdWVXd2FsV2RWRTJvM29oUzM1N253VldtWWFVS0RhbWstQ1hSZGppUUJlNm1hdzQzRnNvc3JqOW03dVBVQzk3TEYwNzZYUzR2akFxcXJIYkR4eGg0YlVZUURIaEFMN3d2dHJB?oc=5",
+  "_tk": {}
+ },
+ {
+  "id": "7d96b148642a",
+  "src": "sport-gnews",
+  "cat": "sport",
+  "lang": "ar",
+  "title": "دوري أبطال إفريقيا لكرة القدم.. المغرب الفاسي يتعادل مع الهلال السوداني (2-2)",
+  "url": "https://alaoual.com/%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9/504187.html",
+  "ts": 1796506273000,
+  "summary": "دوري أبطال إفريقيا لكرة القدم.. المغرب الفاسي يتعادل مع الهلال السوداني (2-2) &nbsp;&nbsp; الأول",
+  "gurl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tVlBYOUczN2c4NVhNNFN5WE9mTkZ3RkI3Qm5TeTRlYTVNdkJvMUJIck9SQ0ZkaXBOZ0RBVXdOeU5LSW5aZ05RRGRqalU3Tko3Szd1YmxXcW1IVGRPeU9RZVR5ZDc2OVVhQjYwaGFPRVZmYWFaN1Jz?oc=5",
+  "_tk": {}
+ },
+ {
+  "id": "1950a62dd9b4",
+  "src": "sport-gnews",
+  "cat": "sport",
+  "lang": "ar",
+  "title": "\"نمور فاس\" اكتفوا بنقطة في العصبة أمام الهلال السوداني",
+  "url": "https://inews.ma/news/8843641",
+  "ts": 1796506138000,
+  "summary": "\"نمور فاس\" اكتفوا بنقطة في العصبة أمام الهلال السوداني &nbsp;&nbsp; https://inews.ma/",
+  "gurl": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1Ka05mLUtoVVJ3azNEUk9MUVdNQXFTbWE1S0pKWERhNnlnMjdMc2dkV3lzTko3X3RKMDAtdEU0clk3SkE?oc=5",
+  "_tk": {}
+ },
+ {
+  "id": "57cea2ae5af9",
+  "src": "sport-gnews",
+  "cat": "sport",
+  "lang": "ar",
+  "title": "دوري أبطال إفريقيا لكرة القدم (المجموعة 4/الجولة 2).. المغرب الفاسي يتعادل مع الهلال السوداني (2-2)",
+  "url": "https://2m.ma/fr/news/%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-4-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-2-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D9%81%D8%A7%D8%B3%D9%8A-20261205",
+  "ts": 1796506020000,
+  "summary": "دوري أبطال إفريقيا لكرة القدم (المجموعة 4/الجولة 2).. المغرب الفاسي يتعادل مع الهلال السوداني (2-2) &nbsp;&nbsp; 2M.ma",
+  "gurl": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxOQXBaUlBvTDBoWDJ2Sll3NkNtSEJuZlZlYzNlV1hfYWQzYlNlNzBfOG9FZkx5Zm5qREdFZFVGOU96NU9QMVI5d1c4Rk1JMDUwNGZ3STBQM0ZpNlhHUV9qWjI4djBIRU81UmFSRXR6eTZQSTcyNzBWRkdSV2trNEVmWEI1aFNFbTFmY0hJYng1ZXFNdTYxR083ckRzUDBwSDFCNUhvRmZsbGhWOUNPMURjcDVMeUxENTdQcW41dWRPTWNVQzhEMnNVV1EycC1lUlZHU0Y5ME5sTjVLNkNkejlyQlZOY2ZILUpUVVd5OWZPazhoTm5JeVJvZnRaSWJJMHJyNVdrRjdPNVpwa25IV1dYRi1uMlVydGJUUlA1VmtQTUpGTGViMm5GQWlFY2c2Ukx2eEI4NzBtazEyZFlOWWhYRmlScVJNX1QyNnhzLW9OWGNMdlB6TE51aG1nbThuY092MkY1N1VZalEwcWh2UEh0UHRsaFF3TE95OHUzb0JWc0N1eVJCRmpNUnhQWm82U2pWSFhFblFUTTdRU1BZSEw2QXJERnlkRlI1Ul93UkJUTF9MQzNYWUxrMDQ4Y1hIemlJaVg3VjFXTUZzb292aUtmM3lPNmtZenBkb2R3U0RtM1lzV2hSazRwNkpqa2ZWQQ?oc=5",
+  "_tk": {}
+ },
+ {
+  "id": "4225f8b61e25",
+  "src": "sport-gnews",
+  "cat": "sport",
+  "lang": "ar",
+  "title": "دوري أبطال إفريقيا لكرة القدم.. المغرب الفاسي يتعادل مع الهلال السوداني (2-2)",
+  "url": "https://alhadat.ma/291780/amp",
+  "ts": 1796505963000,
+  "summary": "دوري أبطال إفريقيا لكرة القدم.. المغرب الفاسي يتعادل مع الهلال السوداني (2-2) &nbsp;&nbsp; alhadat.ma",
+  "gurl": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5jQ3VIRlQ4b2lIYUt2V0V0ekN2cmE3cEVwRndDdlg1VTR2cnpxWHllaWVTWTRhUFJodkZZRFg1cXR0eUXSAUNBVV95cUxOY0N1SEZUOG9pSGFLdldFdHpDdnJhN3BFcEZ3Q3ZYNVU0dnJ6cVh5ZWllU1k0YVBSaHZGWURYNXF0dHlF?oc=5",
+  "_tk": {}
+ },
+ {
+  "id": "2689f8c239f1",
+  "src": "sport-gnews",
+  "cat": "sport",
+  "lang": "ar",
+  "title": "شاهد.. تعادل مثير بين المغرب الفاسي والهلال بدوري أبطال إفريقيا",
+  "url": "https://sports.asharq.com/football/125110/%D8%B4%D8%A7%D9%87%D8%AF-%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D9%85%D8%AB%D9%8A%D8%B1-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D9%81%D8%A7%D8%B3%D9%8A-%D9%88%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%A8%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/",
+  "ts": 1796505430000,
+  "summary": "شاهد.. تعادل مثير بين المغرب الفاسي والهلال بدوري أبطال إفريقيا &nbsp;&nbsp; الشرق رياضة",
+  "gurl": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxQZ0RMRjdTVkpBTzk3bHpKMTZsSjd1ci1odVc0MWVDTzlTRFNQeElvNW5VanV1Ny13UUpOQVZBTGdfMkN2WEs5cWkwbEZHdkFFcjFCWTFjSDN5U043ZHE2RXFNNlFkTDZ2X2xLZVJzZXFXWHU0X1YyU3dNSjdQWlk3OEpURHAxRF9rVmc5cUlEOWx5RUQwVmR2a3JBdlRtcVpqeHVrdHI4UDVyU1hpMVA1NjJ2SnpPdVZ3dFMwTFg3eHlaQlVPRGJ4VmtEOEtnOTlBa05LVnl3S0xJakh5bkdrT2Vzb2hsOU9EaUNHWUJFaW1iQjJndlRia05sdDl6WThRbnVwR0NtZGFIajZGdUgwZ3JIenRXU0dKSXlCM0I5MWJxTS1NRFJsVVpycVJPcjFIV2xncE5qckdsNGJJRGNFNWxNS1dXSWJpMEhZV3pjS29QVG9mX3BvdzZtbk9nbjVYQlMzaUhIVnpwZktQQW9pNU5pWXJvT1ZVZGw1RllaMTBOOFAtZ1p3M2dqVlhxMWpoeTdXMTdTTUYtYlBiaUxvSE1IV0ZacHpZSDlOYkY1RGotbmtOWjRsd2RRbWpmaU9YdXFnYlM3dVdGdGM5TlVKYXZ1MldVSHFKNm1TeFdwT08?oc=5",
+  "_tk": {}
+ },
+ {
+  "id": "d1291182971a",
+  "src": "sport-gnews-en",
+  "cat": "sport",
+  "lang": "en",
+  "title": "Maghreb Fez vs Al Hilal Omdurman (2-2) - CAF Champions League - Regular season",
+  "url": "https://www.ownedcore.com/livescore/match/maghreb-fez-vs-al-hilal-omdurman-864994",
+  "ts": 1796538052000,
+  "summary": "Maghreb Fez vs Al Hilal Omdurman (2-2) - CAF Champions League - Regular season | LiveScore365 &nbsp;&nbsp; OwnedCore",
+  "gurl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMFp0MVJhUi1fTnl5Q3RJZW9od2ZCQjZOM2lxNjM4OEg3aWpxWkQ0c1dzVk5FSktEZ1luOFgtYW5TdHZ0dFRuTW96U2RGQ003enFlc194aGV2XzJZckZfeWNma3B2NlVmSlJqWnZXR0lBRkpZbmVnSzMyNzFfLW52N2dTVmxpNjc0?oc=5"
+ },
+ {
+  "id": "824376725923",
+  "src": "rwanda-league-en",
+  "cat": "sport",
+  "lang": "en",
+  "title": "MAS Fès hold Al Hilal Omdurman to 2-2 draw in CAF Champions League",
+  "url": "https://sportnewsafrica.com/en/alerts/mas-fes-hold-al-hilal-omdurman-to-2-2-draw-in-caf-champions-league/",
+  "ts": 1796533918000,
+  "summary": "MAS Fès hold Al Hilal Omdurman to 2-2 draw in CAF Champions League &nbsp;&nbsp; Sport News Africa",
+  "gurl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVDRzc1NlSEpkZ2h6Y29vQUZUd0lrM3pCNTQ2M04tcnFLZlNkVzllQ3k3d3c0YzNMV0g4SUllRlZSd1FaOGZzSTNhRnZMTzNVOGlvSnFlM0JHSkhxMVZwUDZkbzZwYUVrNUQzaHlQZ0M5VkFqcmtDeHhwODBRRlREQ2xHbVFtdkcwRVF0WjZlcUpjY2w4QWNhN0V6NzJxa3k2WWp3RGYzSFU?oc=5"
+ },
+ {
+  "id": "9ed18fa36b9c",
+  "src": "newtimes-sport",
+  "cat": "sport",
+  "lang": "en",
+  "title": "Champions League: MAS Fes hold Al Hilal in four-goal thriller",
+  "url": "https://www.newtimes.co.rw/article/40990/sports/football/champions-league-mas-fes-hold-al-hilal-in-four-goal-thriller",
+  "ts": 1796535407000,
+  "summary": "Champions League: MAS Fes hold Al Hilal in four-goal thriller| The New Times &nbsp;&nbsp; The New Times",
+  "gurl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdktxSUVHSHRUVnFqOXo2NUFmUDN0b3VSVUFHYmVpbXBMXzQzYTlsSzJGbGswUDlQQ204T0pxTFVhS2tib1E1WTVhbFNMLUllN0wyTGhuM2tzWkZrQlZlaVpLZVN3NFJuOFZSa3FaeHMwVGkzTGx0bVphOHJpQzhrWFc3Y0tWY0hleXZNXzFwMmxUTm54ZXZjUEFteHJmVVh1b01kR1VhNmtuNXhKaEpYMTVjeGNWaks40gG-AUFVX3lxTFBLR3R5Tmo2empXUVFrdDJra1E1OEdRdWlMaURKYzBBMnZqdkNwYmEzUVlJLVU2ZDBPUHdnTUdQR3VnVHBFSGRjT2tvOFBxTGtRMXBsYW1uRXcyWGx3cmVFNnA4TW1Oa1R4dFk4dnBQUk1yOFloaHNNRi1VcWlsQV84cE1TTGZIdllhb3F6dlVOTzBBQXdYcmlhbUFCZXRMTHJQOERjQkRSSUE4Sm05UlZhdzRYNTVCckh3cFJYVHc?oc=5"
+ },
+ {
+  "id": "6c6cd8d74823",
+  "src": "rwanda-league-en",
+  "cat": "sport",
+  "lang": "en",
+  "title": "Nana brace earns Al Hilal 2-2 draw at MAS Fes in CAF Champions League Group D",
+  "url": "https://m.dongqiudi.com/en/news/346695",
+  "ts": 1796515320000,
+  "summary": "Nana brace earns Al Hilal 2-2 draw at MAS Fes in CAF Champions League Group D &nbsp;&nbsp; 懂球帝",
+  "gurl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56X21kSzFtMVNoVlRRcG5WNTJ1N1M4ZUpsVzAzR09JMEFfYmY3Z2lLdS1XZ1dwQ2lLSk51X3owM0NkVHV1RWpfaVZkVEE2YTA?oc=5",
+  "_tk": {}
  }
 ]
