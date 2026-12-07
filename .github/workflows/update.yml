@@ -7,6 +7,9 @@ name: Update headlines
 on:
   schedule:
     - cron: "0 7,18 * * *"
+    # Backups: GitHub sometimes delays or skips scheduled runs by hours.
+    # These run only if the main run hasn't refreshed the headlines in the last 2.5 hours.
+    - cron: "30 9,20 * * *"
   workflow_dispatch:
 
 permissions:
@@ -22,14 +25,27 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 30
+      - name: Skip backup run if headlines are fresh
+        id: guard
+        run: |
+          last=$(git log -1 --format=%ct --grep="^Headlines" || echo 0)
+          age=$(( $(date +%s) - ${last:-0} ))
+          if [ "${{ github.event.schedule }}" = "30 9,20 * * *" ] && [ "$age" -lt 9000 ]; then
+            echo "Headlines are ${age}s old; skipping backup run."; echo "skip=1" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/setup-node@v4
+        if: steps.guard.outputs.skip != '1'
         with:
           node-version: 22
       - name: Fetch feeds and build
+        if: steps.guard.outputs.skip != '1'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: node src/build.mjs
       - name: Commit headline data
+        if: steps.guard.outputs.skip != '1'
         run: |
           git config user.name "lamha-bot"
           git config user.email "lamha-bot@users.noreply.github.com"
@@ -39,6 +55,7 @@ jobs:
           git pull --rebase --autostash
           git push
       - name: Tell search engines the pages changed (IndexNow)
+        if: steps.guard.outputs.skip != '1'
         continue-on-error: true
         run: |
           sleep 180  # give Cloudflare Pages time to publish the new build
