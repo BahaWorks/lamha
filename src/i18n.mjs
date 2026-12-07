@@ -7,7 +7,7 @@ export const T = {
     brandWm: 'Lamha <span>· لمحة</span>', tagline: "Sudan news at a glance",
     nav: { scholarships: "Scholarships", news: "News", official: "Official", sports: "Sports", hotels: "Hotels", sources: "Sources", about: "About" },
     eyebrow: { news: "Sudan news aggregator", official: "Statements & communiqués", sports: "Sudanese football", hotels: "Where to stay", sources: "Transparency", about: "About Lamha" },
-    title: { news: "Sudan news at a glance", official: "Official statements on Sudan", sports: "Al-Hilal, Al-Merrikh & the national team", hotels: "Hotels in Khartoum and Port Sudan", sources: "Every source we read", about: "Independent. Unaffiliated. Linked to the source." },
+    title: { news: "Sudan news at a glance", official: "Official statements on Sudan", sports: "Al-Hilal, Al-Merrikh & the national team", hotels: "Hotels in Sudan: Port Sudan and Khartoum", sources: "Every source we read", about: "Independent. Unaffiliated. Linked to the source." },
     lede: {
       news: "Headlines from Sudanese, regional and international outlets in one place. Every story links to the publisher that reported it.",
       official: "Statements from governments, regional bodies and Sudanese institutions, shown in English and Arabic. Translated titles are marked.",
@@ -20,7 +20,7 @@ export const T = {
       news: "Lamha News | Sudan news today, summarised from every source",
       official: "Official statements on Sudan · Lamha",
       sports: "Al-Hilal, Al-Merrikh & Sudan national team news · Lamha",
-      hotels: "Hotels in Khartoum & Port Sudan · Lamha",
+      hotels: "Hotels in Sudan: Port Sudan & Khartoum (2026) · Lamha",
       sources: "Our sources: Sudanese, regional and international news · Lamha",
       about: "About Lamha, an independent Sudan news aggregator"
     },
@@ -28,7 +28,7 @@ export const T = {
       news: "Lamha News: today's Sudan news summarised from Sudanese, regional and international outlets in one place, with a neutral daily brief and stories grouped so you can compare coverage. Updated throughout the day.",
       official: "Official statements on Sudan from the US State Department, UK FCDO, France, the EU, African Union, IGAD and the Sudanese government, in English and Arabic.",
       sports: "Latest news and results for Al-Hilal Omdurman and Al-Merrikh in the Rwanda Premier League and CAF Champions League, and Sudan's national team, the Falcons of Jediane.",
-      hotels: "Hotels in Khartoum and Port Sudan with addresses, contacts and links, plus official travel advisories for Sudan.",
+      hotels: "Hotels in Sudan open in 2026: where to stay in Port Sudan and Khartoum, with addresses, phone numbers, booking tips and official travel advisories.",
       sources: "The full list of Sudanese, regional, international and official sources Lamha aggregates, with labels for state-affiliated media.",
       about: "Lamha is an independent, unaffiliated news aggregator for Sudan. Every headline links to its original publisher."
     },
