@@ -154,7 +154,20 @@ if (!OFFLINE) {
   }
 }
 const briefDays = Object.keys(archive).filter(d => archive[d]).sort().reverse();
-if (brief && !OFFLINE && Date.now() - brief.ts > 30 * 3600e3) brief = null; // never show a stale brief
+// Safety net: if the written brief is missing or older than 14 hours (a scheduled run failed),
+// show the most-covered stories right now, with headlines exactly as the outlets published them.
+if (!OFFLINE && (!brief || lastUpdate - brief.ts > 14 * 3600e3)) {
+  const pick = L => {
+    const recent = clusters[L].map((c, i) => ({ c, i })).filter(({ c }) => lastUpdate - c.ts < 24 * 3600e3)
+      .sort((a, b) => b.c.sources - a.c.sources || b.c.members.length - a.c.members.length || b.c.ts - a.c.ts);
+    const out = [], topics = new Set();
+    for (const r of recent) { if (out.length < 4 && !topics.has(r.c.topic)) { out.push(r); topics.add(r.c.topic); } }
+    for (const r of recent) { if (out.length < 4 && !out.includes(r)) out.push(r); }
+    return out.map(({ c, i }) => ({ text: c.lead.title, url: c.lead.url, i }));
+  };
+  const auto = { ts: lastUpdate, auto: true, en: pick("en"), ar: pick("ar") };
+  if (auto.en.length || auto.ar.length) { console.log("[brief] written brief is stale; showing top headlines instead"); brief = auto; }
+}
 
 /* ---------- 6. counts ---------- */
 // Per-language counts: each language edition counts only its own headlines.
